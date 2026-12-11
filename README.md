@@ -19,11 +19,23 @@
 <div>網頁內容由 HTML + Pure CSS 所構成。包含以下檔案：</div><br/>
 <table>
   <tr><td>sea3.htm</td><td>主資料內容</td></tr>
-  <tr><td>sea3tab58.htm</td><td>　發現物介紹的資料內容</td></tr>
-  <tr><td>sea3tab59.htm</td><td>　發現物劇情的資料內容</td></tr>
-  <tr><td>sea3tab97sub02.htm</td><td>　參考資料來源的內容</td></tr>
-  <tr><td>sea3record1.htm</td><td>　遊戲紀錄01</td></tr>
-  <tr><td>sea3record2.htm</td><td>　遊戲紀錄02</td></tr>
+  <tr><td>sea3tab06.htm</td><td>　分頁「城市」的內容</td></tr>
+  <tr><td>sea3tab16.htm</td><td>　分頁「市集」的內容</td></tr>
+  <tr><td>sea3tab18.htm</td><td>　分頁「技能」的內容</td></tr>
+  <tr><td>sea3tab21.htm</td><td>　分頁「物品」的內容</td></tr>
+  <tr><td>sea3tab25.htm</td><td>　分頁「交易」的內容</td></tr>
+  <tr><td>sea3tab31.htm</td><td>　分頁「人物」的內容</td></tr>
+  <tr><td>sea3tab36.htm</td><td>　分頁「酒館旅館」的內容</td></tr>
+  <tr><td>sea3tab41.htm</td><td>　分頁「線索」的內容</td></tr>
+  <tr><td>sea3tab47.htm</td><td>　分頁「贊助」的內容</td></tr>
+  <tr><td>sea3tab51.htm</td><td>　分頁「百科」的內容</td></tr>
+  <tr><td>sea3tab58.htm</td><td>　分頁「發現介紹」的內容</td></tr>
+  <tr><td>sea3tab59.htm</td><td>　分頁「發現劇情」的內容</td></tr>
+  <tr><td>sea3tab61.htm</td><td>　分頁「事件」的內容</td></tr>
+  <tr><td>sea3tab73.htm</td><td>　分頁「船艦」的內容</td></tr>
+  <tr><td>sea3tab97sub02.htm</td><td>　分頁「關於->參考資料來源」的內容</td></tr>
+  <tr><td>sea3record1.htm</td><td>　分頁「遊戲紀錄->01」的內容</td></tr>
+  <tr><td>sea3record2.htm</td><td>　分頁「遊戲紀錄->02」的內容</td></tr>
   <tr><td>sea3record2a.htm</td><td>　遊戲紀錄02的思路說明</td></tr>
   <tr><td>style.css</td><td>網頁排版用的樣式表</td></tr>
   <tr><td>svg.css</td><td>向量圖使用的樣式表</td></tr>
