@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet" type="text/css"/>
+  <title>大航海時代3-百科</title>
+</head>
+<body style="margin: 0; padding: 0; border: 0;">
+  <div class="subTabs">
+    <input type="radio" name="tab-51sub" id="tab-51sub00">
+    <label for="tab-51sub00" data-filtertype="subTab">說明</label>
+    <div class="subTab-content2">
+      <div class="desc">
+        <div class="title2"><span>百科全書</span>：</div>
+        
+        <div class="text2">可用標題欄最右側的「→/←」切換顯示欄位。</div>
+        
+        <div class="text2"><span>發現條件</span>：</div>
+        <div class="text4">簽約：需和贊助人簽訂合約才能發現。</div>
+        <div class="text4">線索：需獲得線索，才能發現。</div>
+        <div class="text4">空白：不需要線索，只要走到該座標即可發現。</div>
+        <div class="text2"><span>贗品</span>：只有在有找贊助人贊助尋寶的情況下才會出現。</div>
+        
+        <div class="text2"><span>名聲</span>：發現時可獲得的名聲：</div>
+        <div class="text4"><span>有簽約的狀況</span>：名聲值＝（發現物的價值）÷５０。</div>
+        <div class="text6">例：新大陸的價值９００００。90000/50=1800</div>
+        <div class="text4"><span>港口發表</span>：名聲值＝（發現物的價值）÷７０。</div>
+        <div class="text8">小數點以下捨去。</div>
+        <div class="text8">若發現物的價值小於７００，則名聲都為１０。</div>
+        <div class="text6">例１：巨石祭壇的價值7000。7000/70=100</div>
+        <div class="text6">例２：極光的價值62000。62000/50=885.7，捨去小數後為885</div>
+        <div class="text6">例３：希拉魯達塔的價值300。小於700，故名聲值為10</div>
+        
+        <div class="text2"><span>競爭對手</span>：該發現物有競爭對手，列出競爭對手發現的年份（可另外參考年表）。</div>
+        <div class="text2"><span>說明</span>：</div>
+        <div class="text4">遊戲中家中的百科全書上該發現物的說明。</div>
+        <div class="text4">部份發現物在此欄位有備註說明，但因我不懂日文，可能存在有翻譯錯誤的情況。</div>
+        
+        <div class="text2"><span>發現物</span>：</div>
+        <div class="text4">在圖書館內得到的契約提示的分類，有時會和實際不同，例如「南極人」，線索提示歸屬於民族類，但找到後發現是「好望角企鵝」，歸屬於生物類。</div>
+        <div class="text4">部份發現物是兩個或三個同時發現，部份發現物有兩個提示，部份線索則是一個線索指向兩個以上發現物，如列表所列。</div>
+        <div class="text4">部份兩個以上同時發現的發現物，各自有不同的線索提示，只要有其中一個線索就好，另一個會一起發現。例如線索「帕賽玻利斯」指向發現物「帕賽玻利斯」，線索「銀酒杯」指向發現物「銀酒杯」，但這兩個發現物會一起發現，所以只要有其中一個線索，就能同時發現這兩個發現物。</div>
+        <div class="text4">有些發現物的位置是一個點，到達那個位置就能發現，有些則是個小範圍的區域，需在這區域範圍內仔細搜尋才能發現。</div>
+        <div class="text4"><span>（待確認）</span>有時船隻或陸上探險隊伍行動到某個位置時，移動速度會突然變慢許多，這說明該處有發現物。</div>
+        <div class="text4">有些發現物在簽約尋找的情況下，會找到附屬証物或是贗品。此時附屬証物可和主証物一起向贊助人報告，可獲得更多的報酬和增加更多的名聲。當然，也可以賄賂監察官來留下主証物，或只用贗品矇混。</div>
+        <div class="text4">因設定錯誤，發現「祐國寺鐵塔/景教十字架」後，會得到兩個「景教十字架」。</div>
+        <div class="text4">百科全書列表中，部份發現物的「說明」欄位有備註，但因我不懂日文，可能存在有翻譯錯誤的情況。</div>
+        
+        <div class="title2T"><span>贗品</span>：</div>
+        <div class="text2">有贗品的的發現物資訊。</div>
+        
+        <div class="title2T"><span>素描插圖</span>：</div>
+        <div class="text2">部份發現物在被發現的時候會出現素描插圖，這些插圖也可以在自宅的百科全書中看到，但以下幾個例外。</div>
+        <div class="text4">地理發現（好望角、新大陸、澳洲大陸、南極大陸、麻六甲海峽、新世界海峽、北境海峽）的素描插圖只在發現的時候可以看到。</div>
+        <div class="text4">有兩張插圖以上的發現物（聖索菲亞大教堂、聖馬可大教堂、聖伯多祿大教堂），發現的當下可以看到全部，但自宅的百科全書只看得到第一張。</div>
+        <div class="text4">穆帝國：只在發現的時候可以看到。</div>
+        
+        <div class="title2T"><span>發現動畫</span>：</div>
+        <div class="text2">部份發現在被發現的時候會出現動畫，依照遊戲內部的編號順序列出。</div>
+        <div class="text2">「巴斯拉清真寺」有兩個動畫，在發現時和報告時的動畫不同。</div>
+        
+        <div class="title2T"><span>發現物年表</span>：</div>
+        <div class="text2">這是玩家未改變歷史發展時的預設年表。</div>
+        <div class="text2">「麻六甲海峽」、「摩鹿加群島」和「丁香」原本應該一起報告，但因為報告日期設定錯誤，導致只有「麻六甲海峽」被報告，另兩個則從未報告。</div>
+        
+        <div class="title2T"><span>錯別字</span>：（以下遊戲內的發現物有錯別字，附上正確的用字）</div>
+        <div class="text2">雲崗石窟→雲岡石窟</div>
+        <div class="text2">摩享佐．達羅→摩亨佐．達羅</div>
+        <div class="text2">白壇→白檀</div>
+        <div class="text2">駝鳥→鴕鳥</div>
+      </div>
+    </div>
+    
+    <input type="radio" name="tab-51sub" id="tab-51sub01a">
+    <input type="radio" name="tab-51sub" id="tab-51sub01b">
+    <input type="radio" name="tab-51sub" id="tab-51sub01c">
+    <input type="radio" name="tab-51sub" id="tab-51sub01d">
+    <input type="radio" name="tab-51sub" id="tab-51sub01e">
+    <input type="radio" name="tab-51sub" id="tab-51sub01f">
+    <input type="radio" name="tab-51sub" id="tab-51sub01g">
+    <input type="radio" name="tab-51sub" id="tab-51sub01h">
+    
+    <input type="radio" name="tab-51sub01s" id="tab-51sub01s1" checked="checked">
+    <input type="radio" name="tab-51sub01s" id="tab-51sub01s2">
+    
+    <input type="radio" name="tab-51sub" id="tab-51sub01" checked="checked"><!-- 51 -->
+    <label for="tab-51sub01" data-filtertype="subTab">百科全書</label>
+    <div class="subTab-content">
+      <div class="Header51">
+        <div class="List51">
+          <div>類別</div><div>#</div><div>名稱</div><div>線索</div><div>座標</div>
+          <div>發現</div><div>得到証物</div><div>同時</div><div>贗</div><div>備註</div><div>價值</div><div>名聲</div><div>競爭</div>
+          <div>說明</div>
+          <div></div>
+        </div>
+        <div class="List51">
+          <div></div><div></div><div></div><div></div><div></div>
+          <div>條件</div><div></div><div>發現</div><div>品</div><div></div><div></div><div>簽約</div><div>發表</div><div>對手</div>
+          <div></div>
+          <div><label for="tab-51sub01s1" data-filtertype="subTab">←</label><label for="tab-51sub01s2" data-filtertype="subTab">→</label></div>
+        </div>
+      </div>
+      <div class="Table51">
+        <div class="List51" data-filter="v1"><div>地理</div><div>1</div><div>好望角</div><div>非洲南端</div><div class="List51a"><div>S34</div><div>E19</div><div>在非洲南端的半島登陸</div></div><div>簽約</div><div>非洲南端地圖（發現物）</div><div></div><div></div><div>可命名<br/>疲勞度和紀律恢復</div><div>65000</div><div>1300</div><div>-</div><div>1488</div><div>非洲的最南端。據史實記載，是由葡萄牙的巴托羅繆．迪亞士在1488年發現的。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>2</div><div>新大陸</div><div>西行航線</div><div class="List51c">到達美洲或加勒比海諸島</div><div>簽約</div><div>西行航海路線圖（發現物）</div><div></div><div></div><div>疲勞度和紀律恢復</div><div>90000</div><div>1800</div><div>-</div><div>1493</div>
+          <div>南北美洲大陸。在歐洲人發現的當時，將其認定為亞洲的東端。
+          <br/><span>註：原文最後尚有「西インド諸島、インディアンといった呼び名にその名残が見られる」，意為：西印度群島、印第安人以及對他們的其他稱呼，都顯示出這個名字的痕跡。</span></div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>3</div><div>印度</div><div>印度航線</div><div class="List51c">到達任何一個印度港口</div><div>簽約</div><div>印度航海路線圖（發現物）</div><div>交易品4</div><div></div><div></div><div>100000</div><div>2000</div><div>-</div><div>1499</div><div>是指南亞大陸和其周邊地區。自古以來便因高度的文明而繁榮。於大航海時代，以身為胡椒的產地、高級交易品的聚集地，而受到歐洲商人的垂涎。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>4</div><div>麻六甲海峽</div><div>麻六甲海峽</div><div class="List51a"><div>N0-1</div><div>E103</div><div>（海上）</div></div><div>簽約</div><div>麻六甲海峽海圖（發現物）</div><div></div><div></div><div></div><div>70000</div><div>1400</div><div>-</div><div>1512</div>
+          <div>連接東亞、印度洋兩個經濟圈的海路要道。即使是現在，依然在經濟上佔有極重要的地位。
+          <br/><span>註：「經濟上」，原文是說「軍事與經濟上」。</span></div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>5</div><div>摩鹿加群島</div><div>摩鹿加群島</div><div class="List51c">進入安波那或特納提港口</div><div>簽約</div><div>摩鹿加群島地圖（發現物）</div><div>交易品5</div><div></div><div></div><div>85000</div><div>1700</div><div>-</div><div></div><div>也被稱為香料群島、馬魯古群島，位於西里伯斯和新幾內亞之間，是丁香、豆蔻這些香料的產地。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>6</div><div>中國</div><div>中國</div><div class="List51c">到達任何一個中國港口</div><div>簽約</div><div>中國地圖（發現物）</div><div></div><div></div><div></div><div>75000</div><div>1500</div><div>-</div><div>1518</div>
+          <div>東亞大國。自古以來各朝代繁榮興盛。由中國所創造出的高度文明及其產物，不僅對其周邊國家，甚至對全世界都產生了巨大影響。
+          <br/><span>註：「自古以來各朝代繁榮興盛」原文為「古代より主として漢民族が開いた王朝が栄える」，意為：自古以來，以漢族為主建立的王朝都繁榮昌盛。</span></div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>7</div><div>新世界海峽</div><div>新世界海峽</div><div class="List51a"><div>S54</div><div>W72</div><div>（海上）</div></div><div>簽約</div><div>新世界海峽海圖（發現物）<br/></div><div></div><div></div><div>可命名<br/>疲勞度和紀律恢復</div><div>90000</div><div>1800</div><div>-</div><div>1521</div><div>連接南美大陸南端的太平洋和大西洋的海峽。由於強風和散佈在航線上的各個島嶼，使得航行倍增困難。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>8</div><div>環球航海路線</div><div>環球航海路線</div><div class="List51c">繞行地球一周後，回到出發的城市</div><div>簽約</div><div>環球一周的記錄（發現物）</div><div></div><div></div><div></div><div>300000</div><div>6000</div><div>-</div><div>1522</div><div>據史實記載，是由費爾南德．麥哲倫首次完成的。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>9</div><div>日本</div><div>日本</div><div class="List51c">到達任何一個日本港口</div><div>簽約</div><div>日本地圖（發現物）</div><div></div><div></div><div></div><div>85000</div><div>1700</div><div>-</div><div></div><div>日本。是位於中國東方的島國。經由馬可．波羅的介紹，被歐洲人認為是個遍地黃金的國家。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>10</div><div>澳洲大陸</div><div>南方大陸</div><div class="List51a"><div>S24-12</div><div>E113-132</div><div>在澳洲的西北部登陸</div></div><div>簽約</div><div>南方大陸地圖（發現物）</div><div></div><div></div><div>可命名<br/>疲勞度和紀律恢復</div><div>100000</div><div>2000</div><div>-</div><div></div><div>全境均位於南半球，是南半球唯一可居住的大陸。由於在太古時代與其他大陸斷絕了交流路徑，因而保持著獨特的生態環境。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>11</div><div>南極大陸</div><div>南極大陸</div><div class="List51c">到達南極進行探索</div><div>簽約</div><div>南極大陸地圖（發現物）</div><div></div><div></div><div></div><div>100000</div><div>2000</div><div>-</div><div></div><div>以南極點為中心，冰雪覆蓋的大陸。因為極其寒冷人類不能居住，只有地衣類植物，和企鵝等極少數種類的動物在此生息繁衍。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>12</div><div>北境海峽</div><div>北境海峽<br/>最遙遠的海峽</div><div class="List51a"><div>N66</div><div>W168-169</div><div>（海上）</div></div><div>簽約</div><div>北境海峽海圖（發現物）</div><div></div><div></div><div>可命名</div><div>140000</div><div>2800</div><div>-</div><div></div><div>分隔歐亞大陸與北美大陸的海峽，位於太平洋的最北端。據史實記載，在出身丹麥的維士塔斯．白令於1728年發現它之前，一直是不為人知的海峽。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>13</div><div>石灰沈積岩階梯</div><div>白鱗階梯</div><div class="List51b"><div>N37</div><div>E28</div></div><div></div><div>水晶花（服飾品）</div><div></div><div></div><div>疲勞度和紀律恢復</div><div>13000</div><div>260</div><div>185</div><div></div><div>由於受到從溫泉中溢出之熱水的侵蝕作用而形成，外觀美麗的階梯狀石灰岩層。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>14</div><div>黃山</div><div>黃山</div><div class="List51b"><div>N31</div><div>E115</div></div><div></div><div>水精靈像（船首像）</div><div></div><div></div><div></div><div>80000</div><div>1600</div><div>1142</div><div></div><div>位於黃河中游高約1800公尺的山峰。受風雨的沖刷侵蝕而變形的奇岩怪石四處林立，自古以來便是山水畫的題材。在近乎垂直的峭壁上，闢出了三萬二千級的石階。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>15</div><div>艾雅斯岩</div><div>地球肚臍</div><div class="List51b"><div>S24</div><div>E131</div></div><div></div><div>天馬像（船首像）</div><div></div><div></div><div></div><div>90000</div><div>1800</div><div>1285</div><div></div>
+          <div>聳立於澳大利亞中部的沙漠，高度355公尺的紅色岩石山。隨著陽光強弱的不同，顏色會在一天之中產生各種微妙的變化。在岩石下面的洞穴中雕刻有蛇、蜥蜴等動物的壁畫。
+          <span>註：「在岩石下面的洞穴中雕刻」前面尚有一句「原住民によってウルルと呼ばれている聖地で」，意為：當地人稱為烏魯魯（Uluru）的聖地。</span></div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>16</div><div>大峽谷</div><div>雄偉的峽谷</div><div class="List51b"><div>N37</div><div>W113</div></div><div></div><div>飛龍像（船首像）</div><div></div><div></div><div></div><div>100000</div><div>2000</div><div>1428</div><div></div><div>美國西部的大峽谷，受科羅拉多河的侵蝕而形成。放眼望去盡是深達1600公尺的斷崖峭壁，呈現著獨特的景觀。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>17</div><div>懸崖谷</div><div>神的祭壇</div><div class="List51b"><div>N37</div><div>W112</div></div><div></div><div>彩虹色的髮簪（服飾品）</div><div></div><div></div><div>可進行陸戰，<br/>或用金幣100得到証物</div><div>85000</div><div>1700</div><div>1214</div><div></div><div>地面被侵蝕，只剩堅硬的地層下部，呈現陡坡的地形。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>18</div><div>尼加拉瀑布</div><div>大湖瀑布</div><div class="List51b"><div>N43</div><div>W78</div></div><div></div><div>女神眼淚鑽石（服飾品）</div><div></div><div></div><div></div><div>50000</div><div>1000</div><div>714</div><div></div><div>世界最大級的大瀑布。流經加拿大、美利堅合眾國兩國國境，分成加拿大瀑布(寬800公尺，高48公尺)和美國瀑布(寬300公尺，高50公尺)。</div></div>
+        <div class="List51" data-filter="v1"><div>地理</div><div>19</div><div>伊瓜蘇瀑布</div><div>伊瓜蘇瀑布</div><div class="List51b"><div>S26</div><div>W54</div></div><div>線索</div><div>銀白色的小鵝笛（服飾品）</div><div></div><div></div><div>疲勞度恢復（不顯示訊息）</div><div>70000</div><div>1400</div><div>1000</div><div></div><div>位於流經阿根廷和巴西兩國國境的伊瓜蘇河上的瀑布。寬4000公尺，高70公尺，是世界最大級的大瀑布。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>1</div><div>卡奈克巨石群</div><div>卡奈克巨石群</div><div class="List51b"><div>N48</div><div>W3</div></div><div>線索</div><div>古代牛角（發現物）</div><div></div><div></div><div></div><div>6000</div><div>120</div><div>85</div><div></div><div>分佈在法國西北部，建造於公元前4700年的巨石群。大的約達６公尺之巨，將近3000個巨石整齊排列。據當地的傳說，是原任的教皇聖科爾尼烏斯從羅馬被放逐來到此地時，把追趕而來的羅馬士兵變成了石頭而形成的。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>2</div><div>環狀石柱群</div><div>巨石祭壇</div><div class="List51b"><div>N51</div><div>W2</div></div><div>線索</div><div>馬林的手杖（發現物）</div><div></div><div></div><div>在有任命副官的情況下，船長和副官體力上升</div><div>7000</div><div>140</div><div>100</div><div></div><div>位於英國南部，被排列成直徑約120公尺之圓形的巨石群。巨石高約７公尺。據說大約是在5000年前開始建造，耗時1700年。到底是由古代居民建造的，還是具有高度文明的其他種族建造的，至今仍無法確定。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>3</div><div>羅馬競技場</div><div>N/A</div><div class="List51a"><div>N42</div><div>E11</div><div>（羅馬，遺跡）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>1000</div><div>-</div><div>14</div><div></div>
+          <div>古羅馬最大的圓形劇場、競技場。在此舉行與猛獸決鬥等節目。設置了水道設施和防水設備，也可以進行模擬海戰。
+          <br/><span>註：「舉行與猛獸決鬥等節目」原文為「剣奴や猛獣を戦わせるなどの見せ物が催された」，翻譯少了劍奴。</span></div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>4</div><div>麥卡那</div><div>麥卡那</div><div class="List51b"><div>N37</div><div>E22</div></div><div></div><div>N/A</div><div>寶物3</div><div></div><div></div><div>14000</div><div>280</div><div>200</div><div></div><div>身為希臘神話中的英雄而聞名的阿葛曼儂國王，他所統治之王國的中心地。在此地，由亞契安人創造的邁錫尼文明繁榮發展，在公元前13世紀達到了最鼎盛時期。麥卡那城的獅子門上刻著兩頭造型優美、正面相對的獅子，展現了亞契安人的藝術性和高超的技藝。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>5</div><div>巴特農神殿</div><div>巴特農神殿</div><div class="List51a"><div>N37</div><div>E23</div><div>（雅典，遺跡）</div></div><div>線索</div><div>伊吉司的盾（持有品）</div><div></div><div></div><div>需進行固定兵力的陸戰</div><div>12000</div><div>240</div><div>171</div><div></div><div>供奉雅典的守護神雅典娜的神殿。動員了所有當時希臘最好的藝術家們，在公元前432年完成的。它是將莊重的多利亞式外觀，和優美的愛奧尼亞式細部裝飾，巧妙結合的希臘建築最高傑作。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>6</div><div>德爾貝的神域</div><div>德爾貝的神域</div><div class="List51b"><div>N38</div><div>E21</div></div><div></div><div>黃金的豎琴（服飾品）</div><div></div><div></div><div>損失金幣5000（不足時則損失身上所有金幣）</div><div>13000</div><div>260</div><div>185</div><div></div><div>是在所有供奉希臘諸神的神殿中最富盛名者。三名女巫在此接受了阿波羅神的囑託。代表世界的中心，被稱作『肚臍』的石頭被放置於此。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>7</div><div>諾色斯</div><div>諾色斯</div><div class="List51b"><div>N35</div><div>E25</div></div><div></div><div>N/A</div><div>迷信4</div><div></div><div></div><div>14000</div><div>280</div><div>200</div><div></div><div>克里特島的米諾斯國王所統治之王國的宮殿遺址。建於公元前1900年，在公元前1650年重建之後，又因為公元前1375年的火災而燒毀了。在起伏的山丘上棟棟相連的許多房舍、圍繞在四處的走廊、以及所到之處都是看不見出口的空間設計，真是名符其實的迷宮。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>8</div><div>基沙的三座大金字塔</div><div>基沙的三座大金字塔<br/>埃及的金字塔</div><div class="List51b"><div>N30</div><div>E30</div></div><div></div><div>N/A</div><div>歷史9<br/>寶物6</div><div></div><div></div><div>25000</div><div>500</div><div>357</div><div>1519</div><div>古代埃及王朝的法老古夫王、卡夫拉王、曼卡拉王的陵墓。其中古夫王的陵墓最大，形成底邊230公尺，高147公尺，斜角約52度的非常正規的方錘形。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>9</div><div>獅身人面像</div><div>基沙的三座大金字塔<br/>埃及的金字塔</div><div class="List51b"><div>N30</div><div>E30</div></div><div></div><div>N/A</div><div>歷史8<br/>寶物6</div><div></div><div>需玩「獅身人面之謎」</div><div>6000</div><div>120</div><div>85</div><div>1519</div><div>守衛聖地埃及金字塔，外型為獅身人面的巨像。長度為57公尺，到頭頂的高度為20公尺，頭像是象徵古夫王的兒子卡夫拉王。是用建造金字塔的石料切割後的岩塊，雕刻製成的。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>10</div><div>帝王谷</div><div>帝王谷</div><div class="List51b"><div>N25</div><div>E31</div></div><div>線索</div><div>N/A</div><div>寶物4</div><div></div><div>選擇「向右轉」</div><div>9000</div><div>180</div><div>128</div><div></div><div>散佈在底比斯西岸的秘密的法老陵墓群。古埃及新王國時代的法老們，幾乎都埋葬在此地。少年法老圖唐卡門的陵墓，由於與其他法老相形之下規模較小，所以被人們所遺忘，也因而躲過了盜墓之災。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>11</div><div>盧克索神殿</div><div>底比斯的神殿群</div><div class="List51b"><div>N25</div><div>E31</div></div><div></div><div>死者書（書籍）</div><div>歷史12</div><div></div><div>証物可還返</div><div>24000</div><div>480</div><div>342</div><div></div><div>由可莫西阿蒙霍特普三世建立，拉姆塞二世擴建的古埃及新王國時代的大神殿建築。使用沙岩建造，構造美麗的列柱式回廊是它的特徵。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>12</div><div>卡納克神殿</div><div>底比斯的神殿群</div><div class="List51b"><div>N25</div><div>E31</div></div><div></div><div>N/A</div><div>歷史11</div><div></div><div></div><div>13000</div><div>260</div><div>185</div><div></div><div>由位在盧克索北部，以阿門大神殿為中心的四座神殿所組成。哈特舍普蘇特女王的花崗岩方尖碑高30公尺，是世界最大的。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>13</div><div>阿布．辛貝爾神殿</div><div>拉姆西斯二世的大神殿</div><div class="List51b"><div>N22</div><div>E31</div></div><div></div><div>女神像（船首像）</div><div></div><div></div><div>需單挑</div><div>35000</div><div>700</div><div>500</div><div></div><div>供奉古埃及第十九個王朝的第三代法老拉美西斯二世的神殿。在尼羅河西岸挖掘天然的沙岩層建造而成的。裝飾神殿正面的四座拉美西斯二世的石像，高度達20公尺。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>14</div><div>特洛伊</div><div>特洛伊</div><div class="List51b"><div>N39</div><div>E25</div></div><div></div><div>海倫的寶石（服飾品）</div><div></div><div></div><div></div><div>24000</div><div>480</div><div>342</div><div></div><div>傳說中曾經稱霸此地的普利阿姆斯王的城堡遺址。麥卡那的國王阿葛曼儂所率領的希臘軍隊，花費十年時間將其攻陷了。當時的情況，在荷馬所寫的『伊里亞德』中有所記載。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>15</div><div>伊述達門</div><div>伊述達門</div><div class="List51b"><div>N31</div><div>E45</div></div><div>線索</div><div>蘇美爾的黏土板（書籍）</div><div></div><div></div><div>証物可還返</div><div>65000</div><div>1300</div><div>928</div><div></div><div>供奉伊述達女神的門，是古代巴比倫王國的產物。牆壁上分上下七列，用黃、白兩色雕刻著象徵暴風雨之神的公牛，以及被稱為弗休姆修、蛇頭上長著犄角的守護龍。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>16</div><div>帕賽玻利斯</div><div>帕賽玻利斯</div><div class="List51b"><div>N29</div><div>E53</div></div><div>線索</div><div>N/A</div><div>寶物9</div><div></div><div></div><div>60000</div><div>1200</div><div>857</div><div></div><div>古代阿凱美奈司王朝，波斯的首府。從大流士一世統治時期起，開始建造。在底部500×400公尺，高10公尺多的壇基上，排列著代表波斯美術精華的『百柱之間』、『阿帕答那』等建築。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>17</div><div>摩享佐．達羅</div><div>印度的城堡</div><div class="List51b"><div>N27</div><div>E68</div></div><div>線索</div><div>石刻護身符（發現物）</div><div>寶物19</div><div></div><div></div><div>70000</div><div>1400</div><div>1000</div><div></div><div>方圓廣達5公里的印度文明最大城市遺址。在大小街道整齊劃分的城市中，用窯燒磚瓦建造的堅固建築，比比皆是。甚至連水井、浴池、下水道、沖水式廁所這些公共設施，也都一應俱全。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>18</div><div>吳哥窟</div><div>高棉的寺廟</div><div class="List51b"><div>N13</div><div>E103</div></div><div>線索</div><div>蛇神像（船首像）</div><div>歷史19</div><div></div><div></div><div>60000</div><div>1200</div><div>857</div><div></div><div>在12世紀初，由高棉國王獻給毗瑟弩神的印度教寺廟。是歷史上最大的宗教建築之一，邊長1500公尺，中央的塔有65公尺之高。在迴廊的牆上以及柱子上，密密麻麻的佈滿了細緻的雕刻，持續的訴說著印度教諸神的歷史。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>19</div><div>吳哥城</div><div>高棉的寺廟</div><div class="List51b"><div>N13</div><div>E103</div></div><div>線索</div><div>N/A</div><div>歷史18</div><div></div><div></div><div>35000</div><div>700</div><div>500</div><div></div><div>由吳哥朝的闍那跋摩七世，在12世紀末建造的宗教城市遺址。它位於吳哥廟的北方。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>20</div><div>雲崗石窟</div><div>雲崗石窟</div><div class="List51b"><div>N40</div><div>E113</div></div><div></div><div>白虎像（船首像）</div><div></div><div></div><div></div><div>80000</div><div>1600</div><div>1142</div><div></div><div>雲崗是在方圓大約一公里的斷崖上，開鑿出來的五十多個石窟，從西元５世紀後期，北魏的文成皇帝統治時開始，耗時三十五年才完成的佛教遺址。是東亞佛教美術的根源，也保留著乾馬太羅、笈多的影響。石佛高14公尺多。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>21</div><div>萬里長城</div><div>萬里長城</div><div class="List51b"><div>N41</div><div>E117</div></div><div></div><div>天龍像（船首像）</div><div></div><div></div><div>需單挑或進行陸戰</div><div>75000</div><div>1500</div><div>1071</div><div></div><div>全長數千公里、世界上獨一無二的長城。據說是秦朝的始皇帝，為抵禦北方民族入侵而建造的。到了明代，又進行了大規模的修築。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>22</div><div>乾陵</div><div>乾陵</div><div class="List51b"><div>N34</div><div>E108</div></div><div>線索</div><div>龍贈送的寶珠（服飾品）</div><div></div><div></div><div></div><div>84000</div><div>1680</div><div>1200</div><div></div><div>中國歷史上唯一的女皇帝武則天，和唐朝第三代皇帝高宗的陵墓。建於西元７世紀。由東西南北四座門所圍繞的陵園，外形為邊長約1.5公里的正方形。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>23</div><div>祐國寺鐵塔</div><div>景教</div><div class="List51a"><div>N34</div><div>E114</div><div>（開封，寺院）</div></div><div></div><div>N/A</div><div>宗教33</div><div></div><div></div><div>12000</div><div>-</div><div>171</div><div></div><div>11世紀中期，建造於中國古都開封的石塔。它廢除了固有的裝飾，樣式簡樸，因塗成鐵色而得名。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>24</div><div>武寧王陵</div><div>武寧王陵</div><div class="List51b"><div>N36</div><div>E126</div></div><div></div><div>烏羅冠的金花（服飾品）</div><div></div><div></div><div></div><div>65000</div><div>1300</div><div>928</div><div></div><div>西元６世紀時的百濟武寧王的陵墓。墓室為拱型頂，南北長4.2公尺，東西長2.72公尺，高2.93公尺。用雕著蓮花紋的紅磚，堆疊而成的。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>25</div><div>登呂遺跡</div><div>富饒的村莊</div><div class="List51b"><div>N34</div><div>E138</div></div><div></div><div>仙女的彩帶（服飾品）</div><div></div><div></div><div></div><div>62000</div><div>1240</div><div>885</div><div></div><div>日本彌生時代的遺址。以農耕部落而聞名，一塊田的面積與同時代其他村落的相比，足足大上20至30倍，這種例子是絕無僅有的。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>26</div><div>婆羅浮屠</div><div>爪哇的巨大佛塔</div><div class="List51a"><div>S6</div><div>E106</div><div>（巴塔姆，寺院）</div></div><div>線索</div><div>獅子像（船首像）</div><div></div><div></div><div>花費金幣100</div><div>80000</div><div>1600</div><div>1142</div><div></div><div>世界最大的佛教遺址。是於西元９世紀時由夏義連都拉王朝建造而成的。在地基呈階梯狀的金字塔上排列著許多佛塔，使整體的外貌形成塔狀。受印度笈多美術的影響，九層迴廊的壁畫上共有2000個浮雕。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>27</div><div>圖拉台廟浮雕</div><div>圖拉戰士石像</div><div class="List51b"><div>N20</div><div>W100</div></div><div></div><div>阿茲特克族短劍（武器）</div><div></div><div></div><div></div><div>45000</div><div>900</div><div>642</div><div></div>
+          <div>線條粗獷但強勁有力的托爾特克雕刻。
+          <span>註：原文最後尚有「人身供犠の風習は、洗練された文化を持ちながらも、勇猛で好戦的なトルテカ族により始まったと言われている」，意為：據說活人祭祀的習俗起源於托爾特克人，儘管他們的文化很複雜，但他們卻很勇敢、好戰。</span></div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>28</div><div>帕卡爾王陵墓</div><div>翡翠面具</div><div class="List51b"><div>N18</div><div>W92</div></div><div></div><div>波波爾．凡伏繪圖本（書籍）</div><div>寶物24</div><div></div><div>証物可還返</div><div>25000</div><div>500</div><div>357</div><div></div><div>沈睡在熱帶雨林中的古代馬雅文化遺址。碑銘的神殿是在西元692年建造，以作為帕卡爾國王的墓地。建在高30公尺左右的九級金字塔上，周圍牆壁上刻滿了故去國王的頭像。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>29</div><div>那斯科地面畫</div><div>大型地面繪畫</div><div class="List51b"><div>S15</div><div>W75</div></div><div></div><div>鷲彫像（船首像）</div><div></div><div></div><div></div><div>65000</div><div>1300</div><div>928</div><div></div><div>殘存於南美秘魯的帕爾帕河谷地面上的巨大地面畫。去除掉含有鐵分的變色地面沙礫，在地面上畫著長達100公尺的鳥、魚、蜘蛛等動物。不從高空中無法窺看全貌的巨大地面畫，究竟那斯科人是怎麼畫出來的，至今仍是個謎。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>30</div><div>梯阿瓦納呵</div><div>梯阿瓦那呵</div><div class="List51b"><div>S16</div><div>W69</div></div><div></div><div>黃金耳環（服飾品）</div><div></div><div></div><div></div><div>55000</div><div>1100</div><div>785</div><div></div><div>安第斯古典時期的巨大神殿遺址，位於中南美。在梯阿瓦那呵的代表性建築『月亮金字塔』的頂上，有房屋的地基、蓄水槽、排水溝等。梯阿瓦那呵的整個城市，是根據太陽和月亮的運行有計劃地設計的。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>31</div><div>車臣．伊查的金字塔式台廟</div><div>聖人約定的城市</div><div class="List51b"><div>N20</div><div>W88</div></div><div>線索</div><div>佩列西阿奴斯古抄本（書籍）</div><div>歷史32<br/>歷史33</div><div></div><div>証物可還返</div><div>32000</div><div>640</div><div>457</div><div></div><div>馬雅文明時代的庫庫魯安國王的金字塔。前後左右各有91級，共計364級臺階，加上最上面一級代表著一年的天數。臺階的最下面雕刻著長羽毛的蟒神庫札爾科阿魯。據說在春分的傍晚，可以看到在夕陽西照下現身的長羽蟒神。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>32</div><div>戰士神殿</div><div>聖人約定的城市</div><div class="List51b"><div>N20</div><div>W88</div></div><div>線索</div><div>N/A</div><div>歷史31<br/>歷史33</div><div></div><div></div><div>12000</div><div>240</div><div>171</div><div></div>
+          <div>是模仿曾經是托爾特克文化中心的墨西哥圖拉城的建築。經由神殿內的壁畫就可以知道，這個神殿是由托爾特克人建造的。
+          <br/><span>註１：第一句「……的建築」後尚有一句「最上部のチャックモールの石像は、生贄の心臓を載せるためのものである」，意為：頂部的查克穆爾石像曾被用來盛放祭品的心臟。</span>
+          <br/><span>註２：「神殿內的壁畫」原文為「神殿内の壁画にはトルテカがマヤを侵略する様子が描かれ」，意為：神殿內的壁畫描繪了托爾特克人入侵馬雅人的場景。</span></div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>33</div><div>馬雅古天文臺</div><div>聖人約定的城市</div><div class="List51b"><div>N20</div><div>W88</div></div><div>線索</div><div>N/A</div><div>歷史31<br/>歷史32</div><div></div><div></div><div>20000</div><div>400</div><div>285</div><div></div><div>擁有一座圓頂，高約13公尺。建造於馬雅後期，用來觀測太陽、月亮、星星的運行。在頂部觀測室的牆上開了一個細長的窗戶，用來當作瞄準線。名稱有海螺的意思。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>34</div><div>巫師的金字塔</div><div>希伯拉的七座城市</div><div class="List51b"><div>N20</div><div>W90</div></div><div>線索</div><div>特洛阿農古抄本（書籍）</div><div></div><div></div><div>証物可還返</div><div>90000</div><div>1800</div><div>1285</div><div></div><div>橢圓形坡度陡峭的金字塔神殿。位於馬雅文明曾經興盛過的烏舒瑪爾，頂部入口是仿照龍蛇張嘴的形狀而建的。傳說中，在很久以前曾有個會魔法的老太婆住在此地，因而據此命名。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>35</div><div>普韋布洛城</div><div>石造村莊</div><div class="List51b"><div>N38</div><div>W112</div></div><div></div><div>火神像（船首像）</div><div></div><div></div><div></div><div>53000</div><div>1060</div><div>757</div><div></div>
+          <div>阿那薩吉族在919～1067年間興建的石造集體住宅群。位於北美的科羅拉多州。在半徑100多公尺的半圓內，800多間長方形的房屋像蜂巢般的重疊在一起。據說最多曾有1200人生活在那裡。
+          <span>註：原文最後尚有「“キヴァ”と呼ばれる円形の地下室は、宗教的、政治的な集会場であった。」意為：被稱為「基瓦」的圓形地下室是宗教和政治聚會場所。</span></div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>36</div><div>太陽金字塔</div><div>太陽的神殿</div><div class="List51b"><div>N19</div><div>W99</div></div><div></div><div>N/A</div><div>歷史37<br/>寶物22</div><div></div><div></div><div>60000</div><div>1200</div><div>857</div><div>1528</div><div>墨西哥的特奧蒂坎文化遺址。建造於１世紀的這個金字塔，底邊為216×228公尺，高68公尺，配合太陽的運行面向東西方向。象徵著宇宙的中心，生命的核心。</div></div>
+        <div class="List51" data-filter="v2"><div>歷史</div><div>37</div><div>月亮金字塔</div><div>太陽的神殿</div><div class="List51b"><div>N19</div><div>W99</div></div><div></div><div>N/A</div><div>歷史36<br/>寶物22</div><div></div><div></div><div>20000</div><div>400</div><div>285</div><div>1528</div>
+          <div>秘魯、安第斯地區的馬丘文化遺址。長150公尺、寬120公尺、高42公尺的規模，略遜於太陽金字塔。面對著被稱為『死者之路』的參道而興建。
+          <br/><span>註：應為墨西哥的特奧蒂坎文化遺址，遊戲內的說明錯誤。</span></div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>1</div><div>薩杜夫的頭盔</div><div>薩杜夫的頭盔</div><div class="List51b"><div>N54</div><div>W1</div></div><div></div><div>薩杜夫的頭盔（護具）</div><div></div><div>有</div><div></div><div>15000</div><div>300</div><div>214</div><div></div><div>英國黑暗時代的戰士頭盔。覆蓋全臉的全罩式，表面上鍍了一層薄薄的黃金為裝飾。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>2</div><div>約翰王的酒杯</div><div>英格蘭皇室的寶物</div><div class="List51a"><div>N53</div><div>E0</div><div>（海上）</div></div><div>線索</div><div>約翰王的酒杯（發現物）</div><div></div><div>有</div><div>需玩「釣魚遊戲」</div><div>18000</div><div>360</div><div>257</div><div></div><div>據說是12世紀英國的國王約翰在沃什灣遺失的財寶。上面有黃金浮雕和景泰藍。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>3</div><div>阿葛曼儂的面具</div><div>阿葛曼儂的面具</div><div class="List51b"><div>N37</div><div>E22</div></div><div></div><div>阿葛曼儂的面具（發現物）</div><div>歷史4</div><div>有</div><div>需玩「迷宮64之謎」</div><div>22000</div><div>440</div><div>314</div><div></div>
+          <div>在希臘的麥卡那出土的黃金面具。是麥卡那時代的英雄阿葛曼儂所擁有的。
+          <br/><span>註：「面具」的原文為「デスマスク」，即 death mask，指以石膏或蠟將死者的容貌保存下來的塑像。</span></div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>4</div><div>圖唐卡門的面具</div><div>少年王的秘寶</div><div class="List51b"><div>N25</div><div>E31</div></div><div>線索</div><div>圖唐卡門的面具（發現物）</div><div>歷史10</div><div>有</div><div></div><div>55000</div><div>1100</div><div>785</div><div></div>
+          <div>在帝王谷墓地中發現的圖唐卡門的黃金面具。由於此陵墓與其他的相形之下規模較小，所以免於被盜。
+          <br/><span>註：「面具」的原文為「デスマスク」，即 death mask，指以石膏或蠟將死者的容貌保存下來的塑像。</span></div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>5</div><div>羅塞塔石碑</div><div>古埃及的記錄</div><div class="List51b"><div>N31</div><div>E31</div></div><div></div><div>羅塞塔石碑（書籍）</div><div></div><div></div><div></div><div>5000</div><div>100</div><div>71</div><div></div>
+          <div>在亞歷山卓附近的羅塞塔發現的古埃及石碑。上段以神聖文字、中段以民用文字、下段以希臘文字等三種字體，書寫著讚揚埃及法老托勒密五世的文章。
+          <br/><span>註：「在亞歷山卓附近的羅塞塔發現」，前面尚有「ナポレオンがエジプトに遠征した際に」，意為：拿破崙入侵埃及時。</span></div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>6</div><div>埃及護身符</div><div>基沙的三座大金字塔<br/>埃及的金字塔</div><div class="List51b"><div>N30</div><div>E30</div></div><div></div><div>埃及護身符（發現物）</div><div>歷史8<br/>歷史9</div><div>有</div><div>需玩「獅身人面之謎」</div><div>15000</div><div>300</div><div>214</div><div>1519</div><div>象徵埃及人生命力的護身符。人們多用它來除魔、祈求幸運。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>7</div><div>薩爾貢王的頭像</div><div>薩爾貢王的頭像</div><div class="List51b"><div>N34</div><div>E43</div></div><div></div><div>薩爾貢王的頭像（發現物）</div><div></div><div>有</div><div></div><div>35000</div><div>700</div><div>500</div><div></div>
+          <div>約為西元前2350年左右的，阿卡都族的薩爾貢王的青銅頭像。
+          <br/><span>註：原文在「阿卡都族的薩爾貢王」前面尚有「シュメールを征服した」，意為：征服了蘇美。</span></div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>8</div><div>烏爾的黃金髮簪</div><div>烏爾的黃金髮簪</div><div class="List51b"><div>N30</div><div>E46</div></div><div></div><div>烏爾的黃金髮簪（發現物）</div><div>宗教24</div><div>有</div><div>需玩「聖杯之謎」</div><div>55000</div><div>1100</div><div>785</div><div></div><div>蘇美爾人的城市國家烏爾的布．阿比王妃的黃金髮簪。上面刻著斯基泰的騎士們戰鬥的場面。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>9</div><div>銀酒杯</div><div>銀酒杯</div><div class="List51b"><div>N29</div><div>E53</div></div><div>線索</div><div>銀酒杯（發現物）</div><div>歷史16</div><div>有</div><div>需玩「硬幣遊戲」</div><div>40000</div><div>800</div><div>571</div><div></div><div>西元前400年左右製成的銀製角形酒杯。酒杯底部裝飾著神獸翼獅。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>10</div><div>銀水壺</div><div>銀水壺</div><div class="List51b"><div>N32</div><div>E48</div></div><div>線索</div><div>銀水壺（發現物）</div><div></div><div>有</div><div></div><div>45000</div><div>900</div><div>642</div><div></div><div>蘇珊王朝的波斯工藝品。是4～6世紀的作品，可以看出東方傳統受到了希臘文化的影響。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>11</div><div>濕婆神像</div><div>濕婆神像</div><div class="List51a"><div>N16</div><div>E75</div><div>（比查浦，寺院）</div></div><div></div><div>濕婆神像（發現物）</div><div>民族4</div><div>有</div><div>需玩「婆羅門塔之謎」</div><div>56000</div><div>1120</div><div>800</div><div></div><div>表現印度教主神濕婆神舞蹈動作的雕像。濕婆是舞蹈之神。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>12</div><div>黃金象</div><div>黃金象</div><div class="List51a"><div>N16</div><div>E96</div><div>（庇谷，寺院）</div></div><div></div><div>黃金象（發現物）</div><div>民族5</div><div>有</div><div>需玩「婆羅門塔之謎」</div><div>65000</div><div>1300</div><div>928</div><div></div><div>14世紀阿瑜陀耶王朝的泰國工藝品。鑲嵌著各類寶石，與黃金共同散發著迷人的光芒。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>13</div><div>轉經輪</div><div>達賴喇嘛的宮殿</div><div class="List51a"><div>N32</div><div>E90</div><div>（拉薩，王宮）</div></div><div>線索</div><div>轉經輪（發現物）</div><div>民族7</div><div>有</div><div>需玩「婆羅門塔之謎」</div><div>15000</div><div>300</div><div>214</div><div></div><div>在西藏使用的轉輪形佛具。在旋轉的筒中放入寫著經文的紙片，據說持續旋轉此筒，就會得到與念誦經文相同的效果。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>14</div><div>金縷玉衣</div><div>金縷玉衣<br/>秦始皇陵</div><div class="List51b"><div>N36</div><div>E110</div></div><div></div><div>金縷玉衣（發現物）</div><div></div><div>有</div><div></div><div>87000</div><div>1740</div><div>1242</div><div></div>
+          <div>中國漢代的作品。是用金線將2500片的翡翠玉片縫在一起，製成燦爛奪目的單衣。
+          <br/><span>註：「漢代的作品」，原文為「漢代の上流貴族の埋葬品」，意為：漢代上層貴族的陪葬品。</span></div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>15</div><div>四羊方尊</div><div>商周的青銅器</div><div class="List51b"><div>N36</div><div>E114</div></div><div></div><div>四羊方尊（發現物）</div><div></div><div>有</div><div></div><div>68000</div><div>1360</div><div>971</div><div></div><div>殷商文明的產物。是個盛酒的杯子。青銅製，雕刻著面向四方的美麗羊形圖案。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>16</div><div>明代景泰藍</div><div>中國景泰藍</div><div class="List51a"><div>N40</div><div>E116</div><div>（北京，王宮）</div></div><div>線索</div><div>明代景泰藍（發現物）</div><div>民族16</div><div>有</div><div></div><div>76000</div><div>1520</div><div>1085</div><div></div><div>明朝景泰年間，景泰藍的工藝製作達到顛峰時期的作品，附有耳環。所謂景泰藍，就是將玻璃性質的釉，溶解固定在金屬表面的製作方法。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>17</div><div>地動儀</div><div>地動儀</div><div class="List51b"><div>N36</div><div>E120</div></div><div></div><div>地動儀（發現物）</div><div></div><div>有</div><div></div><div>74000</div><div>1480</div><div>1057</div><div></div><div>後漢科學家張衡所製作的地震儀。一旦發生地震，在面朝8個方向的龍中，面對震源方向的龍嘴中的珠子，就會掉落到下方蟾蜍的口中。它的精密程度很高，對於人感覺不到的無感地震也會有所反應。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>18</div><div>白琉璃碗</div><div>白琉璃碗</div><div class="List51b"><div>N34</div><div>E135</div></div><div></div><div>白琉璃碗（發現物）<br/>鏈錘鐮刀（武器）</div><div></div><div>有</div><div>需單挑，勝利後再陸戰</div><div>79000</div><div>1580</div><div>1128</div><div></div><div>4～5世紀製作的雕花玻璃碗。現存於日本正倉院。風格受到了蘇珊王朝波斯的影響。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>19</div><div>地母神像</div><div>印度的城堡</div><div class="List51b"><div>N27</div><div>E68</div></div><div>線索</div><div>地母神像（發現物）</div><div>歷史17</div><div>有</div><div></div><div>14000</div><div>280</div><div>200</div><div></div><div>在摩享佐．達羅發現的雕像。表現出與世界的地母神像共通的豐滿女性造型。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>20</div><div>邪馬臺國金印</div><div>倭國金印</div><div class="List51b"><div>N33</div><div>E130</div></div><div></div><div>邪馬臺國金印（發現物）<br/>忍者的黑裝束（護具）</div><div></div><div>有</div><div>需陸戰</div><div>82000</div><div>1640</div><div>1171</div><div></div><div>邪馬臺國的女王卑彌呼，於239年受封於中國漢代魏皇帝的金印。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>21</div><div>太陽的石碑</div><div>太陽帝國</div><div class="List51a"><div>N19</div><div>W100</div><div>（提歐奎塔蘭/墨西哥）</div></div><div></div><div>太陽的石碑（發現物）</div><div>民族26</div><div>有</div><div></div><div>8000</div><div>160</div><div>114</div><div>1521</div><div>代表太陽和四個時代的圓盤狀石碑。它是美洲阿玆特克文明的遺產。它告訴了人們阿玆特克人令人吃驚的天文學知識。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>22</div><div>水晶頭蓋骨</div><div>水晶頭蓋骨</div><div class="List51b"><div>N19</div><div>W99</div></div><div></div><div>水晶頭蓋骨（發現物）</div><div>歷史36<br/>歷史37</div><div>有</div><div>需玩「箭頭立方體之謎」</div><div>70000</div><div>1400</div><div>1000</div><div>1528</div>
+          <div>在美洲中部的馬雅遺址中發現的水晶頭蓋骨。是馬雅人在宗教儀式上使用的物品。
+          <br/><span>註：原文最後尚有「神に捧げた生け贄の魂を鎮めるという」，意為：據說用活人獻祭可以安撫神靈。</span></div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>23</div><div>西佩特提克神的面具</div><div>黃金鄉埃爾德雷德</div><div class="List51b"><div>N6</div><div>W73</div></div><div></div><div>西佩特提克神的面具（發現物）</div><div></div><div>有</div><div>獲得金幣100,000</div><div>98000</div><div>1960</div><div>1400</div><div></div><div>居住在墨西哥北部的美西卡族所製作的黃金面具。它是埃爾德雷德(其布恰王國)的財寶。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>24</div><div>翡翠面具</div><div>翡翠面具</div><div class="List51b"><div>N17</div><div>W91</div></div><div></div><div>翡翠面具（發現物）</div><div>歷史28</div><div>有</div><div>需玩「箭頭立方體之謎」</div><div>63000</div><div>1260</div><div>900</div><div></div><div>在美洲中部的帕卡爾王陵墓遺址中發現，由翡翠和黑曜岩製成的面具。是帕卡爾國王的殉葬品。</div></div>
+        <div class="List51" data-filter="v3"><div>寶物</div><div>25</div><div>西康的黃金大面具</div><div>黃金帝國</div><div class="List51a"><div>S13</div><div>W71</div><div>（庫斯科）</div></div><div></div><div>西康的黃金大面具（發現物）</div><div>民族27</div><div>有</div><div></div><div>80000</div><div>1600</div><div>1142</div><div>1533</div><div>是10～11世紀在秘魯北部沿岸地區繁榮發展過的，西康文明的黃金面具。是從洛洛神殿的墓地中出土的。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>1</div><div>傑羅尼莫修道院</div><div>N/A</div><div class="List51a"><div>N38</div><div>W9</div><div>（里斯本，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>300</div><div>-</div><div>10</div><div></div><div>在大航海最盛行時代所建造，代表里斯本的教會。水手們在這個修道院中祈禱航海的平安。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>2</div><div>聖雅哥大教堂</div><div>N/A</div><div class="List51a"><div>N43</div><div>W8</div><div>（科盧納，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div>需先發現「聖施爾南教堂」</div><div>500</div><div>-</div><div>10</div><div></div><div>建造於亞哥．迪．肯波拉斯拉的教堂，是西班牙的第一個大教堂，此城市由於是基督教十二信徒之一的聖雅各的陵墓所在地，因而被視為聖地。於1074年在主教赫爾米列斯的監督下建造的大教堂，可以說是集羅馬式朝拜教堂的大成。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>3</div><div>希拉魯達塔</div><div>N/A</div><div class="List51a"><div>N37</div><div>W6</div><div>（塞維爾，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>300</div><div>-</div><div>10</div><div></div>
+          <div>在12世紀時所建造的伊斯蘭清真寺的尖塔。後來，清真寺改建成哥德式教堂，在塔頂上裝置了鐘樓。
+          <br/><span>註：「後來」原文為「キリスト教徒による再征服の後」，意為：基督教收復失地之後。</span></div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>4</div><div>巴黎聖母院</div><div>N/A</div><div class="List51a"><div>N48</div><div>E2</div><div>（巴黎，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>600</div><div>-</div><div>10</div><div></div><div>即使是在早期的哥德式建築中，也算是最厚重且雄偉的傑作。從外壁延伸出去的飛樑，是為了避免重壓而精心設計的。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>5</div><div>查特理斯大教堂</div><div>N/A</div><div class="List51a"><div>N49</div><div>E0</div><div>（盧昂，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>500</div><div>-</div><div>10</div><div></div><div>呈獻給聖母瑪麗亞，享譽世界的哥德式建築傑作，位在巴黎的近郊。工匠、技術人員們僅僅用了30年的時間，就完成了這座令人驚嘆不已的大教堂。其中，『聖母瑪麗亞』的彩繪玻璃窗，可以說是至寶中的至寶。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>6</div><div>聖馬坦教堂</div><div>N/A</div><div class="List51a"><div>N47</div><div>E0</div><div>（土爾，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>600</div><div>-</div><div>10</div><div></div><div>11世紀時建造於法國的土爾。為了容納更多的朝拜者，採用了將禮拜堂所在的後殿，與朝向南北擴展的側廊相連的結構，成為了其他朝拜教堂的典範。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>7</div><div>聖施爾南教堂</div><div>N/A</div><div class="List51a"><div>N43</div><div>E1</div><div>（土魯斯，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div>需先發現「聖馬坦教堂」</div><div>600</div><div>-</div><div>10</div><div></div><div>11世紀時建造於法國的土魯斯的朝拜教堂。內部以七塊大理石分隔，大理石的表面有貝爾納圖斯．吉爾德以尼斯製作的羅馬式雕刻。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>8</div><div>米蘭大教堂</div><div>N/A</div><div class="List51a"><div>N45</div><div>E9</div><div>（米蘭，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>600</div><div>-</div><div>10</div><div></div><div>被稱為多摩大教堂。是個擁有高達108.5公尺尖塔的大寺院，在哥德式建築中堪稱世界第一。窗子很大，裝飾著漂亮的彩繪玻璃。從14世紀開始建造，直到19世紀才建成。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>9</div><div>聖瑪麗亞．菲奧列大教堂</div><div>N/A</div><div class="List51a"><div>N43</div><div>E11</div><div>（佛羅倫斯，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>600</div><div>-</div><div>10</div><div></div><div>可以說是已經成為義大利佛羅倫斯之象徵的教堂。它有由布魯內雷斯基設計建造的半圓形教堂，旁邊建有喬托所設計的鐘樓。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>10</div><div>比薩斜塔</div><div>N/A</div><div class="List51a"><div>N43</div><div>E10</div><div>（比薩，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>600</div><div>-</div><div>10</div><div></div><div>美麗的白塔。自從建造時地基的一側陷入地面以來，每年都在一點點的逐漸傾斜中。據說後來伽利略曾經在此進行了自由落體的實驗。聳立在它旁邊的大教堂，是12世紀中期的羅馬式建築。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>11</div><div>聖瑪麗亞．馬修雷教堂</div><div>N/A</div><div class="List51a"><div>N42</div><div>E11</div><div>（羅馬，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>600</div><div>-</div><div>10</div><div></div><div>５世紀時建造於羅馬。長方形的平面和內部兩側的列柱上，都充分展現了綜合羅馬時代，公共建築潮流的長方形會堂建築特點。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>12</div><div>蒙列阿來大教堂</div><div>N/A</div><div class="List51a"><div>N38</div><div>E13</div><div>（巴勒摩，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>600</div><div>-</div><div>10</div><div></div>
+          <div>12世紀的建築。由諾曼人建造，巧妙地將截然不同的東西文化融合在一起。
+          <br/><span>註：「由諾曼人建造」原文為「イスラム人からシチリア島を奪ったノルマン人によって建てられた」，意為：由從穆斯林手中奪取西西里島的諾曼人所建造的。</span></div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>13</div><div>達拉姆大教堂</div><div>N/A</div><div class="List51a"><div>N53</div><div>W0</div><div>（約克，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>700</div><div>-</div><div>10</div><div></div>
+          <div>諾曼人在11世紀所建造，是羅馬式建築的傑作。以拱型屋頂、連拱裝飾等威嚴的造型而聞名。
+          <br/><span>註：「諾曼人在11世紀所建造」原文為「アングロ・サクソン人のイギリスを征服したノルマン人が11世紀に建設した」，意為：由征服盎格魯撒克遜英國的諾曼人於11世紀建造的。</span></div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>14</div><div>聖馬丁教堂</div><div>N/A</div><div class="List51a"><div>N54</div><div>E19</div><div>（科尼斯柏，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>700</div><div>-</div><div>10</div><div></div><div>12世紀的德國羅馬式建築。還殘留著查理曼王朝建築的式樣。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>15</div><div>木造教堂</div><div>木造教堂</div><div class="List51b"><div>N46</div><div>E0</div></div><div></div><div>銀製十字架（服飾品）</div><div></div><div></div><div></div><div>8000</div><div>160</div><div>114</div><div></div>
+          <div>被稱為木造教堂。建築不是很高但縱深很長，平面呈長十字形，相對於牆壁的巨大，窗戶顯的很小。這個特徵是羅馬建築共通的。是12世紀莊重且威嚴的建築。
+          <br/><span>註１：發現物原文為「ポアチェ大聖堂」，意為：普瓦捷大教堂。</span>
+          <br/><span>註２：「被稱為木造教堂」原文為「ノートルダム＝ラ＝グランドと呼ばれる」，意為：被稱呼為大聖母院。</span></div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>16</div><div>聖米歇爾山</div><div>聖米歇爾山</div><div class="List51b"><div>N48</div><div>W1</div></div><div></div><div>朝聖十字架（服飾品）</div><div></div><div></div><div></div><div>6000</div><div>120</div><div>85</div><div></div>
+          <div>聖米歇爾是受大天使米迦勒的神喻而創立的聖地。位於法國北部的諾曼第地區。禮拜堂是在先前的教堂於11世紀遭火災燒毀後重建的。由莊重的羅馬式外觀迴廊，和華麗的哥德式正殿所組成。
+          <span>註：首句「聖米歇爾是受大天使米迦勒的神喻而創立的聖地」原文為「聖オーベールが、天使長ミカエルの神託を受けて創立した聖地。」，意為：這座聖地由聖奧貝爾在得到大天使米迦勒的神諭後建立。應為誤譯。</span></div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>17</div><div>木條教堂</div><div>北歐的木造教堂</div><div class="List51a"><div>N59</div><div>E10</div><div>（奧斯陸，教堂）</div></div><div>線索</div><div>魔槌（武器）</div><div></div><div></div><div></div><div>10000</div><div>200</div><div>142</div><div></div><div>建於12世紀的木條教堂，是斯堪的那維亞特有的典型木造教堂。整體鋪滿了魚鱗般的薄木板，給人一種東方的印象。內部裝飾著混合了基督教和北歐神話的雕刻。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>18</div><div>烏斯賓斯基教堂</div><div>俄羅斯教堂</div><div class="List51a"><div>N56</div><div>E36</div><div>（莫斯科，教堂）</div></div><div></div><div>東正教十字架（服飾品）</div><div></div><div></div><div></div><div>30000</div><div>600</div><div>428</div><div></div><div>受伊凡三世的邀請，由義大利建築家阿里斯多德．拉凡奇所設計的。五個圓頂的結構是它的特徵，位於莫斯科的克里姆林宮。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>19</div><div>聖索菲亞大教堂</div><div>聖索菲亞大教堂</div><div class="List51a"><div>N41</div><div>E29</div><div>（伊斯坦堡，教堂）</div></div><div>線索</div><div>聖槍（武器）</div><div></div><div></div><div></div><div>28000</div><div>560</div><div>400</div><div>1517</div>
+          <div>建於６世紀的拜占廷式教堂。聳立著四座尖塔，像是圍繞著擁有直徑30公尺圓頂的中央殿堂般。這些尖塔是在後來改成清真寺之後才增建的。
+          <br/><span>註：「是在後來改成清真寺之後才增建的」原文為「イスラム教徒の手によってモスクとなってからつけ加えられた」，意為：是在成為清真寺後由穆斯林添加的。</span></div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>20</div><div>聖蓋歐基教堂</div><div>普列斯特．約翰之國</div><div class="List51a"><div>N8</div><div>E38</div><div>（阿克森，教堂）</div></div><div></div><div>有插圖的聖經（書籍）</div><div></div><div></div><div>証物可還返</div><div>56000</div><div>1120</div><div>800</div><div></div><div>是由被伊斯蘭教國家包圍的孤立國家，古衣索比亞帝國所建造的。這個教堂也可以說是基督教的紀念碑。是將天然的岩石敲碎後，建造成十字架的形狀。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>21</div><div>洞窟修道院</div><div>洞窟修道院</div><div class="List51b"><div>N38</div><div>E29</div></div><div>線索</div><div>聖殿騎士團的鎧甲（護具）</div><div>宗教32</div><div></div><div></div><div>40000</div><div>800</div><div>571</div><div></div><div>將圓錐形的岩石山挖空而建成的，廣達20萬平方公里的聚集地。岩石山全都是受到火山岩的雨水侵蝕，長年累月自然形成的壯觀景色。以『聖巴爾貝拉教堂』為首，有許多的岩窟教堂。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>22</div><div>聖墳墓教堂</div><div>聖墳墓教堂</div><div class="List51a"><div>N32</div><div>E34</div><div>（耶路撒冷，教堂）</div></div><div>線索</div><div>死海抄本（書籍）</div><div></div><div></div><div>証物可還返</div><div>35000</div><div>700</div><div>500</div><div>1519</div>
+          <div>由君士坦丁一世建造的壯麗教堂，建在耶路撒冷的戈爾戈塔之地。正殿是圓形屋頂，禮拜堂是由中殿以及兩側的側廊所組成。來自羅馬帝國各地的朝拜者都來此朝拜。
+          <br/><span>註：「建在耶路撒冷的戈爾戈塔之地」原文為「キリストが十字架にかけられたエルサレムのゴルゴタの地に建てられた」，意為：建在耶穌被釘十字架的戈爾戈塔之地。</span></div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>23</div><div>岩石神殿</div><div>以東人的城市<br/>奈巴蒂阿的洞窟城市</div><div class="List51b"><div>N30</div><div>E34</div></div><div></div><div>黃金蘋果（服飾品）</div><div></div><div></div><div></div><div>45000</div><div>900</div><div>642</div><div></div><div>位於希臘文化時代由奈巴蒂阿人雕刻岩壁而建造的約旦城中。『岩洞廟』在希臘語中，是『岩石』的意思。建築形式受希臘、羅馬的影響。有挖掘出無數十字架的洞窟，說明了過去基督教曾經扎根於此。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>24</div><div>月神聖塔</div><div>卡爾迪亞的烏爾聖塔</div><div class="List51b"><div>N30</div><div>E46</div></div><div></div><div>N/A</div><div>寶物8</div><div></div><div> </div><div>50000</div><div>1000</div><div>714</div><div></div><div>此座聖塔是供奉月神南奈爾，於西元前2100年左右，由蘇美爾國王烏爾．南姆所建造。共計三層的結構，最上面建有拜神殿。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>25</div><div>諾亞的方舟</div><div>諾亞的方舟</div><div class="List51b"><div>N37</div><div>E41</div></div><div>線索</div><div>希望的鑽石項鍊（服飾品）</div><div></div><div></div><div></div><div>200000</div><div>4000</div><div>2857</div><div></div><div>根據舊約聖經『創世紀』中的記載，這是一艘在大洪水中，用來挽救得到上帝恩惠的人和動物的大船。據說是長150公尺，寬25公尺，高15公尺，排水量為6萬噸的超級大船。一般即使再大的帆船，頂多也只有1000噸的排水量，由此可見這艘船有多龐大了。龍骨是紅褐色，非常粗壯，表面還塗上了樹脂。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>26</div><div>巴比倫塔</div><div>巴比倫塔</div><div class="List51b"><div>N31</div><div>E44</div></div><div>線索</div><div>漢摩拉比法典石碑（發現物）</div><div></div><div></div><div></div><div>240000</div><div>4800</div><div>3428</div><div></div><div>在舊約聖經『創世紀』中有記載的塔。建造此塔的人們由於受上帝的懲罰，言語錯亂彼此無法溝通，因而沒能建成此塔就散往世界各地。據說世界上的各種語言，就是在這時候形成的。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>27</div><div>聖索菲亞教堂</div><div>俄羅斯教堂</div><div class="List51a"><div>N50</div><div>E30</div><div>（基輔，教堂）</div></div><div>線索</div><div>N/A</div><div></div><div></div><div></div><div>18000</div><div>360</div><div>257</div><div></div><div>建於1037年，代表俄羅斯的拜占廷式教堂。比拜占廷式空間寬廣，有九個側廊和超過十三個圓頂。弗拉基米爾一世確立了以希臘正教為國教，遂由俄羅斯繼承並發展了拜占廷帝國的流派。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>28</div><div>聖馬可大教堂</div><div>N/A</div><div class="List51a"><div>N45</div><div>E12</div><div>（威尼斯，教堂）</div></div><div></div><div>N/A</div><div></div><div></div><div>名聲需6000以上</div><div>1500</div><div>-</div><div>21</div><div></div><div>從11世紀～14世紀，由希臘人在威尼斯所建造。十字型的平面和大圓頂，華麗的馬賽克鑲嵌工藝，都是中期拜占廷的典型風格。可以看出東方貿易帶給拜占廷的影響。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>29</div><div>聖伯多祿大教堂</div><div>N/A</div><div class="List51a"><div>N42</div><div>E11</div><div>（羅馬，王宮）</div></div><div></div><div>N/A</div><div></div><div></div><div>名聲需8000以上</div><div>3000</div><div>-</div><div>42</div><div></div><div>由君士坦丁大帝建造，羅馬、梵蒂岡的代表性教堂。是羅馬教皇直接管轄的世界中，最大的教堂。經過改建的中央正殿，呈希臘十字架形的大圓頂集中形式，是代表了文藝復興時期的義大利巴洛克式建築。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>30</div><div>亞瑟王的聖杯</div><div>亞瑟王的聖杯</div><div class="List51b"><div>N64</div><div>W18</div></div><div></div><div>亞瑟王的聖杯（發現物）</div><div></div><div>有</div><div></div><div>62000</div><div>1240</div><div>885</div><div></div><div>基督在最後的晚餐中所使用的聖杯。是亞瑟王和他屬下的圓桌武士們追尋的物品。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>31</div><div>聖史蒂芬的皇冠</div><div>聖史蒂芬的皇冠</div><div class="List51b"><div>N42</div><div>E34</div></div><div>線索</div><div>聖史蒂芬的皇冠（發現物）</div><div></div><div>有</div><div></div><div>43000</div><div>860</div><div>614</div><div></div><div>馬扎爾人的王國，匈牙利的王權象徵。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>32</div><div>聖遺物箱</div><div>聖遺物箱</div><div class="List51b"><div>N38</div><div>E28</div></div><div>線索</div><div>聖遺物箱（發現物）</div><div>宗教21</div><div>有</div><div></div><div>39000</div><div>780</div><div>557</div><div></div><div>收藏聖遺物的箱子。是以比利時的列日為中心所發展之工藝的金屬藝品，作工非常精美。裡面裝著聖體布，據說是用來包裹基督遺體的。不知為何，基督的影像清晰地殘留在布上。</div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>33</div><div>景教十字架</div><div>景教</div><div class="List51a"><div>N33</div><div>E115</div><div>（開封，寺院）</div></div><div></div><div>景教十字架（服飾品）</div><div>歷史23</div><div></div><div></div><div>89000</div><div>1780</div><div>1271</div><div></div>
+          <div>據說是得自聶斯托利派的基督教傳教士的銀製十字架。聶斯托利派經波斯傳入唐朝時期的中國，被稱為景教，受到了當時中國皇帝的保護。
+          <br/><span>註：原文最後尚有「845年に弾圧を受けるまでの200余年、景教は繁栄を極めた」，意為：景教興盛了200多年，直到845年遭受迫害。</span></div></div>
+        <div class="List51" data-filter="v4"><div>宗教</div><div>34</div><div>極光</div><div>天的簾幕</div><div class="List51a"><div>N74</div><div>E22</div><div>（海上）</div></div><div></div><div>天使像（船首像）</div><div></div><div></div><div></div><div>62000</div><div>1240</div><div>885</div><div></div><div>由太陽風的帶電粒子所產生的發光現象。尤其以原色和白色的美麗幕狀物最為著名。是在範艾倫輻射帶(磁力層)薄的極地地區，可以見到的現象。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>1</div><div>稻米</div><div>印度的穀物</div><div class="List51b"><div>N22</div><div>E89</div></div><div>線索</div><div>稻苗（發現物）</div><div></div><div></div><div></div><div>36000</div><div>720</div><div>514</div><div></div><div>稻子的果實。是在世界上各地都很為人所熟悉的糧食。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>2</div><div>玉蜀黍</div><div>新大陸的穀物</div><div class="List51b"><div>N15</div><div>W89</div></div><div>線索</div><div>玉蜀黍種子（發現物）</div><div></div><div></div><div></div><div>40000</div><div>800</div><div>571</div><div>1528</div><div>原產於中南美的稻科糧食。除了食用之外，還適合於做飼料。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>3</div><div>馬鈴薯</div><div>馬鈴薯</div><div class="List51b"><div>S0</div><div>W79</div></div><div>線索</div><div>馬鈴薯苗（發現物）</div><div></div><div></div><div></div><div>35000</div><div>700</div><div>500</div><div>1534</div><div>原產於南美安第斯山地的茄子科作物。略帶圓形、表面凹凸不光滑。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>4</div><div>胡椒</div><div>胡椒</div><div class="List51c">到達任何一個印度港口</div><div>簽約</div><div>胡椒粒（發現物）</div><div>地理3</div><div></div><div></div><div>100000</div><div>2000</div><div>-</div><div>1499</div><div>原產於印度南部的常綠樹的果實。是一種貴重的調味料，非常辣。用於保存肉類等食品。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>5</div><div>丁香</div><div>丁香</div><div class="List51c">進入安波那或特納提港口</div><div>簽約</div><div>丁香粒（發現物）</div><div>地理5</div><div></div><div></div><div>115000</div><div>2300</div><div>-</div><div></div><div>原產於摩鹿加群島的熱帶常綠喬木的果實。被用來作為藥材、香料和染料。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>6</div><div>肉桂</div><div>肉桂</div><div class="List51b"><div>N10</div><div>E76</div></div><div>線索</div><div>肉桂樹（發現物）</div><div></div><div></div><div></div><div>90000</div><div>1800</div><div>1285</div><div></div><div>肉桂樹是原產於印度支那的常綠喬木，將樹皮晾乾後製成的。樹皮為墨綠色，有香氣和辣味，用來作為調味料。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>7</div><div>甜椒</div><div>新香料</div><div class="List51b"><div>N17</div><div>W98</div></div><div>線索</div><div>甜椒果（發現物）</div><div></div><div></div><div></div><div>58000</div><div>1160</div><div>828</div><div>1522</div><div>原產於南美的香料。散發著混合了肉桂、丁香、豆蔻的香氣，被當作調味料使用。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>8</div><div>咖啡</div><div>回教徒的活力飲料</div><div class="List51b"><div>N23</div><div>E58</div></div><div>線索</div><div>咖啡樹（發現物）</div><div></div><div></div><div></div><div>40000</div><div>800</div><div>571</div><div></div><div>原產於非洲的常綠喬木。把它的種子炒熟後磨成粉末，再用熱水沏開濾過後飲用。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>9</div><div>茶</div><div>茶</div><div class="List51a"><div>N25</div><div>E118</div><div>（泉州，交易所）</div></div><div></div><div>茶葉（發現物）</div><div></div><div></div><div></div><div>60000</div><div>1200</div><div>857</div><div></div><div>原產於東南亞的常綠灌木。把它的嫩葉蒸過放涼，再炒過後加水飲用。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>10</div><div>可可</div><div>新大陸的強壯果實</div><div class="List51b"><div>N17</div><div>W95</div></div><div>線索</div><div>可可豆（發現物）</div><div></div><div></div><div></div><div>56000</div><div>1120</div><div>800</div><div>1531</div><div>原產於中南美的常綠喬木。可以用它的種子製成巧克力和可可。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>11</div><div>煙草</div><div>菸草</div><div class="List51a"><div>N18</div><div>W69</div><div>（聖多明哥，酒館）</div></div><div></div><div>煙草葉（發現物）</div><div></div><div></div><div></div><div>32000</div><div>640</div><div>457</div><div>1504</div><div>原產於南美的茄子科植物。將葉子晾乾後讓其發酵，再點火吸食。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>12</div><div>生絲</div><div>蠶</div><div class="List51b"><div>N32</div><div>E120</div></div><div>線索</div><div>蠶（發現物）</div><div></div><div></div><div></div><div>105000</div><div>2100</div><div>1500</div><div></div><div>從蠶這種昆蟲的蛹，也就是蠶繭中提取纖維製成的絲。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>13</div><div>骨董</div><div>骨董</div><div class="List51a"><div>N32</div><div>E34</div><div>（耶路薩冷）</div></div><div></div><div>太古骨董品（發現物）</div><div></div><div></div><div>花費金幣600</div><div>25000</div><div>500</div><div>357</div><div>1519</div><div>具有稀有價值、美術價值的古代器具和古代美術品。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>14</div><div>地毯</div><div>地毯</div><div class="List51a"><div>N32</div><div>E51</div><div>（伊斯巴罕，市集）</div></div><div></div><div>手織地毯（發現物）</div><div></div><div></div><div>花費金幣500</div><div>50000</div><div>1000</div><div>714</div><div></div><div>毛織品的一種。有著長毛的厚重織物，用來作為鋪在地上的墊子。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>15</div><div>花紗布</div><div>花紗布</div><div class="List51a"><div>N11</div><div>E75</div><div>（坎納諾爾，交易所）</div></div><div></div><div>高級花紗布（發現物）</div><div></div><div></div><div>花費金幣500</div><div>40000</div><div>800</div><div>571</div><div>1509</div><div>用各種顏色織出人物、鳥獸等的圖案，或是印在棉布或絲綢的印染織品。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>16</div><div>麝香</div><div>麝香</div><div class="List51a"><div>N20</div><div>E39</div><div>（麥加，市集）</div></div><div></div><div>麝香香水（發現物）</div><div></div><div></div><div>花費金幣400</div><div>42000</div><div>840</div><div>600</div><div>1519</div><div>從雄性麝香鹿的麝香囊中提煉出來的粉末。用於製作香氣襲人的香料和藥材。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>17</div><div>乳香</div><div>乳香</div><div class="List51a"><div>S7</div><div>E39</div><div>（占吉巴，交易所）</div></div><div></div><div>乳香香水（發現物）</div><div></div><div></div><div>花費金幣300</div><div>32000</div><div>640</div><div>457</div><div>1516</div><div>生長在中近東、東北非的落葉喬木上的乳頭狀樹脂。乳白色液體從樹幹中滲出的樣子，就像乳汁流出一般，因而得此名。聖書中有記截，作為香水之用。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>18</div><div>龍涎香</div><div>龍涎香</div><div class="List51a"><div>N33</div><div>W8</div><div>（卡薩布蘭加，交易所）</div></div><div></div><div>龍涎香香水（發現物）</div><div></div><div></div><div>花費金幣350</div><div>18000</div><div>360</div><div>257</div><div></div><div>從抹香鯨的膽囊結石中提煉出來的香料。香氣如同麝香。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>19</div><div>白壇</div><div>白壇</div><div class="List51a"><div>S5</div><div>E106</div><div>（巴塔姆，交易所）</div></div><div></div><div>白壇片（發現物）</div><div></div><div></div><div>花費金幣250</div><div>20000</div><div>400</div><div>285</div><div></div><div>印度尼西亞產的常綠喬木。香氣襲人，加工成為香水、佛像、念珠。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>20</div><div>珍珠</div><div>珍珠</div><div class="List51b"><div>N21</div><div>E107-109</div></div><div>線索</div><div>大粒珍珠（服飾品）</div><div></div><div></div><div></div><div>50000</div><div>1000</div><div>714</div><div></div><div>在貝殼內有異物時，貝殼會每天分泌出珍珠性質的薄膜去包住它，逐漸形成球狀物。散發出美麗的銀光，用來作為裝飾品很受喜愛。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>21</div><div>翡翠</div><div>翡翠</div><div class="List51b"><div>N17</div><div>E96</div></div><div>線索</div><div>翡翠珠（服飾品）</div><div></div><div></div><div></div><div>30000</div><div>600</div><div>428</div><div></div><div>硬玉的一種。光澤翠綠，當作裝飾品、工藝品倍受尊崇。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>22</div><div>犀牛角</div><div>犀牛角</div><div class="List51b"><div>S0</div><div>E40</div></div><div>線索</div><div>犀牛角（服飾品）</div><div></div><div></div><div></div><div>45000</div><div>900</div><div>642</div><div>1505</div><div>犀牛的角。被認為能夠驅邪，用於除魔和製作工藝品。此外，磨成粉末可作祛熱劑用。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>23</div><div>象牙</div><div>象牙</div><div class="List51b"><div>N11-12</div><div>E13-15</div></div><div>線索</div><div>象牙（服飾品）</div><div></div><div></div><div></div><div>44000</div><div>880</div><div>628</div><div>1502</div><div>大象上顎的牙。堅硬，呈淡黃色。用於製作裝飾品和各種器具。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>24</div><div>珊瑚</div><div>珊瑚</div><div class="List51a"><div>S15-16</div><div>E40-41</div><div>（海上）</div></div><div>線索</div><div>珊瑚（服飾品）</div><div></div><div></div><div></div><div>48000</div><div>960</div><div>685</div><div></div><div>由生長在海底的珊瑚蟲的屍骨，所堆積而成的樹枝狀和塊狀物。用於製作工藝品。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>25</div><div>玳瑁甲</div><div>玳瑁甲</div><div class="List51a"><div>N21</div><div>E95</div><div>（阿瓦，市集）</div></div><div></div><div>玳瑁工藝品（服飾品）</div><div></div><div></div><div>花費金幣300</div><div>24000</div><div>480</div><div>342</div><div></div><div>玳瑁的殼。色澤美麗，經由加工成為裝飾品。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>26</div><div>藥材</div><div>藥材</div><div class="List51a"><div>N37</div><div>E126</div><div>（漢城，交易所）</div></div><div></div><div>中藥藥材（發現物）</div><div></div><div></div><div>花費金幣250</div><div>55000</div><div>1100</div><div>785</div><div></div><div>藥的材料。也稱為藥材。</div></div>
+        <div class="List51" data-filter="v5"><div>交易品</div><div>27</div><div>奴隸</div><div>奴隸販賣票據</div><div class="List51a"><div>N5</div><div>E0</div><div>（聖喬治，行會）</div></div><div>線索</div><div>奴隸（發現物）</div><div></div><div></div><div>中文版已刪除<br/>惡名增加2000</div><div>50000</div><div>1000</div><div>714</div><div>1491</div>
+          <div><span>原文：権利と自由を奪われた人間。ローマ時代以前から中近世に至るまで、私有物として他人に支配され、様々な労役に服した。</span>
+          <br/><span>意為：被剝奪了權利和自由的人類。從前羅馬時代到中世紀和近代早期，作為受他人支配的私有物，被迫從事各種勞動。</span></div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>1</div><div>穆帝國</div><div>穆帝國</div><div class="List51a"><div>S21</div><div>W137</div><div>（海上）</div></div><div>線索</div><div>魔王像（船首像）</div><div></div><div></div><div></div><div>270000</div><div>5400</div><div>3857</div><div></div><div>太古時代就沈入海底的虛幻帝國。充滿謎團，沒有確鑿證據足以證明它的存在。關於它的位置眾說紛云，但以主張在太平洋上一說最為普遍。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>2</div><div>水怪</div><div>尼斯湖的怪獸</div><div class="List51b"><div>N57</div><div>W4</div></div><div>線索</div><div>亞瑟王聖劍（武器）</div><div></div><div></div><div></div><div>32000</div><div>640</div><div>457</div><div></div><div>棲息在尼斯湖的不明生物。雖然被稱為『巨大的水獺』、『大海蛇』、『倖存的恐龍』等，但至今仍不識其真面目。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>3</div><div>小矮人</div><div>小矮人</div><div class="List51b"><div>N62</div><div>E13</div></div><div></div><div>小矮人的寶物（服飾品）</div><div></div><div></div><div>花費金幣10</div><div>20000</div><div>400</div><div>285</div><div></div><div>居住在北歐的矮人族。是長得非常可愛、性格溫和的一個民族。喜好寶石、貴重金屬，都收藏在魔法的袋子中。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>4</div><div>彌諾陶洛斯</div><div>彌諾陶洛斯</div><div class="List51b"><div>N35</div><div>E25</div></div><div></div><div>彌諾陶洛斯的斧（武器）</div><div>歷史7</div><div></div><div>需玩「迷宮64之謎」<br/>根據選擇可能死亡或無法獲得証物</div><div>24000</div><div>480</div><div>342</div><div></div><div>由於觸怒了海神，一出生就長著牛頭的克里特島的王子。據說被他父親米諾斯王關在巨大的迷宮中，襲擊來訪者。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>5</div><div>活恐龍</div><div>提列湖的水怪</div><div class="List51b"><div>S2</div><div>E20</div></div><div>線索</div><div>水龍像（船首像）</div><div></div><div></div><div></div><div>45000</div><div>900</div><div>642</div><div></div><div>棲息在非洲提列湖的倖存恐龍。據說吃了活恐龍肉的人會致命。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>6</div><div>大怪鳥</div><div>大怪鳥</div><div class="List51b"><div>N11</div><div>E36</div></div><div></div><div>不死鳥像（船首像）</div><div></div><div></div><div></div><div>39000</div><div>780</div><div>557</div><div></div><div>棲息在非洲的怪鳥。長著蝙蝠般的翅膀，全身黑褐色。有種說法認為牠是太古時期的翼龍。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>7</div><div>雪人</div><div>雪人</div><div class="List51b"><div>N32</div><div>E86</div></div><div>線索</div><div>純潔之心水晶項鍊（服飾品）</div><div></div><div></div><div></div><div>96000</div><div>1920</div><div>1371</div><div></div><div>棲息於西藏、喜馬拉雅的冰天雪地中，渾身長滿毛的不明生物。據說身高最高能達到4.5公尺。性格膽小，極少出現在人類面前。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>8</div><div>美人魚</div><div>N/A</div><div class="List51a"><div>S4-6</div><div>E115-118</div><div>（海上）</div></div><div></div><div>N/A</div><div></div><div></div><div>提升能力值<br/>減少疲勞度</div><div>50000</div><div>-</div><div>714</div><div></div>
+          <div>棲息在海裡，上半身是美女、下半身是魚的奇形生物。據說牠會救助快要溺死的人，有時也會愛上人間的男子。
+          <br/><span>註：原文最後尚有「人魚の肉は、不老不死を授けるとも言われる」，意為：據說美人魚肉可以讓人長生不老。</span></div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>9</div><div>妖精</div><div>N/A</div><div class="List51b"><div>S17-21</div><div>E45-47</div></div><div></div><div>N/A</div><div></div><div></div><div>提升能力值，或減少疲勞度<br/>（五選一）</div><div>40000</div><div>-</div><div>571</div><div></div><div>出現在森林中的精靈。以美女的形貌出現在人的面前，給予忠告或警告。據說此時如果聽信她們的話誠實回答，會有好事發生。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>10</div><div>獨角獸</div><div>N/A</div><div class="List51b"><div>N37-43</div><div>E48-56</div></div><div></div><div>獨角獸像（船首像）</div><div></div><div></div><div>提升能力值，或減少疲勞度<br/>（三選一）</div><div>40000</div><div>-</div><div>571</div><div></div><div>額頭上長著一隻長角的白馬。特別熱愛美和和平，對清純少女以外的人類，很少敞開心扉。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>11</div><div>白鯨</div><div>N/A</div><div class="List51a"><div>N2-11</div><div>E145-157</div><div>（海上）</div></div><div></div><div>鯨魚像（船首像）</div><div></div><div></div><div>減少疲勞度<br/>運氣+1</div><div>30000</div><div>-</div><div>428</div><div></div><div>雄偉的白鯨。被稱為統領七海的大海之王。水手們代代傳說著，見到牠的人就會得到幸福。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>12</div><div>亞馬遜人</div><div>亞馬遜人</div><div class="List51b"><div>N0</div><div>W67</div></div><div>線索</div><div>亞馬遜族的弓（發現物）</div><div></div><div></div><div>需陸戰<br/>疲勞度和紀律恢復（不顯示訊息）</div><div>100000</div><div>2000</div><div>1428</div><div></div>
+          <div>生活在亞馬遜河內陸，純女性的部族。
+          <br/><span>註：原文最後尚有「弓を用いるため、邪魔になる右乳房をそいでいる」，意為：為了使用弓，切除了妨礙使用的右乳房。</span></div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>13</div><div>大腳巨人</div><div>大腳巨人</div><div class="List51b"><div>S49</div><div>W68</div></div><div>線索</div><div>大腳巨人的鞋（發現物）</div><div></div><div></div><div></div><div>70000</div><div>1400</div><div>1000</div><div>1521</div><div>生活在新大陸南部巴塔戈尼亞的巨人。據說在世界民族中，就連多是高個子的歐洲人，也才剛剛好到他的腰部而已。巴塔戈恩就是大腳巨人的意思。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>14</div><div>吸血鬼</div><div>吸血鬼</div><div class="List51a"><div>N45</div><div>E26</div><div>（布加勒斯，王宮）</div></div><div>線索</div><div>泣血女王的紅寶石戒指（服飾品）</div><div></div><div></div><div>不選擇拒絕晚餐，就會死亡<br/>根據選擇，可能需要單挑</div><div>25000</div><div>500</div><div>357</div><div></div><div>用野獸般的兩顆牙齒咬人、吸食人血。關於他的真實身份，有人說是不知何處的伯爵，也有人說是不知得了什麼怪病的病人。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>15</div><div>幽靈船</div><div>N/A</div><div class="List51a"><div>N13-15</div><div>W62-65</div><div>（海上）</div></div><div></div><div>死神像（船首像）</div><div></div><div></div><div>增加疲勞度</div><div>10000</div><div>-</div><div>142</div><div></div><div>為了尋找新大陸，卻壯志未成就中途喪命的船員亡靈所乘坐的船。因為願望強烈，所以即使死後也要漂流海上，繼續尋找尚未發現的新大陸。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>16</div><div>海龍</div><div>N/A</div><div class="List51a"><div>S0-9</div><div>E72-78</div><div>（海上）</div></div><div></div><div>海獸像（船首像）</div><div></div><div></div><div>需海戰<br/>提升能力值</div><div>13000</div><div>-</div><div>185</div><div></div><div>巨大的海龍，據說會以牠的身體去纏繞船身，使船沈入海裡。船員中有很多人看到過。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>17</div><div>烏賊怪</div><div>N/A</div><div class="List51a"><div>N58-62</div><div>W44-54</div><div>（海上）</div></div><div></div><div>N/A</div><div></div><div></div><div>需海戰<br/>提升能力值</div><div>15000</div><div>-</div><div>214</div><div></div><div>出現在北極海上的巨大頭足類怪物。據說以如同桅杆那般粗壯的觸角襲擊船隻，使許多船隻和水手們葬身海底。</div></div>
+        <div class="List51" data-filter="v6"><div>迷信</div><div>18</div><div>鰩魚怪</div><div>N/A</div><div class="List51a"><div>N24-27</div><div>E124-129</div><div>（海上）</div></div><div></div><div>N/A</div><div></div><div></div><div>需海戰<br/>提升能力值</div><div>11000</div><div>-</div><div>157</div><div></div>
+          <div>巨大的飛魚。據說此種魚脾氣暴躁，利用巨大的身體，對靠近的船隻進行猛烈撞擊使之沈沒。
+          <br/><span>註：原文最後尚有「人間をかみ砕くという」，意為：還會將人類咬成碎片。</span></div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>1</div><div>北極熊</div><div>白熊</div><div class="List51b"><div>N63-66</div><div>W42-49</div></div><div>線索</div><div>北極熊（動物）</div><div></div><div></div><div></div><div>32000</div><div>640</div><div>457</div><div></div><div>棲息在北極冰雪地帶的大型猛獸。全身長滿白毛，擅長游泳，以海豹和魚為食物。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>2</div><div>鱷魚</div><div>龍的亞種</div><div class="List51b"><div>S0-N1</div><div>E14-20</div></div><div></div><div>鎧龍（動物）</div><div></div><div></div><div>有水手死亡</div><div>24000</div><div>480</div><div>342</div><div>1513</div>
+          <div>棲息在非洲河邊的一種鱷魚。性格粗暴，用尖銳的牙齒捕捉靠近水邊的小動物，然後吃掉。
+          <br/><span>註：原文最後尚有「時には人間が犠牲になることもある」，意為：有時人類會成為受害者。</span></div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>3</div><div>河馬</div><div>大嘴獸</div><div class="List51b"><div>N6-7</div><div>W4-6</div></div><div></div><div>大嘴獸（動物）</div><div></div><div></div><div></div><div>28000</div><div>560</div><div>400</div><div>1488</div><div>棲息在非洲水邊的哺乳動物。體質不耐乾燥，所以經常浸泡在水裡。外表看來遲鈍老實，但若是惹惱了牠，牠就會用下顎的尖利犬齒發動襲擊。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>4</div><div>駝鳥</div><div>巨大鴕鳥</div><div class="List51b"><div>N14-15</div><div>E2-5</div></div><div>線索</div><div>大腳鳥（動物）</div><div></div><div></div><div>選擇「從正面追捕」</div><div>26000</div><div>520</div><div>371</div><div>1513</div><div>棲息在非洲、阿拉伯草原上的鳥。翅膀小，雖然不能在空中飛翔，但是雙腳發達，奔跑起來的速度驚人。在鳥中是最大型的，身體長達2公尺左右。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>5</div><div>大狒狒</div><div>人面猴</div><div class="List51b"><div>S5-6</div><div>E21-24</div></div><div>線索</div><div>人面猴（動物）</div><div></div><div></div><div></div><div>35000</div><div>700</div><div>500</div><div></div><div>生活在西非森林中的一種猴類。成熟的雄猴臉上，長著美麗的花紋。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>6</div><div>好望角企鵝</div><div>會游泳的鳥</div><div class="List51b"><div>S45-47</div><div>E35-39</div></div><div>線索</div><div>半魚鳥（動物）</div><div></div><div></div><div></div><div>43000</div><div>860</div><div>614</div><div>1516</div><div>棲息在非洲南部島上的企鵝。達伽馬在發現好望角時曾經見過企鵝，對此留有記載。但是，當時把企鵝當成是一種魚類，而非鳥類。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>7</div><div>龍舌蘭</div><div>群星塔</div><div class="List51b"><div>S15-18</div><div>E16-17</div></div><div>線索</div><div>群星塔的樹枝（發現物）</div><div></div><div></div><div></div><div>23000</div><div>460</div><div>328</div><div></div><div>能長到約10公尺高的非洲大型植物。在稀少的樹枝上，掛著星狀的樹葉。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>8</div><div>豬籠草</div><div>食蟲植物</div><div class="List51b"><div>N3</div><div>E114</div></div><div></div><div>豬籠草（發現物）</div><div></div><div></div><div></div><div>45000</div><div>900</div><div>642</div><div></div><div>熱帶地區的食蟲植物。從葉子中央伸出一個捕蟲囊，捉住落入這個囊中的蟲子作為養分。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>9</div><div>捕蠅草</div><div>食蟲植物</div><div class="List51b"><div>N33-35</div><div>W90-93</div></div><div></div><div>捕蠅草（發現物）</div><div></div><div></div><div></div><div>40000</div><div>800</div><div>571</div><div></div><div>生長在潮濕地區的食蟲植物。為了補充土壤養分的不足，用被稱為捕蟲器的葉子，捕捉昆蟲當作養分。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>10</div><div>大花草</div><div>地獄之花</div><div class="List51b"><div>S0-1</div><div>E114</div></div><div></div><div>巨大花（發現物）</div><div></div><div></div><div></div><div>50000</div><div>1000</div><div>714</div><div></div><div>開在東南亞熱帶雨林中，世界最大的花，寄生在其他植物上。其異常鮮艷的紅色在森林中十分顯眼，以腐臭招引蒼蠅，來幫助傳播花粉。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>11</div><div>鬣蜥</div><div>南海的怪獸</div><div class="List51b"><div>S0</div><div>W89</div></div><div>線索</div><div>鬣蜥（動物）</div><div></div><div></div><div></div><div>95000</div><div>1900</div><div>1357</div><div></div><div>棲息在加拉巴哥群島的巨蜥。生活在海岸的岩石區，食海草，擅游泳。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>12</div><div>疣豬</div><div>疣豬</div><div class="List51b"><div>N9-11</div><div>W4-9</div></div><div>線索</div><div>疣豬（動物）</div><div></div><div></div><div></div><div>24000</div><div>480</div><div>342</div><div></div>
+          <div>棲息在非洲南部的草原地帶。頭很大，眼睛下方和牙齒後部都有大型的吸盤。
+          <br/><span>註：「大型的吸盤」原文為「大きなイボがある」，應為「大型的疣」的誤譯。</span></div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>13</div><div>腔棘魚</div><div>活化石魚</div><div class="List51a"><div>S20-21</div><div>E59-60</div><div>（海上）</div></div><div>線索</div><div>腔棘魚（動物）</div><div></div><div></div><div>需玩「釣魚遊戲」</div><div>50000</div><div>1000</div><div>714</div><div></div><div>在馬達加斯加近海發現的，應該早就已經滅絕的古代魚。為什麼這種魚幾千年來樣子都不變，依然存活至今，完全是個謎。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>14</div><div>豪豬</div><div>豪豬</div><div class="List51b"><div>N31-32</div><div>E0-W1</div></div><div>線索</div><div>豪豬（動物）</div><div></div><div></div><div></div><div>18000</div><div>360</div><div>257</div><div>1514</div><div>棲息在荒地的夜行動物，是松鼠的一種。受到襲擊時，全身堅硬的針狀體毛就會豎起來保護身體。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>15</div><div>熊貓</div><div>熊貓</div><div class="List51b"><div>N29</div><div>E102</div></div><div>線索</div><div>熊貓（動物）</div><div></div><div></div><div></div><div>120000</div><div>2400</div><div>1714</div><div></div><div>棲息在中亞遠離人煙的深山中的一種熊。體毛明顯地分成黑白兩色，喜食矮竹。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>16</div><div>老虎</div><div>老虎</div><div class="List51b"><div>N28</div><div>E111</div></div><div>線索</div><div>老虎（動物）</div><div></div><div></div><div>有水手死亡</div><div>78000</div><div>1560</div><div>1114</div><div></div><div>棲息在亞洲森林地帶的大型食肉動物。用利齒捕捉其他野獸和鳥類為食物。獨居，白天潛伏在洞裡，到了夜間才出來活動。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>17</div><div>紫貂</div><div>紫貂</div><div class="List51b"><div>N50-55</div><div>E77-84</div></div><div>線索</div><div>紫貂（動物）</div><div></div><div></div><div></div><div>130000</div><div>2600</div><div>1857</div><div></div><div>生活在森林地帶的食肉動物。驅體細長，腿短動作敏捷。以運用牠的敏捷度，來捕捉小動物。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>18</div><div>極樂鳥</div><div>極樂鳥</div><div class="List51b"><div>S0-2</div><div>E131-134</div></div><div></div><div>極樂鳥（動物）</div><div></div><div></div><div></div><div>92000</div><div>1840</div><div>1314</div><div></div><div>生活在新幾內亞附近的鳥。雄鳥有金色的頭和美麗的尾巴。正式名稱叫做『極樂鳥』。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>19</div><div>袋鼠</div><div>育子獸</div><div class="List51b"><div>S24-29</div><div>E147-151</div></div><div></div><div>袋鼠（動物）</div><div></div><div></div><div></div><div>88000</div><div>1760</div><div>1257</div><div></div><div>澳大利亞的有袋類動物。用長長的後腳和尾巴，一邊跳躍一邊移動。雌性用腹部的育兒袋撫養孩子。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>20</div><div>無尾熊</div><div>育子獸</div><div class="List51b"><div>S26-31</div><div>E149-152</div></div><div></div><div>無尾熊（動物）</div><div></div><div></div><div></div><div>85000</div><div>1700</div><div>1214</div><div></div><div>澳大利亞的有袋類動物。體態像熊，生活在尤加利樹上。看起來和人類非常親近，卻是個十分神經質的動物。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>21</div><div>袋熊</div><div>育子獸</div><div class="List51b"><div>S31-35</div><div>E139-142</div></div><div></div><div>袋熊（動物）</div><div></div><div></div><div></div><div>84000</div><div>1680</div><div>1200</div><div></div><div>和無尾熊相似，是澳大利亞的有袋類草食動物。生活在丘陵地帶，夜間行動。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>22</div><div>信天翁</div><div>信天翁</div><div class="List51b"><div>N13-20</div><div>E144-146</div></div><div>線索</div><div>信天翁（動物）</div><div></div><div></div><div></div><div>70000</div><div>1400</div><div>1000</div><div></div><div>海鳥。令人感到不可思議的是，即使人類靠近牠也不逃走，很容易被捉到。不用搧動翅膀就能在空中飛，是牠的絕招。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>23</div><div>加拉巴哥象龜</div><div>象龜</div><div class="List51b"><div>S0</div><div>W90</div></div><div>線索</div><div>加拉巴哥象龜（動物）</div><div></div><div></div><div></div><div>92000</div><div>1840</div><div>1314</div><div></div><div>生活在加拉巴哥群島的巨龜。生活在乾燥地帶，以仙人掌等為食物。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>24</div><div>大軍艦鳥</div><div>軍艦鳥</div><div class="List51b"><div>N6-8</div><div>E133-135</div></div><div></div><div>大軍艦鳥（動物）</div><div></div><div></div><div></div><div>69000</div><div>1380</div><div>985</div><div></div><div>生活在熱帶島嶼的鳥。具有搶食其他鳥類食物的特性。雄鳥到了繁殖期，以喉部紅褶充滿空氣來吸引雌鳥。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>25</div><div>麋鹿</div><div>森林裡的麋鹿</div><div class="List51b"><div>N44-48</div><div>W76-86</div></div><div>線索</div><div>麋鹿（動物）</div><div></div><div></div><div></div><div>38000</div><div>760</div><div>542</div><div>1536</div><div>麋鹿。生活在草原、森林地帶的水邊，以柳樹、水草為食。頭上的角成鉤狀，每年冬天會脫落再長出新的。在鹿中是最大的一種。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>26</div><div>野牛</div><div>N/A</div><div class="List51b"><div>N35-42</div><div>W87-100</div></div><div></div><div>野牛（動物）</div><div></div><div></div><div></div><div>11000</div><div>-</div><div>157</div><div>1534</div><div>生活在美國草原地帶的野牛。幾十頭成群結隊在一起，以草食為生。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>27</div><div>土撥鼠</div><div>直立鼠</div><div class="List51b"><div>N31-36</div><div>W95-105</div></div><div></div><div>土撥鼠（動物）</div><div></div><div></div><div></div><div>45000</div><div>900</div><div>642</div><div></div><div>生活在北美草原地帶的一種松鼠。像鼴鼠一樣鑽地挖洞築窩，群居生活。主要以草、昆蟲、鳥蛋為食。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>28</div><div>駱羊</div><div>新大陸的家畜</div><div class="List51b"><div>S8-10</div><div>W73-77</div></div><div>線索</div><div>駱羊（動物）</div><div></div><div></div><div>花費金幣1000</div><div>44000</div><div>880</div><div>628</div><div>1532</div><div>南美高原地帶的家畜。這種家畜非常強壯有力，據說在高山地帶能馱著相當於兩個人重量的貨物走一天。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>29</div><div>毒蜘蛛</div><div>食鳥蜘蛛</div><div class="List51b"><div>S4</div><div>W54-57</div></div><div></div><div>毒蜘蛛（動物）</div><div></div><div></div><div>有水手死亡</div><div>66000</div><div>1320</div><div>942</div><div></div><div>生活在美洲的大蜘蛛。腳很強大、覆蓋了長毛，身體呈發黑的褐色。不吐絲築巢，而用牙齒上的毒液捕捉獵物。據說牠的毒性之強，連人類都能致死。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>30</div><div>紙草</div><div>紙草</div><div class="List51b"><div>N28</div><div>E36</div></div><div></div><div>紙草（發現物）</div><div></div><div></div><div></div><div>14000</div><div>280</div><div>200</div><div></div><div>作為古埃及紙張原料的植物。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>31</div><div>水筆仔</div><div>有腿樹</div><div class="List51b"><div>N23</div><div>E121</div></div><div>線索</div><div>水筆仔（發現物）</div><div></div><div></div><div></div><div>66000</div><div>1320</div><div>942</div><div></div><div>在熱帶海岸、河口附近能見到的植物。因為泥土軟、缺少氧氣的惡劣條件，必須靠許多的根來支撐樹幹，並進行呼吸。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>32</div><div>野牡丹</div><div>N/A</div><div class="List51b"><div>S8-S12</div><div>E141</div></div><div></div><div>野牡丹（服飾品）</div><div></div><div></div><div></div><div>5000</div><div>-</div><div>71</div><div></div><div>南亞、澳大利亞的低矮樹木。長滿了褐色的硬毛，葉子為雞蛋形或橢圓形，開紫紅色的花。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>33</div><div>千歲蘭</div><div>粘手草</div><div class="List51b"><div>S22-26</div><div>E14-15</div></div><div></div><div>千歲蘭（發現物）</div><div></div><div></div><div></div><div>35500</div><div>710</div><div>507</div><div></div><div>生長在非洲沙漠的植物。本來只有兩片葉子，但是被風颳得分成了好幾片，變的有些奇形怪狀。是可以存活千年的植物。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>34</div><div>王蓮</div><div>凈土蓮</div><div class="List51b"><div>W0</div><div>W51-55</div></div><div></div><div>王蓮（發現物）</div><div></div><div></div><div></div><div>44000</div><div>880</div><div>628</div><div></div><div>生長在南美河中的植物。是睡蓮科的多年水生草。據說葉子是世界上最大的，即使是人類的小孩子坐上去，也不會沈到水裡。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>35</div><div>麵包樹</div><div>麵包樹</div><div class="List51b"><div>N8</div><div>E124</div></div><div></div><div>麵包樹的果實（發現物）</div><div></div><div></div><div>疲勞度恢復</div><div>64000</div><div>1280</div><div>914</div><div></div><div>太平洋群島的高大樹木。樹上結著有如紅薯般的大型橢圓形果子。澱粉很多，可以生吃或是煮熟後吃。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>36</div><div>巨杉</div><div>世界最大的樹</div><div class="List51b"><div>N44-47</div><div>W123</div></div><div></div><div>巨杉的樹枝（發現物）</div><div></div><div></div><div></div><div>70500</div><div>1410</div><div>1007</div><div></div><div>北美的巨大樹木。比現有的所有建築都高，達100多公尺。生命力很強，有的甚至存活了3000年。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>37</div><div>橡膠樹</div><div>白色樹液的樹</div><div class="List51b"><div>S3</div><div>W50</div></div><div></div><div>橡膠樹的樹液（發現物）</div><div></div><div></div><div></div><div>50000</div><div>1000</div><div>714</div><div></div><div>熱帶植物。把從樹幹中採集到的分泌乳液凝固後，可以製成橡膠。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>38</div><div>南極企鵝</div><div>南極人</div><div class="List51a"><div>S58-62</div><div>W52-56</div><div>（海上）</div></div><div></div><div>南極人（動物）</div><div></div><div></div><div>可命名</div><div>80000</div><div>1600</div><div>1142</div><div>1521</div><div>棲息在南美南部的海岸附近。是翅膀退化無法飛翔的鳥，但是很會游泳，以捕魚為食。十分耐寒，群居生活。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>39</div><div>食人鯊</div><div>N/A</div><div class="List51a"><div>N26-36</div><div>E151-166</div><div>（海上）</div></div><div></div><div>鯊魚像（船首像）</div><div></div><div></div><div>提升能力值 </div><div>5000</div><div>-</div><div>71</div><div></div><div>讓水手們害怕的鯨魚怪。據說身體像鯨魚一樣大，能吞下整艘船，凡是看到牠的人，沒有一個是能活著回來的。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>40</div><div>飛魚</div><div>飛魚</div><div class="List51a"><div>N23-27</div><div>E140-143</div><div>（海上）</div></div><div></div><div>飛魚（動物）</div><div></div><div></div><div>減少疲勞度</div><div>86000</div><div>1720</div><div>1228</div><div></div><div>藍黑色的海魚。將發達的大胸鰭當翅膀用，能在空中飛行。</div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>41</div><div>大閃蝶</div><div>N/A</div><div class="List51b"><div>N2-S2</div><div>W56-61</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>20000</div><div>-</div><div>285</div><div></div>
+          <div>棲息在中南美熱帶的鳥類。長著發出天藍色光芒、金屬般的羽毛。大體上都是群居，成群飛翔的姿態非常優美。
+          <br/><span>註：「金屬般的羽毛」原文為「金属的な羽を」，應為「金屬般的翅膀」的誤譯。</span></div></div>
+        <div class="List51" data-filter="v7"><div>生物</div><div>42</div><div>紅鶴</div><div>N/A</div><div class="List51b"><div>N19-23</div><div>W76-80</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>15000</div><div>-</div><div>214</div><div></div><div>棲息在非洲水邊的鳥類。身體呈淺紅色，鳥嘴裡有著梳子狀的東西，將水中的浮游生物過濾後吃掉。成群飛舞的身影很美麗。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>1</div><div>泥清真寺</div><div>泥清真寺</div><div class="List51a"><div>N15</div><div>W4</div><div>（傑涅，清真寺）</div></div><div></div><div>火精靈像（船首像）</div><div></div><div></div><div></div><div>55000</div><div>1100</div><div>785</div><div>1513</div>
+          <div>是將含有粘土的泥巴乾燥後，建成的簡樸且雄偉的清真寺，這是在撒哈拉的伊斯蘭各國常見的共同特徵。
+          <br/><span>註：「撒哈拉的伊斯蘭各國」原文為「サハラの黒人イスラム諸国」，即：撒哈拉的黑人伊斯蘭各國。</span></div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>2</div><div>辛巴威神殿</div><div>辛巴威的要塞</div><div class="List51a"><div>S18</div><div>E29</div><div>（辛巴威，王宮）</div></div><div></div><div>鷹像（船首像）</div><div></div><div></div><div></div><div>45000</div><div>900</div><div>642</div><div></div><div>在非洲的辛巴威用石頭堆建而成的巨大建築。辛巴威之名是來自『石頭之家』的意思。高10公尺，周圍達253公尺的橢圓形建築。它的內壁藉由高超的技術，畫著美麗的曲面。也有一種說法認為，此處就是傳說中的所羅門王的礦山。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>3</div><div>泰姬瑪哈陵</div><div>印度的光清真寺</div><div class="List51a"><div>N28</div><div>E77</div><div>（德里，寺院）</div></div><div></div><div>春陽般的綠寶石戒指（服飾品）</div><div></div><div></div><div></div><div>72000</div><div>1440</div><div>1028</div><div></div><div>穆嘎爾王朝的皇帝沙賈漢為愛妃建造的陵墓。耗時22年，投入了高達2萬的人力和4000萬盧比的巨資。整體呈現完美的對稱，在白色大理石鋪成的牆面上，毫不吝惜地鑲滿了寶石。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>4</div><div>布利哈迪舒凡拉寺</div><div>印度教寺廟</div><div class="List51a"><div>N16</div><div>E75</div><div>（比查浦，寺院）</div></div><div></div><div>N/A</div><div>寶物11</div><div></div><div></div><div>48000</div><div>960</div><div>685</div><div></div><div>雀拉王朝鼎盛時期，拉賈拉賈一世在印度的坦賈武爾建造的寺院。它是雀拉王朝的代表性建築，正殿的塔高達60公尺以上，頂部有個漂亮的圓蓋。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>5</div><div>仰光大金塔</div><div>緬甸佛塔</div><div class="List51a"><div>N16</div><div>E96</div><div>（庇谷，寺院）</div></div><div></div><div>N/A</div><div>寶物12</div><div></div><div>需玩「婆羅門塔之謎」</div><div>65000</div><div>1300</div><div>928</div><div></div><div>在被稱為多塔之國的緬甸中，最豪華的舍利塔。塔中除了收藏著哥答摩(釋迦)的8根頭髮外，還有另外四位佛陀的遺物。在這些遺物上放了一張黃金板，然後再一層層的堆建塔頭。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>6</div><div>阿瑜陀耶的佛像頭</div><div>阿瑜陀耶的佛像頭</div><div class="List51b"><div>N13</div><div>E100</div></div><div></div><div>象的彫刻（船首像）</div><div></div><div></div><div></div><div>36000</div><div>720</div><div>514</div><div></div><div>巨大的石造佛頭，經過漫長的歲月，四周被樹包起來了。可以算是自然產物，非常稀有的景觀。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>7</div><div>布達拉宮</div><div>達賴喇嘛的宮殿</div><div class="List51a"><div>N32</div><div>E90</div><div>（拉薩，王宮）</div></div><div>線索</div><div>N/A</div><div>寶物13</div><div></div><div></div><div>120000</div><div>2400</div><div>1714</div><div></div>
+          <div>西藏的宮殿。白色牆壁和閃耀著黃金光芒的屋頂相互輝映。無數的房間和迴廊如迷宮般的縱橫交錯，宮殿中收藏著多達20萬尊的佛像。
+          <br/><span>註：「西藏的宮殿」原文為「チベットの精神的指導者、ダライ．ラマの代々の宮殿」，意為：西藏精神領袖達賴喇嘛的宮殿。</span></div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>8</div><div>金閣寺</div><div>黃金寺</div><div class="List51a"><div>N35</div><div>E135</div><div>（京都，寺院）</div></div><div>線索</div><div>紅絲威胴丸鎧（護具）<br/>童子斬安綱魔刀（武器）</div><div></div><div></div><div>需單挑</div><div>82000</div><div>1640</div><div>1171</div><div></div><div>由室町幕府的三代將軍足利義滿所建造，象徵絢麗多彩的北山文化的寺院。外壁和內部都貼滿金箔，極其奢侈豪華。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>9</div><div>瑪圖．畢切城</div><div>石頭要塞</div><div class="List51b"><div>S13</div><div>W71</div></div><div></div><div>印加結繩文用繩（書籍）</div><div></div><div></div><div>証物可還返</div><div>56000</div><div>1120</div><div>800</div><div></div><div>位於安第斯高地的印加人城堡。城市朝南北延伸，排列著以石頭堆建起來的建築。在呈現馬蹄狀半圓形的『太陽塔』牆面上，鋪滿了黃金板。完全沒有使用粘合劑的建築技術，在世界上也處於最高水準。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>10</div><div>伊斯忒島巨石像</div><div>赫瑪圖王的巨人像</div><div class="List51b"><div>S27</div><div>W109</div></div><div>線索</div><div>海神像（船首像）</div><div></div><div></div><div></div><div>180000</div><div>3600</div><div>2571</div><div></div><div>遺留在伊斯忒島上的600多座石像。外型都相同，最大的高20多公尺。這些石像被認為是為了崇拜祖先，並且炫耀氏族的力量和財富而建造的。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>11</div><div>巴斯拉清真寺</div><div>巴斯拉清真寺</div><div class="List51a"><div>N32</div><div>E51</div><div>（伊斯巴罕，清真寺）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>55000</div><div>1100</div><div>785</div><div></div>
+          <div>位於伊斯巴罕國王廣場的大清真寺。上面點綴著幾何學般的植物花紋，和依據阿拉伯文字創造的花紋，也就是所謂的阿拉伯式裝飾圖案，可以稱得上是伊斯蘭美術的極致。
+          <br/><span>註：發現物的原文為「マスジット＝イ＝シャー」，應翻譯為「皇家清真寺」，不知為何會被翻成巴斯拉清真寺。</span></div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>12</div><div>艾勒漢布拉宮</div><div>艾勒漢布拉宮</div><div class="List51a"><div>N37</div><div>W3</div><div>（格拉納達，王宮）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>6000</div><div>120</div><div>85</div><div></div><div>是伊比利亞半島上最後的伊斯蘭教勢力，格拉納達埃米爾國的宮殿。摩爾人的藝術才能充分發揮在每一個地方，其協調的構造、絢麗的裝飾以及採光的巧妙，都令人驚嘆不已。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>13</div><div>岩石神殿</div><div>岩石神殿</div><div class="List51a"><div>N32</div><div>E34</div><div>（耶路撒冷，清真寺）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>27000</div><div>540</div><div>385</div><div>1519</div>
+          <div>又名『岩洞神殿』。於687～691年間，由伍麥葉王朝的卡力夫（領導者）、阿卜杜爾．馬立克所建造的。在教堂前面有片『哭牆』，是猶太教徒朝拜的聖地。
+          <br/><span>註：「所建造的」原文為「イスラムの巡礼先となっていた巨岩の上をおおって建てられた」，意為：建在一塊巨大的岩石上，是伊斯蘭教徒朝聖之地。</span></div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>14</div><div>光塔</div><div>光塔</div><div class="List51a"><div>N28</div><div>E77</div><div>（德里，清真寺）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>63000</div><div>1260</div><div>900</div><div></div><div>印度最古老的伊斯蘭建築。由奴隸王朝的創始者艾伯克動工興建，他的繼承人伊勒圖特米什進行擴建。被稱為伊斯蘭教尖塔，在節日時點火，會閃閃發亮。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>15</div><div>阿南寺</div><div>阿南寺</div><div class="List51a"><div>N21</div><div>E95</div><div>（阿瓦，寺院）</div></div><div></div><div>N/A</div><div></div><div></div><div></div><div>68500</div><div>1370</div><div>978</div><div></div><div>11世紀末，由蒲生王朝莽瑞體國王建造的寺院。因與釋迦牟尼的弟子有關，所以被命名為阿南寺。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>16</div><div>紫禁城</div><div>中國景泰藍</div><div class="List51a"><div>N40</div><div>E116</div><div>（北京，王宮）</div></div><div>線索</div><div>N/A</div><div>寶物16</div><div></div><div></div><div>15000</div><div>300</div><div>214</div><div></div><div>中國明朝的永樂皇帝歷時13年，在首都北京建造的雄偉宮殿。分為處理朝政的外殿，和皇帝生活起居的內宮。紫禁是北極星，也就是世界的中心皇帝的意思。又名故宮。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>17</div><div>陶偶像</div><div>陶偶像</div><div class="List51b"><div>N7</div><div>E3</div></div><div>線索</div><div>陶偶像（發現物）</div><div></div><div>有</div><div></div><div>8000</div><div>160</div><div>114</div><div>1499</div><div>非洲意菲人的陶製工藝品。製造於12世紀左右，多製成人臉的形狀。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>18</div><div>霍屯督長脖族</div><div>快樂民族</div><div class="List51b"><div>S32</div><div>E20</div></div><div>線索</div><div>霍屯督人的槍（武器）</div><div></div><div></div><div>疲勞度和紀律恢復（不顯示訊息）</div><div>25000</div><div>500</div><div>357</div><div>1505</div>
+          <div>居住在非洲西南部的科伊族的通稱。靠畜牧業為生。
+          <br/><span>註１：發現物的原文為「ホッテントット族」，即「Hottentot（霍屯督）族」，名稱中並不包含「長脖」。</span>
+          <br/><span>註２：原文「科伊族的通稱」之後尚有一句「コイサン人種」，意為：科伊桑人種。</span></div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>19</div><div>帕登長脖族</div><div>長脖族</div><div class="List51b"><div>N22</div><div>E95</div></div><div>線索</div><div>帕登族的脖套（服飾品）</div><div></div><div></div><div>疲勞度和紀律恢復（不顯示訊息）</div><div>90000</div><div>1800</div><div>1285</div><div></div><div>居住在泰國的長脖族。他們相信在特定的日期出生的女性身上有精靈附身，為了守護精靈，成人後每年在脖子上加套一個金環。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>20</div><div>禿鬼</div><div>吃人鬼</div><div class="List51b"><div>N39</div><div>E139</div></div><div></div><div>禿鬼的菜刀（武器）</div><div></div><div></div><div></div><div>86000</div><div>1720</div><div>1228</div><div></div><div>日本的活動，以及其裝扮。由幾個青年扮成鬼，挨家挨戶造訪並接受招待，然後致上祝福之詞。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>21</div><div>猩猩</div><div>森林野人</div><div class="List51b"><div>S1</div><div>E102</div></div><div>線索</div><div>森林野人（動物）</div><div></div><div></div><div></div><div>52000</div><div>1040</div><div>742</div><div></div><div>生活在婆羅洲，蘇門答臘森林中的一種猿猴。在樹上蓋窩生活。以果實、芽、葉子為食。在馬來語中是森林人的意思。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>22</div><div>澳洲土著</div><div>南方大陸人</div><div class="List51b"><div>S34</div><div>E145</div></div><div></div><div>人馬像（船首像）</div><div></div><div></div><div>疲勞度和紀律恢復（不顯示訊息）</div><div>88000</div><div>1760</div><div>1257</div><div></div><div>澳大利亞的原住民族。以艾雅斯岩為聖地，代代相守。</div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>23</div><div>新幾內亞人</div><div>無頭人</div><div class="List51b"><div>S8</div><div>E147</div></div><div>線索</div><div>海豚像（船首像）</div><div></div><div></div><div>疲勞度和紀律恢復（不顯示訊息）</div><div>92000</div><div>1840</div><div>1314</div><div></div>
+          <div>澳大利亞東北方新幾內亞島上的原住民族。分成許多部族，形成了多種文化和語言。
+          <br/><span>註：「原住民族」後尚有「パブア人とも呼ばれる。外見は黒色の肌に縮れ毛で、アフリカの黒人に似ている」意為：也被稱為巴布亞人。他們皮膚黝黑頭髮捲曲，看起來與黑人非洲人相似。</span></div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>24</div><div>伊奴意特人</div><div>冰原民族</div><div class="List51b"><div>N57</div><div>W66</div></div><div>線索</div><div>鹿像（船首像）</div><div></div><div></div><div>疲勞度和紀律恢復（不顯示訊息）</div><div>37000</div><div>740</div><div>528</div><div>1497</div>
+          <div>居住在從美洲大陸最北端到西伯利亞一帶的民族。夏天住皮革製的帳蓬，冬天住在用雪堆成的房子裡，以捕獵海豹、鯨魚為生。
+          <br/><span>註：首句的「民族」原文為「蒙古系民族」。</span></div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>25</div><div>印地安人</div><div>勇猛民族</div><div class="List51b"><div>N36</div><div>W82</div></div><div>線索</div><div>貓頭鷹像（船首像）</div><div></div><div></div><div>疲勞度和紀律恢復（不顯示訊息）</div><div>40000</div><div>800</div><div>571</div><div>1536</div>
+          <div>生活在美洲的民族。頭上戴著用鳥羽製成的頭飾。
+          <br/><span>註１：首句原文為「アメリカに暮らす蒙古系民族」，意為：生活在美洲的蒙古人。</span>
+          <br/><span>註２：原文最後尚有「一部の部族の中には決闘の際、負けた相手の頭の皮を剥ぐ習慣がある」，意為：有些部落有在決鬥後將失敗者的頭皮削去的習俗。</span></div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>26</div><div>阿茲特克王國</div><div>太陽帝國</div><div class="List51a"><div>N19</div><div>W100</div><div>（提歐奎塔蘭/墨西哥）</div></div><div></div><div>N/A</div><div>寶物21</div><div></div><div>獲得金幣數萬枚（視選項而定）</div><div>140000</div><div>2800</div><div>2000</div><div>1521</div>
+          <div>由阿玆特克人建立的王國。到14世紀中期，幾乎大半個墨西哥都納入了它的版圖。
+          <br/><span>註１：首句原文「13世紀末に北方からメキシコに侵入したアステカ（メシカ）族が築いた王国」，意為：13世紀末從北部入侵墨西哥的阿茲特克人（墨西加人）建立的王國。</span>
+          <br/><span>註２：原文最後尚有「実史では、1521年、エルナン＝コルテスにより滅ぼされる」意為：歷史上，於1521年被柯蒂士摧毀。</span></div></div>
+        <div class="List51" data-filter="v8"><div>民族</div><div>27</div><div>印加帝國</div><div>黃金帝國</div><div class="List51a"><div>S13</div><div>W71</div><div>（庫斯科）</div></div><div></div><div>N/A</div><div>寶物25</div><div></div><div>獲得金幣數萬枚（視選項而定）</div><div>160000</div><div>3200</div><div>2285</div><div>1533</div>
+          <div>印加人在以秘魯高原為中心的安第斯山脈周圍地區，建立的大帝國。
+          <br/><span>註１：首句的「印加人」，原文為「ケチュア族が」，即克丘亞人。</span>
+          <br/><span>註２：原文最後尚有「実史では、1532年、フェルナンド＝ピサロに征服される」，意為：在歷史上，於1532年被佛朗西斯科．畢沙羅征服。</span></div></div>
+      </div>
+    </div>
+    
+    <label data-filtertype="subTabDesc">（</label>
+    <label for="tab-51sub01a" data-filtertype="subTab">地理</label>
+    <label for="tab-51sub01b" data-filtertype="subTab">歷史</label>
+    <label for="tab-51sub01c" data-filtertype="subTab">寶物</label>
+    <label for="tab-51sub01d" data-filtertype="subTab">宗教</label>
+    <label for="tab-51sub01e" data-filtertype="subTab">交易品</label>
+    <label for="tab-51sub01f" data-filtertype="subTab">迷信</label>
+    <label for="tab-51sub01g" data-filtertype="subTab">生物</label>
+    <label for="tab-51sub01h" data-filtertype="subTab">民族</label>
+    <label data-filtertype="subTabDesc">）</label>
+    
+    <input type="radio" name="tab-51sub" id="tab-51sub02"><!-- 52 -->
+    <label for="tab-51sub02" data-filtertype="subTab">贗品</label>
+    <div class="subTab-content">
+      <div class="textB">只有在與贊助人簽訂合約尋寶的情況下，才能在以下城市的市集購買到贗品。（杭州無市集，故地母神像的贗品雖然設定在杭州可購買，但實際上無法發現。）</div>
+      <div class="Header52">
+        <div class="List52">
+          <div>類別</div><div>#</div><div>名稱</div><div>原証物</div><div>贗品</div><div>贗品購買地點</div><div>原証物價值</div><div>贗品價值</div>
+        </div>
+      </div>
+      <div class="Table52">
+        <div class="List52"><div>寶物</div><div>1</div><div>薩杜夫的頭盔</div><div>薩杜夫的頭盔（護具）</div><div>損壞的頭盔（發現物）</div><div>倫敦</div><div>15000</div><div>7500</div></div>
+        <div class="List52"><div>寶物</div><div>2</div><div>約翰王的酒杯</div><div>約翰王的酒杯（發現物）</div><div>鍍金酒杯（發現物）</div><div>波爾多</div><div>18000</div><div>18500</div></div>
+        <div class="List52"><div>寶物</div><div>3</div><div>阿葛曼儂的面具</div><div>阿葛曼儂的面具（發現物）</div><div>奇妙的面具（發現物）</div><div>瓦納</div><div>22000</div><div>10000</div></div>
+        <div class="List52"><div>寶物</div><div>4</div><div>圖唐卡門的面具</div><div>圖唐卡門的面具（發現物）</div><div>木彫的面具（發現物）</div><div>突尼斯</div><div>55000</div><div>25000</div></div>
+        <div class="List52"><div>寶物</div><div>6</div><div>埃及護身符</div><div>埃及護身符（發現物）</div><div>幸運的護身符（發現物）</div><div>亞力山卓</div><div>15000</div><div>15000</div></div>
+        <div class="List52"><div>寶物</div><div>7</div><div>薩爾貢王的頭像</div><div>薩爾貢王的頭像（發現物）</div><div>奇怪的頭像（發現物）</div><div>大馬士革</div><div>35000</div><div>17500</div></div>
+        <div class="List52"><div>寶物</div><div>8</div><div>烏爾的黃金髮簪</div><div>烏爾的黃金髮簪（發現物）</div><div>廉價的髮簪（發現物）</div><div>巴格達</div><div>55000</div><div>12500</div></div>
+        <div class="List52"><div>寶物</div><div>9</div><div>銀酒杯</div><div>銀酒杯（發現物）</div><div>送禮用酒杯（發現物）</div><div>伊斯巴罕</div><div>40000</div><div>5000</div></div>
+        <div class="List52"><div>寶物</div><div>10</div><div>銀水壺</div><div>銀水壺（發現物）</div><div>銅水壺（發現物）</div><div>巴斯拉</div><div>45000</div><div>30000</div></div>
+        <div class="List52"><div>寶物</div><div>11</div><div>濕婆神像</div><div>濕婆神像（發現物）</div><div>木彫佛像（發現物）</div><div>維加雅納加</div><div>56000</div><div>27500</div></div>
+        <div class="List52"><div>寶物</div><div>12</div><div>黃金象</div><div>黃金象（發現物）</div><div>白色木象（發現物）</div><div>阿瓦</div><div>65000</div><div>20000</div></div>
+        <div class="List52"><div>寶物</div><div>13</div><div>轉經輪</div><div>轉經輪（發現物）</div><div>貨郎鼓（發現物）</div><div>界鎮</div><div>15000</div><div>10000</div></div>
+        <div class="List52"><div>寶物</div><div>14</div><div>金縷玉衣</div><div>金縷玉衣（發現物）</div><div>陳列的鎧甲（發現物）</div><div>界鎮</div><div>87000</div><div>40000</div></div>
+        <div class="List52"><div>寶物</div><div>15</div><div>四羊方尊</div><div>四羊方尊（發現物）</div><div>青銅香爐（發現物）</div><div>北京</div><div>68000</div><div>22500</div></div>
+        <div class="List52"><div>寶物</div><div>16</div><div>明代景泰藍</div><div>明代景泰藍（發現物）</div><div>廉價陶器（發現物）</div><div>濟南</div><div>76000</div><div>16000</div></div>
+        <div class="List52"><div>寶物</div><div>17</div><div>地動儀</div><div>地動儀（發現物）</div><div>鐵壺（發現物）</div><div>桂林</div><div>74000</div><div>14000</div></div>
+        <div class="List52"><div>寶物</div><div>18</div><div>白琉璃碗</div><div>白琉璃碗（發現物）</div><div>玻璃碗（發現物）</div><div>泉州</div><div>79000</div><div>18000</div></div>
+        <div class="List52"><div>寶物</div><div>19</div><div>地母神像</div><div>地母神像（發現物）</div><div>燒壞的瓷器（發現物）</div><div>杭州（※）</div><div>14000</div><div>22500</div></div>
+        <div class="List52"><div>寶物</div><div>20</div><div>邪馬臺國金印</div><div>邪馬臺國金印（發現物）</div><div>普通印章（發現物）</div><div>廣州</div><div>82000</div><div>17500</div></div>
+        <div class="List52"><div>寶物</div><div>21</div><div>太陽的石碑</div><div>太陽的石碑（發現物）</div><div>裝飾石（發現物）</div><div>特拉斯卡拉</div><div>8000</div><div>2500</div></div>
+        <div class="List52"><div>寶物</div><div>22</div><div>水晶頭蓋骨</div><div>水晶頭蓋骨（發現物）</div><div>玻璃頭蓋骨（發現物）</div><div>墨西哥</div><div>70000</div><div>32500</div></div>
+        <div class="List52"><div>寶物</div><div>23</div><div>西佩特提克神的面具</div><div>西佩特提克神的面具（發現物）</div><div>邪神的面具（發現物）</div><div>米拉圖</div><div>98000</div><div>20000</div></div>
+        <div class="List52"><div>寶物</div><div>24</div><div>翡翠面具</div><div>翡翠面具（發現物）</div><div>黏土的面具（發現物）</div><div>聖地牙哥</div><div>63000</div><div>7500</div></div>
+        <div class="List52"><div>宗教</div><div>30</div><div>亞瑟王的聖杯</div><div>亞瑟王的聖杯（發現物）</div><div>金色的酒杯（服飾品）</div><div>羅馬</div><div>62000</div><div>30000</div></div>
+        <div class="List52"><div>宗教</div><div>31</div><div>聖史蒂芬的皇冠</div><div>聖史蒂芬的皇冠（發現物）</div><div>裝飾用頭冠（服飾品）</div><div>哥本哈根</div><div>43000</div><div>20000</div></div>
+        <div class="List52"><div>宗教</div><div>32</div><div>聖遺物箱</div><div>聖遺物箱（發現物）</div><div>精美的小袋子（發現物）</div><div>維也納</div><div>39000</div><div>25000</div></div>
+        <div class="List52"><div>民族</div><div>17</div><div>陶偶像</div><div>陶偶像（發現物）</div><div>陶製頭像（發現物）</div><div>阿爾及爾</div><div>8000</div><div>1500</div></div>
+        <div class="List52"><div>寶物</div><div>25</div><div>西康的黃金大面具</div><div>西康的黃金大面具（發現物）</div><div>異形神的面具（發現物）</div><div>基多</div><div>80000</div><div>35000</div></div>
+      </div>
+    </div>
+    
+    <input type="radio" name="tab-51sub" id="tab-51sub03"><!-- 53 -->
+    <label for="tab-51sub03" data-filtertype="subTab">其他</label>
+    <div class="subTab-content2">
+      <div class="desc">
+        <div class="text0">遊戲中還設定了以下發現物，</div>
+        <div class="text2">其中１無法進入，</div>
+        <div class="text2">３～１６看起來應該是對應到下表所列劇情，</div>
+        <div class="text2">只有２的海豚是有實際幫助的，去新大陸的路上可以順便打招呼，降低疲勞度。</div>
+        <div class="text0">價值為遊戲中設定的數值，無特別用途。</div>
+        <div class="Header53">
+          <div class="List53">
+            <div>#</div><div>類別</div><div>名稱</div><div>說明</div><div>座標</div><div>價值</div>
+          </div>
+        </div>
+        <div class="Table53">
+          <div class="List53"><div>1</div><div>民族</div><div>卡巴神殿</div><div>不可進入</div><div>N21 E39（麥加，清真寺）</div><div>30000</div></div>
+          <div class="List53"><div>2</div><div>生物</div><div>海豚</div><div>疲勞度恢復</div><div>N19-20 W27-32</div><div>500</div></div>
+          <div class="List53"><div>3</div><div>民族</div><div>達．文西</div><div>達文西劇情</div><div></div><div>5000</div></div>
+          <div class="List53"><div>4</div><div>民族</div><div>哥白尼</div><div>哥白尼劇情</div><div></div><div>5000</div></div>
+          <div class="List53"><div>5</div><div>民族</div><div>阿吉拉爾</div><div>（哈瓦納）阿吉拉爾劇情</div><div></div><div>5000</div></div>
+          <div class="List53"><div>6</div><div>民族</div><div>瑪莉娜</div><div>（美里達）瑪莉娜劇情</div><div></div><div>5000</div></div>
+          <div class="List53"><div>7</div><div>民族</div><div>圖拉斯卡拉族</div><div>太陽王國劇情</div><div></div><div>5000</div></div>
+          <div class="List53"><div>8</div><div>民族</div><div>瓦爾卡</div><div>黃金帝國劇情</div><div></div><div>5000</div></div>
+          <div class="List53"><div>9</div><div>寶物</div><div>突尼斯的秘寶</div><div>「地中海的談情說愛情話集1」劇情</div><div></div><div>2000</div></div>
+          <div class="List53"><div>10</div><div>寶物</div><div>馬賽的秘寶</div><div>「地中海的談情說愛情話集2」劇情</div><div></div><div>2000</div></div>
+          <div class="List53"><div>11</div><div>寶物</div><div>羅馬的秘寶</div><div>「地中海的談情說愛情話集3」劇情</div><div></div><div>2000</div></div>
+          <div class="List53"><div>12</div><div>寶物</div><div>威尼斯的秘寶</div><div>「地中海的談情說愛情話集4」劇情</div><div></div><div>2000</div></div>
+          <div class="List53"><div>13</div><div>寶物</div><div>雅典的秘寶</div><div>「地中海的談情說愛情話集5」劇情</div><div></div><div>2000</div></div>
+          <div class="List53"><div>14</div><div>寶物</div><div>亞力山卓的秘寶</div><div>「地中海的談情說愛情話集6」劇情</div><div></div><div>2000</div></div>
+          <div class="List53"><div>15</div><div>寶物</div><div>伊斯坦堡的秘寶</div><div>「地中海的談情說愛情話集7」劇情</div><div></div><div>2000</div></div>
+          <div class="List53"><div>16</div><div>寶物</div><div>夕拉庫沙的秘寶</div><div>「地中海的談情說愛情話集8」劇情</div><div></div><div>2000</div></div>
+        </div>
+      </div>
+    </div>
+    
+    <input type="radio" name="tab-51sub" id="tab-51sub04"><!-- 54 -->
+    <label for="tab-51sub04" data-filtertype="subTab">素描插圖</label>
+    <div class="subTab-content2">
+      <div class="Table54">
+        <div class="pic1 border-rb"><div><div>地理16</div><div>大峽谷</div></div><div><img src="pic/d/d116.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>地理18</div><div>尼加拉瀑布</div></div><div><img src="pic/d/d118.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>地理19</div><div>伊瓜蘇瀑布</div></div><div><img src="pic/d/d119.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>歷史7</div><div>諾色斯</div></div><div><img src="pic/d/d207.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>歷史14</div><div>特洛伊</div></div><div><img src="pic/d/d214.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>歷史17</div><div>摩享佐．達羅</div></div><div><img src="pic/d/d217.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>歷史24</div><div>武寧王陵</div></div><div><img src="pic/d/d224.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>宗教1</div><div>傑羅尼莫修道院</div></div><div><img src="pic/d/d401.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>宗教3</div><div>希拉魯達塔</div></div><div><img src="pic/d/d403.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>宗教4</div><div>巴黎聖母院</div></div><div><img src="pic/d/d404.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>宗教5</div><div>查特理斯大教堂</div></div><div><img src="pic/d/d405.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>宗教6</div><div>聖馬坦教堂</div></div><div><img src="pic/d/d406.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>宗教9</div><div>聖瑪麗亞．菲奧列大教堂</div></div><div><img src="pic/d/d409.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>宗教12</div><div>蒙列阿來大教堂</div></div><div><img src="pic/d/d412.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>宗教16</div><div>聖米歇爾山</div></div><div><img src="pic/d/d416.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-b"><div><div>宗教19</div><div>聖索菲亞大教堂</div></div><div><img src="pic/d/d419.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-b"><div><div></div><div></div></div><div><img src="pic/d/d419-2.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div></div><div></div></div><div><img src="pic/d/d419-3.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>宗教21</div><div>洞窟修道院</div></div><div><img src="pic/d/d421.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>宗教22</div><div>聖墳墓教堂</div></div><div><img src="pic/d/d422.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>宗教23</div><div>岩石神殿</div></div><div><img src="pic/d/d423.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-b"><div><div>宗教28</div><div>聖馬可大教堂</div></div><div><img src="pic/d/d428.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div></div><div></div></div><div><img src="pic/d/d428-2.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-b"><div><div>宗教29</div><div>聖伯多祿大教堂</div></div><div><img src="pic/d/d429.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div></div><div></div></div><div><img src="pic/d/d429-2.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>迷信2</div><div>水怪</div></div><div><img src="pic/d/d602.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>迷信3</div><div>小矮人</div></div><div><img src="pic/d/d603.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>迷信4</div><div>彌諾陶洛斯</div></div><div><img src="pic/d/d604.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>迷信5</div><div>活恐龍</div></div><div><img src="pic/d/d605.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>迷信6</div><div>大怪鳥</div></div><div><img src="pic/d/d606.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>迷信7</div><div>雪人</div></div><div><img src="pic/d/d607.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>迷信8</div><div>美人魚</div></div><div><img src="pic/d/d608.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>迷信9</div><div>妖精</div></div><div><img src="pic/d/d609.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>迷信10</div><div>獨角獸</div></div><div><img src="pic/d/d610.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>迷信12</div><div>亞馬遜人</div></div><div><img src="pic/d/d612.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>迷信13</div><div>大腳巨人</div></div><div><img src="pic/d/d613.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物1</div><div>北極熊</div></div><div><img src="pic/d/d701.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物2</div><div>鱷魚</div></div><div><img src="pic/d/d702.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物3</div><div>河馬</div></div><div><img src="pic/d/d703.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物4</div><div>駝鳥</div></div><div><img src="pic/d/d704.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物5</div><div>大狒狒</div></div><div><img src="pic/d/d705.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物6</div><div>好望角企鵝</div></div><div><img src="pic/d/d706.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物7</div><div>龍舌蘭</div></div><div><img src="pic/d/d707.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物8</div><div>豬籠草</div></div><div><img src="pic/d/d708.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物9</div><div>捕蠅草</div></div><div><img src="pic/d/d709.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物10</div><div>大花草</div></div><div><img src="pic/d/d710.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物11</div><div>鬣蜥</div></div><div><img src="pic/d/d711.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物12</div><div>疣豬</div></div><div><img src="pic/d/d712.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物13</div><div>腔棘魚</div></div><div><img src="pic/d/d713.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物14</div><div>豪豬</div></div><div><img src="pic/d/d714.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物15</div><div>熊貓</div></div><div><img src="pic/d/d715.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物16</div><div>老虎</div></div><div><img src="pic/d/d716.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物17</div><div>紫貂</div></div><div><img src="pic/d/d717.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物18</div><div>極樂鳥</div></div><div><img src="pic/d/d718.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物19</div><div>袋鼠</div></div><div><img src="pic/d/d719.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物20</div><div>無尾熊</div></div><div><img src="pic/d/d720.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物21</div><div>袋熊</div></div><div><img src="pic/d/d721.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物22</div><div>信天翁</div></div><div><img src="pic/d/d722.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物23</div><div>加拉巴哥象龜</div></div><div><img src="pic/d/d723.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物24</div><div>大軍艦鳥</div></div><div><img src="pic/d/d724.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物25</div><div>麋鹿</div></div><div><img src="pic/d/d725.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物26</div><div>野牛</div></div><div><img src="pic/d/d726.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物27</div><div>土撥鼠</div></div><div><img src="pic/d/d727.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物28</div><div>駱羊</div></div><div><img src="pic/d/d728.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物29</div><div>毒蜘蛛</div></div><div><img src="pic/d/d729.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物30</div><div>紙草</div></div><div><img src="pic/d/d730.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物31</div><div>水筆仔</div></div><div><img src="pic/d/d731.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物32</div><div>野牡丹</div></div><div><img src="pic/d/d732.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物33</div><div>千歲蘭</div></div><div><img src="pic/d/d733.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物34</div><div>王蓮</div></div><div><img src="pic/d/d734.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>生物35</div><div>麵包樹</div></div><div><img src="pic/d/d735.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物37</div><div>橡膠樹</div></div><div><img src="pic/d/d737.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>生物38</div><div>南極企鵝</div></div><div><img src="pic/d/d738.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>民族7</div><div>布達拉宮</div></div><div><img src="pic/d/d807.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>民族12</div><div>艾勒漢布拉宮</div></div><div><img src="pic/d/d812.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>民族13</div><div>岩石神殿</div></div><div><img src="pic/d/d813.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>民族18</div><div>霍屯督長脖族</div></div><div><img src="pic/d/d818.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>民族19</div><div>帕登長脖族</div></div><div><img src="pic/d/d819.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>民族20</div><div>禿鬼</div></div><div><img src="pic/d/d820.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>民族21</div><div>猩猩</div></div><div><img src="pic/d/d821.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>民族22</div><div>澳洲土著</div></div><div><img src="pic/d/d822.jpg" loading="lazy"/></div></div>
+        <div class="pic2 border-rb"><div><div>民族23</div><div>新幾內亞人</div></div><div><img src="pic/d/d823.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>民族24</div><div>伊奴意特人</div></div><div><img src="pic/d/d824.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>民族25</div><div>印地安人</div></div><div><img src="pic/d/d825.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-rb"><div><div>迷信1</div><div>穆帝國</div></div><div><img src="pic/d/d601.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-r"><div><div>地理1,2,10,11</div><div>好望角/新大陸/澳洲大陸/南極大陸</div></div><div><img src="pic/d/d1-1.jpg" loading="lazy"/></div></div>
+        <div class="pic1 border-r"><div><div>地理4,7,12</div><div>麻六甲海峽/新世界海峽/北境海峽</div></div><div><img src="pic/d/d1-2.jpg" loading="lazy"/></div></div>
+        <div class="pic1"></div>
+        <div class="pic1"></div>
+        <div class="pic1 border-r"></div>
+      </div>
+    </div>
+    
+    <input type="radio" name="tab-51sub" id="tab-51sub05"><!-- 55 -->
+    <label for="tab-51sub05" data-filtertype="subTab">發現動畫</label>
+    <div class="subTab-content2">
+      <div class="Table55">
+        <div class="List55"><div><div>宗教10</div><div>比薩斜塔</div></div><div><img src="pic/a/a00.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史2</div><div>環狀石柱群</div></div><div><img src="pic/a/a01.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史5</div><div>巴特農神殿</div></div><div><img src="pic/a/a02.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史8</div><div>基沙的三座大金字塔</div></div><div><img src="pic/a/a03.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史9</div><div>獅身人面像</div></div><div><img src="pic/a/a04.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教24</div><div>月神聖塔</div></div><div><img src="pic/a/a05.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教26</div><div>巴比倫塔</div></div><div><img src="pic/a/a06.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史21</div><div>萬里長城</div></div><div><img src="pic/a/a07.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族10</div><div>伊斯忒島巨石像</div></div><div><img src="pic/a/a08.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史36</div><div>太陽金字塔</div></div><div><img src="pic/a/a09.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史3</div><div>羅馬競技場</div></div><div><img src="pic/a/a10.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教2</div><div>聖雅哥大教堂</div></div><div><img src="pic/a/a11.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教27</div><div>聖索菲亞教堂</div></div><div><img src="pic/a/a12.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教21</div><div>洞窟修道院</div></div><div><img src="pic/a/a13.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族11</div><div>巴斯拉清真寺</div></div><div><img src="pic/a/a14.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族3</div><div>泰姬瑪哈陵</div></div><div><img src="pic/a/a15.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史18</div><div>吳哥窟</div></div><div><img src="pic/a/a16.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史26</div><div>婆羅浮屠</div></div><div><img src="pic/a/a17.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史20</div><div>雲崗石窟</div></div><div><img src="pic/a/a18.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史23</div><div>祐國寺鐵塔</div></div><div><img src="pic/a/a19.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史35</div><div>普韋布洛城</div></div><div><img src="pic/a/a20.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族9</div><div>瑪圖．畢切城</div></div><div><img src="pic/a/a21.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教25</div><div>諾亞的方舟</div></div><div><img src="pic/a/a22.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史13</div><div>阿布．辛貝爾神殿</div></div><div><img src="pic/a/a23.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>地理15</div><div>艾雅斯岩</div></div><div><img src="pic/a/a24.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史11</div><div>盧克索神殿</div></div><div><img src="pic/a/a25.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>地理17</div><div>懸崖谷</div></div><div><img src="pic/a/a26.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史27</div><div>圖拉台廟浮雕</div></div><div><img src="pic/a/a27.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>地理13</div><div>石灰沈積岩階梯</div></div><div><img src="pic/a/a28.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>生物36</div><div>巨杉</div></div><div><img src="pic/a/a29.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史16</div><div>帕賽玻利斯</div></div><div><img src="pic/a/a30.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史30</div><div>梯阿瓦納呵</div></div><div><img src="pic/a/a31.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史31</div><div>車臣．伊查的金字塔式台廟</div></div><div><img src="pic/a/a32.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史22</div><div>乾陵</div></div><div><img src="pic/a/a33.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教11</div><div>聖瑪麗亞．馬修雷教堂</div></div><div><img src="pic/a/a34.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族14</div><div>光塔</div></div><div><img src="pic/a/a35.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教7</div><div>聖施爾南教堂</div></div><div><img src="pic/a/a36.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族16</div><div>紫禁城</div></div><div><img src="pic/a/a37.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史32</div><div>戰士神殿</div></div><div><img src="pic/a/a38.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族11</div><div>巴斯拉清真寺</div></div><div><img src="pic/a/a39.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史10</div><div>帝王谷</div></div><div><img src="pic/a/a40.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史33</div><div>馬雅古天文臺</div></div><div><img src="pic/a/a41.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史15</div><div>伊述達門</div></div><div><img src="pic/a/a42.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史37</div><div>月亮金字塔</div></div><div><img src="pic/a/a43.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史1</div><div>卡奈克巨石群</div></div><div><img src="pic/a/a44.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史12</div><div>卡納克神殿</div></div><div><img src="pic/a/a45.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史25</div><div>登呂遺跡</div></div><div><img src="pic/a/a46.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族2</div><div>辛巴威神殿</div></div><div><img src="pic/a/a47.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族6</div><div>阿瑜陀耶的佛像頭</div></div><div><img src="pic/a/a48.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族5</div><div>仰光大金塔</div></div><div><img src="pic/a/a49.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教14</div><div>聖馬丁教堂</div></div><div><img src="pic/a/a50.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史34</div><div>巫師的金字塔</div></div><div><img src="pic/a/a51.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史29</div><div>那斯科地面畫</div></div><div><img src="pic/a/a52.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史28</div><div>帕卡爾王陵墓</div></div><div><img src="pic/a/a53.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史4</div><div>麥卡那</div></div><div><img src="pic/a/a54.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史6</div><div>德爾貝的神域</div></div><div><img src="pic/a/a55.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教15</div><div>木造教堂</div></div><div><img src="pic/a/a56.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教8</div><div>米蘭大教堂</div></div><div><img src="pic/a/a57.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教29</div><div>聖伯多祿大教堂</div></div><div><img src="pic/a/a58.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>歷史19</div><div>吳哥城</div></div><div><img src="pic/a/a59.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>地理14</div><div>黃山</div></div><div><img src="pic/a/a60.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族8</div><div>金閣寺</div></div><div><img src="pic/a/a61.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教13</div><div>達拉姆大教堂</div></div><div><img src="pic/a/a62.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族1</div><div>泥清真寺</div></div><div><img src="pic/a/a63.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教17</div><div>木條教堂</div></div><div><img src="pic/a/a64.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教18</div><div>烏斯賓斯基教堂</div></div><div><img src="pic/a/a65.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>宗教20</div><div>聖蓋歐基教堂</div></div><div><img src="pic/a/a66.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族4</div><div>布利哈迪舒凡拉寺</div></div><div><img src="pic/a/a67.gif" loading="lazy"/></div></div>
+        <div class="List55"><div><div>民族15</div><div>阿南寺</div></div><div><img src="pic/a/a68.gif" loading="lazy"/></div></div>
+      </div>
+    </div>
+    
+    <input type="radio" name="tab-51sub" id="tab-51sub06"><!-- 56 -->
+    <label for="tab-51sub06" data-filtertype="subTab">發現物年表</label>
+    <div class="subTab-content">
+      <div class="Header56">
+        <div class="List56">
+          <div>時間</div><div>人物</div><div>發現</div><div>報告</div>
+        </div>
+      </div>
+      <div class="Table56">
+        <div class="List56"><div>1486/03</div><div>巴托羅繆．迪亞士</div><div>河馬</div><div></div></div>
+        <div class="List56"><div>1488/01</div><div>巴托羅繆．迪亞士</div><div>好望角</div><div></div></div>
+        <div class="List56"><div>1488/12</div><div>巴托羅繆．迪亞士</div><div></div><div>好望角、河馬</div></div>
+        <div class="List56"><div>1491/10</div><div>巴托羅繆．迪亞士</div><div>奴隸（中文版已刪除）</div><div></div></div>
+        <div class="List56"><div>1492/03</div><div>阿豐索．德．阿布凱爾克</div><div>象牙</div><div></div></div>
+        <div class="List56"><div>1492/10</div><div>克里斯特巴．柯倫</div><div>新大陸</div><div></div></div>
+        <div class="List56"><div>1493/05</div><div>克里斯特巴．柯倫</div><div></div><div>新大陸</div></div>
+        <div class="List56"><div>1495/09</div><div>巴托羅繆．迪亞士</div><div></div><div>奴隸（中文版已刪除）</div></div>
+        <div class="List56"><div>1497/06</div><div>約翰．卡伯特</div><div>伊奴意特人</div><div></div></div>
+        <div class="List56"><div>1497/07</div><div>佩德羅．阿爾伯列斯．卡布拉爾</div><div>陶偶像</div><div></div></div>
+        <div class="List56"><div>1497/08</div><div>約翰．卡伯特</div><div></div><div>伊奴意特人</div></div>
+        <div class="List56"><div>1498/05</div><div>瓦斯科．達伽馬</div><div>印度、胡椒</div><div></div></div>
+        <div class="List56"><div>1499/04</div><div>佩德羅．阿爾伯列斯．卡布拉爾</div><div></div><div>陶偶像</div></div>
+        <div class="List56"><div>1499/09</div><div>瓦斯科．達伽馬</div><div></div><div>印度、胡椒</div></div>
+        <div class="List56"><div>1502/08</div><div>阿豐索．德．阿布凱爾克</div><div></div><div>象牙</div></div>
+        <div class="List56"><div>1504/07</div><div>克里斯特巴．柯倫</div><div>菸草</div><div></div></div>
+        <div class="List56"><div>1504/08</div><div>阿豐索．德．阿布凱爾克</div><div>犀牛角</div><div></div></div>
+        <div class="List56"><div>1504/12</div><div>克里斯特巴．柯倫</div><div></div><div>菸草</div></div>
+        <div class="List56"><div>1505/02</div><div>阿豐索．德．阿布凱爾克</div><div></div><div>犀牛角</div></div>
+        <div class="List56"><div>1505/06</div><div>佛朗西斯科．德．阿爾梅達</div><div>霍屯督長脖族</div><div></div></div>
+        <div class="List56"><div>1505/08</div><div>佛朗西斯科．德．阿爾梅達</div><div></div><div>霍屯督長脖族</div></div>
+        <div class="List56"><div>1508/12</div><div>佛朗西斯科．德．阿爾梅達</div><div>花紗布</div><div></div></div>
+        <div class="List56"><div>1509/03</div><div>佛朗西斯科．德．阿爾梅達</div><div></div><div>花紗布</div></div>
+        <div class="List56"><div>1511/06</div><div>阿豐索．德．阿布凱爾克</div><div>麻六甲海峽</div><div></div></div>
+        <div class="List56"><div>1511/07</div><div>費爾南德．麥哲倫</div><div>麻六甲海峽</div><div></div></div>
+        <div class="List56"><div>1512/02</div><div>阿豐索．德．阿布凱爾克</div><div></div><div>麻六甲海峽</div></div>
+        <div class="List56"><div>1512/04</div><div>阿豐索．德．阿布凱爾克</div><div>摩鹿加群島、丁香</div><div></div></div>
+        <div class="List56"><div>1512/06</div><div>哈山．穆罕默德</div><div>泥清真寺</div><div></div></div>
+        <div class="List56"><div>1512/09</div><div>哈山．穆罕默德</div><div>鴕鳥</div><div></div></div>
+        <div class="List56"><div>1513/03</div><div>哈山．穆罕默德</div><div>鱷魚</div><div></div></div>
+        <div class="List56"><div>1513/09</div><div>哈山．穆罕默德</div><div></div><div>泥清真寺、鱷魚、鴕鳥</div></div>
+        <div class="List56"><div>1513/11</div><div>費爾南德．麥哲倫</div><div>豪豬</div><div></div></div>
+        <div class="List56"><div>1514/03</div><div>費爾南德．麥哲倫</div><div>龍涎香</div><div></div></div>
+        <div class="List56"><div>1514/06</div><div>費爾南德．麥哲倫</div><div></div><div>豪豬、龍涎香</div></div>
+        <div class="List56"><div>1515/12</div><div>瓦斯科．達伽馬</div><div>好望角企鵝</div><div></div></div>
+        <div class="List56"><div>1516/04</div><div>哈山．穆罕默德</div><div>聖索菲亞大教堂</div><div></div></div>
+        <div class="List56"><div>1516/07</div><div>瓦斯科．達伽馬</div><div>乳香</div><div></div></div>
+        <div class="List56"><div>1516/09</div><div>瓦斯科．達伽馬</div><div></div><div>好望角企鵝、乳香</div></div>
+        <div class="List56"><div>1517/10</div><div>哈山．穆罕默德</div><div></div><div>聖索菲亞大教堂</div></div>
+        <div class="List56"><div>1517/12</div><div>瓦斯科．達伽馬</div><div>中國</div><div></div></div>
+        <div class="List56"><div>1518/06</div><div>瓦斯科．達伽馬</div><div></div><div>中國</div></div>
+        <div class="List56"><div>1518/09</div><div>哈山．穆罕默德</div><div>麝香</div><div></div></div>
+        <div class="List56"><div>1519/04</div><div>哈山．穆罕默德</div><div>骨董、聖墳墓教堂、岩石神殿</div><div></div></div>
+        <div class="List56"><div>1519/06</div><div>哈山．穆罕默德</div><div></div><div>聖墳墓教堂、岩石神殿、骨董、麝香</div></div>
+        <div class="List56"><div>1519/07</div><div>哈山．穆罕默德</div><div>基沙的三座大金字塔、獅身人面像</div><div></div></div>
+        <div class="List56"><div>1519/10</div><div>哈山．穆罕默德</div><div></div><div>基沙的三座大金字塔、獅身人面像</div></div>
+        <div class="List56"><div>1520/10</div><div>費爾南德．麥哲倫</div><div>麥哲倫企鵝、大腳巨人、麥哲倫海峽</div><div></div></div>
+        <div class="List56"><div>1520/11</div><div>塞巴斯強．埃爾卡諾</div><div>麥哲倫海峽</div><div></div></div>
+        <div class="List56"><div>1521/03</div><div>費爾南德．麥哲倫</div><div></div><div>麥哲倫企鵝、大腳巨人、麥哲倫海峽</div></div>
+        <div class="List56"><div>1521/04</div><div>艾爾南．柯蒂士</div><div>太陽的石碑、阿茲特克王國</div><div>太陽的石碑、阿茲特克王國</div></div>
+        <div class="List56"><div>1521/12</div><div>艾爾南．柯蒂士</div><div>甜椒</div><div></div></div>
+        <div class="List56"><div>1522/03</div><div>艾爾南．柯蒂士</div><div></div><div>甜椒</div></div>
+        <div class="List56"><div>1522/09</div><div>塞巴斯強．埃爾卡諾</div><div>環球航海路線</div><div>環球航海路線</div></div>
+        <div class="List56"><div>1527/06</div><div>艾爾南．柯蒂士</div><div>太陽金字塔、月亮金字塔、水晶頭蓋骨</div><div></div></div>
+        <div class="List56"><div>1527/12</div><div>佛朗西斯科．畢沙羅</div><div>玉蜀黍</div><div></div></div>
+        <div class="List56"><div>1528/04</div><div>艾爾南．柯蒂士</div><div></div><div>太陽金字塔、月亮金字塔、水晶頭蓋骨</div></div>
+        <div class="List56"><div>1528/07</div><div>佛朗西斯科．畢沙羅</div><div></div><div>玉蜀黍</div></div>
+        <div class="List56"><div>1530/07</div><div>佛朗西斯科．畢沙羅</div><div>可可</div><div></div></div>
+        <div class="List56"><div>1531/01</div><div>佛朗西斯科．畢沙羅</div><div></div><div>可可</div></div>
+        <div class="List56"><div>1531/05</div><div>佛朗西斯科．畢沙羅</div><div>駱羊</div><div></div></div>
+        <div class="List56"><div>1532/07</div><div>佛朗西斯科．畢沙羅</div><div></div><div>駱羊</div></div>
+        <div class="List56"><div>1533/11</div><div>佛朗西斯科．畢沙羅</div><div>西康的黃金大面具、印加帝國</div><div>西康的黃金大面具、印加帝國</div></div>
+        <div class="List56"><div>1534/07</div><div>傑克．卡爾迪埃爾</div><div>野牛</div><div></div></div>
+        <div class="List56"><div>1534/08</div><div>佛朗西斯科．畢沙羅</div><div>馬鈴薯</div><div></div></div>
+        <div class="List56"><div>1534/10</div><div>佛朗西斯科．畢沙羅</div><div></div><div>馬鈴薯</div></div>
+        <div class="List56"><div>1534/12</div><div>傑克．卡爾迪埃爾</div><div></div><div>野牛</div></div>
+        <div class="List56"><div>1535/10</div><div>傑克．卡爾迪埃爾</div><div>麋鹿、印地安人</div><div></div></div>
+        <div class="List56"><div>1536/05</div><div>傑克．卡爾迪埃爾</div><div></div><div>麋鹿、印地安人</div></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,11 +1,12 @@
 /* CSS Variables for page/table height, if want to change the page height, just change the variables here. */
 :root {
-  --lastUpdateDate: "2026/12/05"; /* 最後更新日期要在這裡變更，這樣可以同時顯示在多個 html 上（若有需求） */
+  --lastUpdateDate: "2026/12/11"; /* 最後更新日期要在這裡變更，這樣可以同時顯示在多個 html 上（若有需求） */
   
   --mainTabHeight: 683px;   /* mainTab */
   --subTabHeight:  651px;   /* subTab */
   
-  --Table05Height: 640.5px; /* 年表 */
+  --Table04Height: 602px;   /* 年表->遊戲年表 */
+  --Table05Height: 631px;   /* 年表->大航海時代相關年表 */
   --Table06Height: 632px;   /* 城市->國家 */
   --Table08Height: 569.5px; /* 城市->城市列表 */
   --Table09Height: 601px;   /* 城市->歷史事件年表 */
@@ -348,7 +349,7 @@ p { padding: 0 0.25em 0 0; margin: 0.25em 0 0 0;}
 }
 .ListA1 { grid-template-columns: 8em 52em; width: 60em;}
 .ListA2 { grid-template-columns: 3em 9em; width: 12em;}
-.ListA3 { grid-template-columns: 12em 16em; width: 28em;}
+.ListA3 { grid-template-columns: 12em 18em; width: 30em;}
 .ListA4 { grid-template-columns: 6em 44em; width: 50em;}
 .ListA5 { grid-template-columns: 3em 8em 8em; width: 19em;}
 .ListA6 { grid-template-columns: 10em 8em 8em; width: 26em;}
@@ -459,8 +460,8 @@ input[data-type="OpenMenu"]:checked + .OpenMenu + div { display: block;}
 
 
 /* ------------------------------ */
-/* 05 (tab-05). 年表 */
-.List05 {
+/* 04 (tab-04sub01). 年表->遊戲年表 */
+.List04 {
   display: grid;
   grid-template-columns: 2.5em 2em 9.5em 9.5em 10.5em 16.5em 15.5em 10.5em 27.5em;
   grid-column-gap: 0;
@@ -469,22 +470,46 @@ input[data-type="OpenMenu"]:checked + .OpenMenu + div { display: block;}
   text-align: left;
   line-height: 1.5em;
 }
+.Header04 > .List04 { height: 1.5em; background-color: #aaaaaa;}
+.Header04 > .List04 > div { padding-left: 2px; border-right: 1px solid #d6cdcd;}
+.Header04 > .List04 > div:nth-child(1) { grid-column: 1 / span 2;}
+
+.Table04 { font-size: 12pt; overflow-y: scroll; height: var(--Table04Height);}
+.Table04 > .List04:nth-child(n) { background-color: #eeeeee;}
+.Table04 > .List04:nth-child(2n-1) { background-color: #ffffff;}
+.Table04 > .List04 > div:nth-child(1) { text-align: right;}
+.Table04 > .List04 > div:nth-child(2) { border-right: 1px solid #d6cdcd;}
+.Table04 > .List04 > div:nth-child(3) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
+.Table04 > .List04 > div:nth-child(4) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
+.Table04 > .List04 > div:nth-child(5) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
+.Table04 > .List04 > div:nth-child(6) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
+.Table04 > .List04 > div:nth-child(7) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
+.Table04 > .List04 > div:nth-child(8) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
+.Table04 > .List04 > div:nth-child(9) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
+
+
+/* 05 (tab-04sub02). 年表->大航海時代相關年表 */
+.List05 {
+  display: grid;
+  grid-template-columns: 5.5em 57.5em 1fr;
+  grid-column-gap: 0;
+  padding-left: 2px;
+  font-size: 10pt;
+  text-align: left;
+  line-height: 1.5em;
+}
 .Header05 > .List05 { height: 1.5em; background-color: #aaaaaa;}
 .Header05 > .List05 > div { padding-left: 2px; border-right: 1px solid #d6cdcd;}
-.Header05 > .List05 > div:nth-child(1) { grid-column: 1 / span 2;}
 
 .Table05 { font-size: 12pt; overflow-y: scroll; height: var(--Table05Height);}
+.Table05 > .List05 > div { padding-left: 2px;}
 .Table05 > .List05:nth-child(n) { background-color: #eeeeee;}
 .Table05 > .List05:nth-child(2n-1) { background-color: #ffffff;}
-.Table05 > .List05 > div:nth-child(1) { text-align: right;}
+.Table05 > .List05 > div:nth-child(1) { border-right: 1px solid #d6cdcd; text-align: right; padding-right: 2px;}
 .Table05 > .List05 > div:nth-child(2) { border-right: 1px solid #d6cdcd;}
-.Table05 > .List05 > div:nth-child(3) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
-.Table05 > .List05 > div:nth-child(4) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
-.Table05 > .List05 > div:nth-child(5) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
-.Table05 > .List05 > div:nth-child(6) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
-.Table05 > .List05 > div:nth-child(7) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
-.Table05 > .List05 > div:nth-child(8) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
-.Table05 > .List05 > div:nth-child(9) { border-right: 1px solid #d6cdcd; padding-left: 2px;}
+
+.Table05 > .List05a { border-bottom: 1px solid blue; border-top: 1px solid blue;}
+.Table05 > .List05a > div { background-color: yellow; color: blue;}
 
 
 /* ------------------------------ */
