@@ -1,6 +1,6 @@
 /* CSS Variables for page/table height, if want to change the page height, just change the variables here. */
 :root {
-  --lastUpdateDate: "2026/12/11"; /* 最後更新日期要在這裡變更，這樣可以同時顯示在多個 html 上（若之後有需求） */
+  --lastUpdateDate: "2026/12/12"; /* 最後更新日期要在這裡變更，這樣可以同時顯示在多個 html 上（若之後有需求） */
   
   --mainTabHeight: 683px;   /* mainTab */
   --subTabHeight:  651px;   /* subTab */
@@ -9,8 +9,8 @@
   --Table05Height: 631px;   /* 年表->大航海時代相關年表 */
   --Table06Height: 632px;   /* 城市->國家 */
   --Table08Height: 569.5px; /* 城市->城市列表 */
-  --Table09Height: 601px;   /* 城市->歷史事件年表 */
-  --Table13Height: 615px;   /* 城市->攻打城市1,2,3 */
+  --Table10Height: 601px;   /* 城市->歷史事件年表 */
+  --Table14Height: 615px;   /* 城市->攻打城市1,2,3 */
   
   --Table16Height: 500px;   /* 市集->市集 */
   --Table18Height: 480px;   /* 技能->列表 */
@@ -747,8 +747,33 @@ input[name="Filter08"]:checked ~ .Table08 > div { display: none;}
 #Filter08-v9:checked ~ .Header08 label[for="Filter08-v9"] { background-color: #2ba6cb; color: black;}
 
 
-/* 09 (tab-06sub04). 城市->歷史事件年表 */
+/* 09 (tab-06sub04). 城市->城市建立時間 */
 .List09 {
+  display: grid;
+  grid-template-columns: 3em 7.5em 8.5em 62em;
+  grid-column-gap: 0;
+  padding-left: 2px;
+  font-size: 11pt;
+  text-align: left;
+  line-height: 1.5em;
+  width: 81em;
+  border-left: 1px solid #d6cdcd;
+}
+.Header09 > .List09 { height: 1.5em; background-color: #aaaaaa;}
+.Header09 > .List09 > div { border-right: 1px solid #d6cdcd; padding-left: 2px;}
+
+.Table09 > .List09 { border-bottom: 1px solid #d6cdcd;}
+.Table09 > .List09 > div { border-right: 1px solid #d6cdcd; padding-left: 2px;}
+.Table09 > .List09:nth-child(n) { background-color: #eeeeee;}
+.Table09 > .List09:nth-child(2n-1) { background-color: #ffffff;}
+.Table09 > .List09 > div:nth-child(1) { text-align: right; padding-right: 5px;}
+.Table09 > .List09 > div:nth-child(3) { text-align: center;}
+.Table09 > .List09 > div:nth-child(4) > div { text-indent: -1em; margin-left: 1em; margin-right: 0.5em; text-align: justify;}
+.Table09 > .List09 > div:nth-child(4) > div > span { font-weight: bold; color: blue;}
+
+
+/* 10 (tab-06sub05). 城市->歷史事件年表 */
+.List10 {
   display: grid;
   grid-template-columns: 4.5em 10.5em 22.5em 8.5em 53em;
   grid-column-gap: 0;
@@ -757,19 +782,19 @@ input[name="Filter08"]:checked ~ .Table08 > div { display: none;}
   text-align: left;
   line-height: 1.5em;
 }
-.Header09 > .List09 { height: 1.5em; background-color: #aaaaaa;}
-.Header09 > .List09 > div { border-right: 1px solid #d6cdcd; padding-left: 2px;}
+.Header10 > .List10 { height: 1.5em; background-color: #aaaaaa;}
+.Header10 > .List10 > div { border-right: 1px solid #d6cdcd; padding-left: 2px;}
 
-.Table09 { font-size: 12pt; overflow-y: scroll; height: var(--Table09Height);}
-.Table09 > .List09 { border-bottom: 1px solid #d6cdcd;}
-.Table09 > .List09 > div { border-right: 1px solid #d6cdcd; padding-left: 2px;}
-.Table09 > .List09:nth-child(n) { background-color: #eeeeee;}
-.Table09 > .List09:nth-child(2n-1) { background-color: #ffffff;}
-.List09 span { color: #4169E1; font-size: 9pt;}
+.Table10 { font-size: 12pt; overflow-y: scroll; height: var(--Table10Height);}
+.Table10 > .List10 { border-bottom: 1px solid #d6cdcd;}
+.Table10 > .List10 > div { border-right: 1px solid #d6cdcd; padding-left: 2px;}
+.Table10 > .List10:nth-child(n) { background-color: #eeeeee;}
+.Table10 > .List10:nth-child(2n-1) { background-color: #ffffff;}
+.List10 span { color: #4169E1; font-size: 9pt;}
 
 
-/* 10 (tab-06sub05). 城市->城鎮遠眺路人 */
-.List10 {
+/* 11 (tab-06sub06). 城市->城鎮遠眺路人 */
+.List11 {
   display: grid;
   grid-template-columns: 8em 3.5em 62em;
   grid-column-gap: 0;
@@ -779,20 +804,20 @@ input[name="Filter08"]:checked ~ .Table08 > div { display: none;}
   line-height: 1.5em;
   width: 73.5em;
 }
-.Table10 { margin-bottom: 1em; margin-left: 2em;}
-.Table10 > .List10 > div { padding-left: 4px; border-right: 1px solid #d6cdcd;}
-.Table10 > .List10:nth-child(1) { border-top: 2px solid #d6cdcd;}
-.Table10 > .List10 > div:nth-child(1) { border-left: 1px solid #d6cdcd;}
-.Table10 > .List10 > div:nth-child(2) { border-bottom: 2px solid #d6cdcd;}
-.Table10 > .List10 > div:nth-child(3) { border-bottom: 2px solid #d6cdcd;}
-.Table10 .b { border-bottom: 2px solid #d6cdcd;}
-.Table10 .c1 { background-color: #F5DEB3;}
-.Table10 .c2 { background-color: #FAF0E6;}
-.List10 span { color: #4169E1; padding-left: 1em; font-size: 10pt;}
+.Table11 { margin-bottom: 1em; margin-left: 2em;}
+.Table11 > .List11 > div { padding-left: 4px; border-right: 1px solid #d6cdcd;}
+.Table11 > .List11:nth-child(1) { border-top: 2px solid #d6cdcd;}
+.Table11 > .List11 > div:nth-child(1) { border-left: 1px solid #d6cdcd;}
+.Table11 > .List11 > div:nth-child(2) { border-bottom: 2px solid #d6cdcd;}
+.Table11 > .List11 > div:nth-child(3) { border-bottom: 2px solid #d6cdcd;}
+.Table11 .b { border-bottom: 2px solid #d6cdcd;}
+.Table11 .c1 { background-color: #F5DEB3;}
+.Table11 .c2 { background-color: #FAF0E6;}
+.List11 span { color: #4169E1; padding-left: 1em; font-size: 10pt;}
 
 
-/* 11 (tab-06sub06). 城市->酒館旅館路人 */
-.List11 {
+/* 12 (tab-06sub07). 城市->酒館旅館路人 */
+.List12 {
   padding-left: 0;
   font-size: 12pt;
   text-align: left;
@@ -801,14 +826,14 @@ input[name="Filter08"]:checked ~ .Table08 > div { display: none;}
   border: 1px solid #d6cdcd;
   padding: 3px;
 }
-.Table11 { margin-bottom: 1em; margin-left: 2em;}
-.Table11 .c1 { background-color: #F5DEB3;}
-.Table11 .c2 { background-color: #FAF0E6;}
-.List11 span { color: #4169E1; padding-left: 1em; font-size: 10pt;}
+.Table12 { margin-bottom: 1em; margin-left: 2em;}
+.Table12 .c1 { background-color: #F5DEB3;}
+.Table12 .c2 { background-color: #FAF0E6;}
+.List12 span { color: #4169E1; padding-left: 1em; font-size: 10pt;}
 
 
-/* 12 (tab-06sub07). 城市->攻打國家 */
-.List12 {
+/* 13 (tab-06sub08). 城市->攻打國家 */
+.List13 {
   display: grid;
   grid-template-columns: 9em 6em 10em;
   grid-column-gap: 0;
@@ -819,48 +844,48 @@ input[name="Filter08"]:checked ~ .Table08 > div { display: none;}
   line-height: 1.5em;
   width: 25em;
 }
-.Header12 > .List12 { background-color: #aaaaaa;}
-.Header12 > .List12 > div { padding-left: 3px; border-right: 1px solid #d6cdcd;}
+.Header13 > .List13 { background-color: #aaaaaa;}
+.Header13 > .List13 > div { padding-left: 3px; border-right: 1px solid #d6cdcd;}
 
-.Table12 > .List12 > div { padding-left: 3px; border-right: 1px solid #d6cdcd;}
-.Table12 > .List12:nth-child(n) { background-color: #eeeeee;}
-.Table12 > .List12:nth-child(2n-1) { background-color: #ffffff;}
+.Table13 > .List13 > div { padding-left: 3px; border-right: 1px solid #d6cdcd;}
+.Table13 > .List13:nth-child(n) { background-color: #eeeeee;}
+.Table13 > .List13:nth-child(2n-1) { background-color: #ffffff;}
 
 
-/* 13a (tab-06sub08a). 城市->攻打城市1 */
-/* 13b (tab-06sub08b). 城市->攻打城市2 */
-/* 13c (tab-06sub08c). 城市->攻打城市3 */
-.Header13 > .List13a { height: 3em; background-color: #aaaaaa;}
-.Header13 > .List13a > div { text-align: left; border-right: 1px solid #d6cdcd;}
-.Header13 > .List13b { height: 3em; background-color: #aaaaaa;}
-.Header13 > .List13b > div { text-align: left; border-right: 1px solid #d6cdcd;}
-.Header13 > .List13c { height: 3em; background-color: #aaaaaa;}
-.Header13 > .List13c > div { text-align: left; border-right: 1px solid #d6cdcd;}
+/* 14a (tab-06sub09a). 城市->攻打城市1 */
+/* 14b (tab-06sub09b). 城市->攻打城市2 */
+/* 14c (tab-06sub09c). 城市->攻打城市3 */
+.Header14 > .List14a { height: 3em; background-color: #aaaaaa;}
+.Header14 > .List14a > div { text-align: left; border-right: 1px solid #d6cdcd;}
+.Header14 > .List14b { height: 3em; background-color: #aaaaaa;}
+.Header14 > .List14b > div { text-align: left; border-right: 1px solid #d6cdcd;}
+.Header14 > .List14c { height: 3em; background-color: #aaaaaa;}
+.Header14 > .List14c > div { text-align: left; border-right: 1px solid #d6cdcd;}
 
-.Table13 { font-size: 12pt; overflow-y: scroll; height: var(--Table13Height);}
-.Table13 > .List13a { border-bottom: 1px solid #d6cdcd;}
-.Table13 > .List13a > div { border-right: 1px solid #d6cdcd; padding-right: 2px; padding-left: 1px;}
-.Table13 > .List13a > div:nth-child(1) { text-align: left;}
-.Table13 > .List13b { border-bottom: 1px solid #d6cdcd;}
-.Table13 > .List13b > div { border-right: 1px solid #d6cdcd; padding-right: 2px; padding-left: 1px;}
-.Table13 > .List13b > div:nth-child(1) { text-align: left;}
-.Table13 > .List13c { border-bottom: 1px solid #d6cdcd;}
-.Table13 > .List13c > div { border-right: 1px solid #d6cdcd; padding-right: 2px; padding-left: 1px;}
-.Table13 > .List13c > div:nth-child(1) { text-align: left;}
+.Table14 { font-size: 12pt; overflow-y: scroll; height: var(--Table14Height);}
+.Table14 > .List14a { border-bottom: 1px solid #d6cdcd;}
+.Table14 > .List14a > div { border-right: 1px solid #d6cdcd; padding-right: 2px; padding-left: 1px;}
+.Table14 > .List14a > div:nth-child(1) { text-align: left;}
+.Table14 > .List14b { border-bottom: 1px solid #d6cdcd;}
+.Table14 > .List14b > div { border-right: 1px solid #d6cdcd; padding-right: 2px; padding-left: 1px;}
+.Table14 > .List14b > div:nth-child(1) { text-align: left;}
+.Table14 > .List14c { border-bottom: 1px solid #d6cdcd;}
+.Table14 > .List14c > div { border-right: 1px solid #d6cdcd; padding-right: 2px; padding-left: 1px;}
+.Table14 > .List14c > div:nth-child(1) { text-align: left;}
 
-.Table13 .color1 { background-color: #8399B3;} /* 剛果王國、匈牙利王國、拿坡里王國、維加亞奈戈爾王國、特拉斯卡提可王國 */
-.Table13 .color2 { background-color: #A4CE4B;} /* 西班牙王國 */
-.Table13 .color3 { background-color: #CC88DD;} /* 葡萄牙王國 */
-.Table13 .color4 { background-color: #69B7CE; color: blue;} /* 奧斯曼帝國 */
-.Table13 .color5 { background-color: #C4AA88; color: blue;} /* 哈夫斯朝、卡寧姆王國、馬穆魯克朝埃及、喜拔汗國、喀什汗國 */
-.Table13 .color6 { background-color: #CAC3B2; color: blue;} /* 桑蓋王國、芬吉王國、謝拔尼朝 */
-.Table13 .color7 { background-color: #BBB592; color: blue;} /* 阿曼、沙法維王朝伊朗、麻六甲王國 */
-.Table13 .color8 { background-color: #499A55; color: blue;} /* 伊斯蘭教國東非、拉斯魯、帖木兒帝國、格拉納達埃米爾國 */
-.Table13 .color9 { background-color: #B68E52;} /* 摩達維亞侯國、威尼斯共和國、米蘭公國、麻喏巴歇王國、古佳拉特王國、錫蘭、阿茲特克王國 */
-.Table13 .colorA { background-color: #46AE71;} /* 法蘭西王國、德那提王國、畢加普爾王國、印加帝國 */
-.Table13 .colorB { background-color: #8C5B28;} /* N/A */
+.Table14 .color1 { background-color: #8399B3;} /* 剛果王國、匈牙利王國、拿坡里王國、維加亞奈戈爾王國、特拉斯卡提可王國 */
+.Table14 .color2 { background-color: #A4CE4B;} /* 西班牙王國 */
+.Table14 .color3 { background-color: #CC88DD;} /* 葡萄牙王國 */
+.Table14 .color4 { background-color: #69B7CE; color: blue;} /* 奧斯曼帝國 */
+.Table14 .color5 { background-color: #C4AA88; color: blue;} /* 哈夫斯朝、卡寧姆王國、馬穆魯克朝埃及、喜拔汗國、喀什汗國 */
+.Table14 .color6 { background-color: #CAC3B2; color: blue;} /* 桑蓋王國、芬吉王國、謝拔尼朝 */
+.Table14 .color7 { background-color: #BBB592; color: blue;} /* 阿曼、沙法維王朝伊朗、麻六甲王國 */
+.Table14 .color8 { background-color: #499A55; color: blue;} /* 伊斯蘭教國東非、拉斯魯、帖木兒帝國、格拉納達埃米爾國 */
+.Table14 .color9 { background-color: #B68E52;} /* 摩達維亞侯國、威尼斯共和國、米蘭公國、麻喏巴歇王國、古佳拉特王國、錫蘭、阿茲特克王國 */
+.Table14 .colorA { background-color: #46AE71;} /* 法蘭西王國、德那提王國、畢加普爾王國、印加帝國 */
+.Table14 .colorB { background-color: #8C5B28;} /* N/A */
 
-.List13a, .List13b, .List13c {
+.List14a, .List14b, .List14c {
   display: grid;
   grid-column-gap: 0;
   padding-left: 2px;
@@ -868,266 +893,266 @@ input[name="Filter08"]:checked ~ .Table08 > div { display: none;}
   text-align: left;
   line-height: 1.5em;
 }
-.Table13 hr { margin: 2px 0 2px 0; height: 2px; font-size: 10pt; background-color: #333;}
-.List13a { grid-template-columns: 5.6em 1.8em 6.8em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 1fr;}
-.List13b { grid-template-columns: 5.6em 1.8em 12em 5.5em 5.5em 5.5em 5.5em 5.5em 5.5em 5.5em 5.5em 5.5em 5.5em 5.5em 1fr;}
-.List13c { grid-template-columns: 8em 1.8em 7em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 1fr;}
+.Table14 hr { margin: 2px 0 2px 0; height: 2px; font-size: 10pt; background-color: #333;}
+.List14a { grid-template-columns: 5.6em 1.8em 6.8em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 1fr;}
+.List14b { grid-template-columns: 5.6em 1.8em 12em 5.5em 5.5em 5.5em 5.5em 5.5em 5.5em 5.5em 5.5em 5.5em 5.5em 5.5em 1fr;}
+.List14c { grid-template-columns: 8em 1.8em 7em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 5em 1fr;}
 
-.List13a > div:nth-child(2) { text-align: center;}
-.List13b > div:nth-child(2) { text-align: center;}
-.List13c > div:nth-child(2) { text-align: center;}
+.List14a > div:nth-child(2) { text-align: center;}
+.List14b > div:nth-child(2) { text-align: center;}
+.List14c > div:nth-child(2) { text-align: center;}
 
 /* 突尼斯 - 獅子山 */
-.Table13 > .List13a:nth-child(1) > div:nth-child(3) { grid-column: 3 / span 17;}
-.Table13 > .List13a:nth-child(1) > div:nth-child(4) { grid-column: 20 / span 2;}
-.Table13 > .List13a:nth-child(2) > div:nth-child(3) { grid-column: 3 / span 17;}
-.Table13 > .List13a:nth-child(2) > div:nth-child(4) { grid-column: 20 / span 2;}
-.Table13 > .List13a:nth-child(3) > div:nth-child(3) { grid-column: 3 / span 8;}
-.Table13 > .List13a:nth-child(3) > div:nth-child(4) { grid-column: 11 / span 5;}
-.Table13 > .List13a:nth-child(3) > div:nth-child(5) { grid-column: 16 / span 6;}
-.Table13 > .List13a:nth-child(4) > div:nth-child(3) { grid-column: 3 / span 10;}
-.Table13 > .List13a:nth-child(4) > div:nth-child(4) { grid-column: 13 / span 9;}
-.Table13 > .List13a:nth-child(5) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(6) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(7) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(8) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(1) > div:nth-child(3) { grid-column: 3 / span 17;}
+.Table14 > .List14a:nth-child(1) > div:nth-child(4) { grid-column: 20 / span 2;}
+.Table14 > .List14a:nth-child(2) > div:nth-child(3) { grid-column: 3 / span 17;}
+.Table14 > .List14a:nth-child(2) > div:nth-child(4) { grid-column: 20 / span 2;}
+.Table14 > .List14a:nth-child(3) > div:nth-child(3) { grid-column: 3 / span 8;}
+.Table14 > .List14a:nth-child(3) > div:nth-child(4) { grid-column: 11 / span 5;}
+.Table14 > .List14a:nth-child(3) > div:nth-child(5) { grid-column: 16 / span 6;}
+.Table14 > .List14a:nth-child(4) > div:nth-child(3) { grid-column: 3 / span 10;}
+.Table14 > .List14a:nth-child(4) > div:nth-child(4) { grid-column: 13 / span 9;}
+.Table14 > .List14a:nth-child(5) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(6) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(7) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(8) > div:nth-child(3) { grid-column: 3 / span 19;}
 /* 亞速 - 拉斯帕馬斯 */
-.Table13 > .List13a:nth-child(10) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(11) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(12) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(10) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(11) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(12) > div:nth-child(3) { grid-column: 3 / span 19;}
 /* 廷巴克圖 - 卡諾 */
-.Table13 > .List13a:nth-child(14) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(15) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(16) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(17) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(18) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(14) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(15) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(16) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(17) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(18) > div:nth-child(3) { grid-column: 3 / span 19;}
 /* 聖喬治 - 開普敦 */
-.Table13 > .List13a:nth-child(20) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(21) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(22) > div:nth-child(4) { grid-column: 4 / span 18;}
-.Table13 > .List13a:nth-child(23) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(20) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(21) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(22) > div:nth-child(4) { grid-column: 4 / span 18;}
+.Table14 > .List14a:nth-child(23) > div:nth-child(3) { grid-column: 3 / span 19;}
 /* 摩加迪休 - 莫三比克 */
-.Table13 > .List13a:nth-child(25) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(26) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(27) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13a:nth-child(27) > div:nth-child(4) { grid-column: 6 / span 16;}
-.Table13 > .List13a:nth-child(28) > div:nth-child(3) { grid-column: 3 / span 4;}
-.Table13 > .List13a:nth-child(28) > div:nth-child(4) { grid-column: 7 / span 15;}
-.Table13 > .List13a:nth-child(29) > div:nth-child(3) { grid-column: 3 / span 5;}
-.Table13 > .List13a:nth-child(29) > div:nth-child(4) { grid-column: 8 / span 14;}
-.Table13 > .List13a:nth-child(30) > div:nth-child(3) { grid-column: 3 / span 6;}
-.Table13 > .List13a:nth-child(30) > div:nth-child(4) { grid-column: 9 / span 13;}
-.Table13 > .List13a:nth-child(31) > div:nth-child(3) { grid-column: 3 / span 7;}
-.Table13 > .List13a:nth-child(31) > div:nth-child(4) { grid-column: 10 / span 12;}
-.Table13 > .List13a:nth-child(32) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(25) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(26) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(27) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14a:nth-child(27) > div:nth-child(4) { grid-column: 6 / span 16;}
+.Table14 > .List14a:nth-child(28) > div:nth-child(3) { grid-column: 3 / span 4;}
+.Table14 > .List14a:nth-child(28) > div:nth-child(4) { grid-column: 7 / span 15;}
+.Table14 > .List14a:nth-child(29) > div:nth-child(3) { grid-column: 3 / span 5;}
+.Table14 > .List14a:nth-child(29) > div:nth-child(4) { grid-column: 8 / span 14;}
+.Table14 > .List14a:nth-child(30) > div:nth-child(3) { grid-column: 3 / span 6;}
+.Table14 > .List14a:nth-child(30) > div:nth-child(4) { grid-column: 9 / span 13;}
+.Table14 > .List14a:nth-child(31) > div:nth-child(3) { grid-column: 3 / span 7;}
+.Table14 > .List14a:nth-child(31) > div:nth-child(4) { grid-column: 10 / span 12;}
+.Table14 > .List14a:nth-child(32) > div:nth-child(3) { grid-column: 3 / span 19;}
 /* 開羅 - 馬斯喀特 */
-.Table13 > .List13a:nth-child(34) > div:nth-child(3) { grid-column: 3 / span 12;}
-.Table13 > .List13a:nth-child(34) > div:nth-child(4) { grid-column: 15 / span 7;}
-.Table13 > .List13a:nth-child(35) > div:nth-child(3) { grid-column: 3 / span 12;}
-.Table13 > .List13a:nth-child(35) > div:nth-child(4) { grid-column: 15 / span 7;}
-.Table13 > .List13a:nth-child(36) > div:nth-child(3) { grid-column: 3 / span 12;}
-.Table13 > .List13a:nth-child(36) > div:nth-child(4) { grid-column: 15 / span 7;}
-.Table13 > .List13a:nth-child(37) > div:nth-child(3) { grid-column: 3 / span 12;}
-.Table13 > .List13a:nth-child(37) > div:nth-child(4) { grid-column: 15 / span 7;}
-.Table13 > .List13a:nth-child(38) > div:nth-child(3) { grid-column: 3 / span 12;}
-.Table13 > .List13a:nth-child(38) > div:nth-child(4) { grid-column: 15 / span 7;}
-.Table13 > .List13a:nth-child(39) > div:nth-child(3) { grid-column: 3 / span 11;}
-.Table13 > .List13a:nth-child(39) > div:nth-child(4) { grid-column: 14 / span 8;}
-.Table13 > .List13a:nth-child(40) > div:nth-child(3) { grid-column: 3 / span 11;}
-.Table13 > .List13a:nth-child(40) > div:nth-child(4) { grid-column: 14 / span 8;}
-.Table13 > .List13a:nth-child(41) > div:nth-child(3) { grid-column: 3 / span 11;}
-.Table13 > .List13a:nth-child(41) > div:nth-child(4) { grid-column: 14 / span 8;}
-.Table13 > .List13a:nth-child(42) > div:nth-child(3) { grid-column: 3 / span 9;}
-.Table13 > .List13a:nth-child(42) > div:nth-child(4) { grid-column: 12 / span 10;}
-.Table13 > .List13a:nth-child(43) > div:nth-child(3) { grid-column: 3 / span 18;}
-.Table13 > .List13a:nth-child(44) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(34) > div:nth-child(3) { grid-column: 3 / span 12;}
+.Table14 > .List14a:nth-child(34) > div:nth-child(4) { grid-column: 15 / span 7;}
+.Table14 > .List14a:nth-child(35) > div:nth-child(3) { grid-column: 3 / span 12;}
+.Table14 > .List14a:nth-child(35) > div:nth-child(4) { grid-column: 15 / span 7;}
+.Table14 > .List14a:nth-child(36) > div:nth-child(3) { grid-column: 3 / span 12;}
+.Table14 > .List14a:nth-child(36) > div:nth-child(4) { grid-column: 15 / span 7;}
+.Table14 > .List14a:nth-child(37) > div:nth-child(3) { grid-column: 3 / span 12;}
+.Table14 > .List14a:nth-child(37) > div:nth-child(4) { grid-column: 15 / span 7;}
+.Table14 > .List14a:nth-child(38) > div:nth-child(3) { grid-column: 3 / span 12;}
+.Table14 > .List14a:nth-child(38) > div:nth-child(4) { grid-column: 15 / span 7;}
+.Table14 > .List14a:nth-child(39) > div:nth-child(3) { grid-column: 3 / span 11;}
+.Table14 > .List14a:nth-child(39) > div:nth-child(4) { grid-column: 14 / span 8;}
+.Table14 > .List14a:nth-child(40) > div:nth-child(3) { grid-column: 3 / span 11;}
+.Table14 > .List14a:nth-child(40) > div:nth-child(4) { grid-column: 14 / span 8;}
+.Table14 > .List14a:nth-child(41) > div:nth-child(3) { grid-column: 3 / span 11;}
+.Table14 > .List14a:nth-child(41) > div:nth-child(4) { grid-column: 14 / span 8;}
+.Table14 > .List14a:nth-child(42) > div:nth-child(3) { grid-column: 3 / span 9;}
+.Table14 > .List14a:nth-child(42) > div:nth-child(4) { grid-column: 12 / span 10;}
+.Table14 > .List14a:nth-child(43) > div:nth-child(3) { grid-column: 3 / span 18;}
+.Table14 > .List14a:nth-child(44) > div:nth-child(3) { grid-column: 3 / span 19;}
 /* 伊斯坦堡 - 拉古沙 */
-.Table13 > .List13a:nth-child(46) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(47) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(48) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(49) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(50) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(51) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(52) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(53) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(54) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(55) > div:nth-child(3) { grid-column: 3 / span 19;}
-.Table13 > .List13a:nth-child(56) > div:nth-child(4) { grid-column: 4 / span 18;}
-.Table13 > .List13a:nth-child(57) > div:nth-child(3) { grid-column: 3 / span 15;}
-.Table13 > .List13a:nth-child(57) > div:nth-child(4) { grid-column: 18 / span 4;}
-.Table13 > .List13a:nth-child(58) > div:nth-child(3) { grid-column: 3 / span 14;}
-.Table13 > .List13a:nth-child(58) > div:nth-child(4) { grid-column: 17 / span 5;}
-.Table13 > .List13a:nth-child(59) > div:nth-child(3) { grid-column: 3 / span 16;}
-.Table13 > .List13a:nth-child(59) > div:nth-child(4) { grid-column: 19 / span 3;}
+.Table14 > .List14a:nth-child(46) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(47) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(48) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(49) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(50) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(51) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(52) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(53) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(54) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(55) > div:nth-child(3) { grid-column: 3 / span 19;}
+.Table14 > .List14a:nth-child(56) > div:nth-child(4) { grid-column: 4 / span 18;}
+.Table14 > .List14a:nth-child(57) > div:nth-child(3) { grid-column: 3 / span 15;}
+.Table14 > .List14a:nth-child(57) > div:nth-child(4) { grid-column: 18 / span 4;}
+.Table14 > .List14a:nth-child(58) > div:nth-child(3) { grid-column: 3 / span 14;}
+.Table14 > .List14a:nth-child(58) > div:nth-child(4) { grid-column: 17 / span 5;}
+.Table14 > .List14a:nth-child(59) > div:nth-child(3) { grid-column: 3 / span 16;}
+.Table14 > .List14a:nth-child(59) > div:nth-child(4) { grid-column: 19 / span 3;}
 /* 撒馬爾罕 - 吐魯番 */
-.Table13 > .List13b:nth-child(1) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13b:nth-child(1) > div:nth-child(4) { grid-column: 6 / span 10;}
-.Table13 > .List13b:nth-child(2) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13b:nth-child(2) > div:nth-child(4) { grid-column: 6 / span 10;}
-.Table13 > .List13b:nth-child(3) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13b:nth-child(3) > div:nth-child(4) { grid-column: 6 / span 6;}
-.Table13 > .List13b:nth-child(3) > div:nth-child(5) { grid-column: 12 / span 4;}
-.Table13 > .List13b:nth-child(4) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13b:nth-child(4) > div:nth-child(4) { grid-column: 6 / span 10;}
-.Table13 > .List13b:nth-child(5) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13b:nth-child(5) > div:nth-child(4) { grid-column: 6 / span 10;}
-.Table13 > .List13b:nth-child(6) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13b:nth-child(6) > div:nth-child(4) { grid-column: 6 / span 9;}
-.Table13 > .List13b:nth-child(7) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13b:nth-child(7) > div:nth-child(4) { grid-column: 6 / span 10;}
-.Table13 > .List13b:nth-child(8) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13b:nth-child(8) > div:nth-child(4) { grid-column: 6 / span 3;}
-.Table13 > .List13b:nth-child(8) > div:nth-child(5) { grid-column: 9 / span 7;}
-.Table13 > .List13b:nth-child(9) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13b:nth-child(9) > div:nth-child(4) { grid-column: 6 / span 4;}
-.Table13 > .List13b:nth-child(9) > div:nth-child(6) { grid-column: 11 / span 3;}
-.Table13 > .List13b:nth-child(9) > div:nth-child(7) { grid-column: 14 / span 2;}
-.Table13 > .List13b:nth-child(10) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13b:nth-child(10) > div:nth-child(4) { grid-column: 6 / span 10;}
-.Table13 > .List13b:nth-child(11) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13b:nth-child(11) > div:nth-child(4) { grid-column: 6 / span 10;}
-.Table13 > .List13b:nth-child(12) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13b:nth-child(12) > div:nth-child(4) { grid-column: 6 / span 10;}
-.Table13 > .List13b:nth-child(13) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13b:nth-child(13) > div:nth-child(4) { grid-column: 6 / span 10;}
+.Table14 > .List14b:nth-child(1) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14b:nth-child(1) > div:nth-child(4) { grid-column: 6 / span 10;}
+.Table14 > .List14b:nth-child(2) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14b:nth-child(2) > div:nth-child(4) { grid-column: 6 / span 10;}
+.Table14 > .List14b:nth-child(3) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14b:nth-child(3) > div:nth-child(4) { grid-column: 6 / span 6;}
+.Table14 > .List14b:nth-child(3) > div:nth-child(5) { grid-column: 12 / span 4;}
+.Table14 > .List14b:nth-child(4) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14b:nth-child(4) > div:nth-child(4) { grid-column: 6 / span 10;}
+.Table14 > .List14b:nth-child(5) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14b:nth-child(5) > div:nth-child(4) { grid-column: 6 / span 10;}
+.Table14 > .List14b:nth-child(6) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14b:nth-child(6) > div:nth-child(4) { grid-column: 6 / span 9;}
+.Table14 > .List14b:nth-child(7) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14b:nth-child(7) > div:nth-child(4) { grid-column: 6 / span 10;}
+.Table14 > .List14b:nth-child(8) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14b:nth-child(8) > div:nth-child(4) { grid-column: 6 / span 3;}
+.Table14 > .List14b:nth-child(8) > div:nth-child(5) { grid-column: 9 / span 7;}
+.Table14 > .List14b:nth-child(9) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14b:nth-child(9) > div:nth-child(4) { grid-column: 6 / span 4;}
+.Table14 > .List14b:nth-child(9) > div:nth-child(6) { grid-column: 11 / span 3;}
+.Table14 > .List14b:nth-child(9) > div:nth-child(7) { grid-column: 14 / span 2;}
+.Table14 > .List14b:nth-child(10) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14b:nth-child(10) > div:nth-child(4) { grid-column: 6 / span 10;}
+.Table14 > .List14b:nth-child(11) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14b:nth-child(11) > div:nth-child(4) { grid-column: 6 / span 10;}
+.Table14 > .List14b:nth-child(12) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14b:nth-child(12) > div:nth-child(4) { grid-column: 6 / span 10;}
+.Table14 > .List14b:nth-child(13) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14b:nth-child(13) > div:nth-child(4) { grid-column: 6 / span 10;}
 /* 里斯本 - 馬拉加 */
-.Table13 > .List13b:nth-child(15) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(16) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(17) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(18) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(19) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(20) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(21) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(22) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(23) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(24) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(25) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(26) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(27) > div:nth-child(4) { grid-column: 4 / span 12;}
-.Table13 > .List13b:nth-child(28) > div:nth-child(4) { grid-column: 4 / span 12;}
+.Table14 > .List14b:nth-child(15) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(16) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(17) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(18) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(19) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(20) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(21) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(22) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(23) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(24) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(25) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(26) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(27) > div:nth-child(4) { grid-column: 4 / span 12;}
+.Table14 > .List14b:nth-child(28) > div:nth-child(4) { grid-column: 4 / span 12;}
 /* 布魯日 - 拿坡里 */
-.Table13 > .List13b:nth-child(30) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(31) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(32) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(33) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(34) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(35) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(36) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13b:nth-child(37) > div:nth-child(3) { grid-column: 3 / span 2;}
-.Table13 > .List13b:nth-child(37) > div:nth-child(4) { grid-column: 5 / span 8;}
-.Table13 > .List13b:nth-child(37) > div:nth-child(5) { grid-column: 13 / span 3;}
-.Table13 > .List13b:nth-child(38) > div:nth-child(3) { grid-column: 3 / span 4;}
-.Table13 > .List13b:nth-child(38) > div:nth-child(5) { grid-column: 8 / span 8;}
+.Table14 > .List14b:nth-child(30) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(31) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(32) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(33) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(34) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(35) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(36) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14b:nth-child(37) > div:nth-child(3) { grid-column: 3 / span 2;}
+.Table14 > .List14b:nth-child(37) > div:nth-child(4) { grid-column: 5 / span 8;}
+.Table14 > .List14b:nth-child(37) > div:nth-child(5) { grid-column: 13 / span 3;}
+.Table14 > .List14b:nth-child(38) > div:nth-child(3) { grid-column: 3 / span 4;}
+.Table14 > .List14b:nth-child(38) > div:nth-child(5) { grid-column: 8 / span 8;}
 /* 第烏 - 可倫坡 */
-.Table13 > .List13c:nth-child(1) > div:nth-child(3) { grid-column: 3 / span 17;}
-.Table13 > .List13c:nth-child(2) > div:nth-child(4) { grid-column: 4 / span 3;}
-.Table13 > .List13c:nth-child(2) > div:nth-child(5) { grid-column: 7 / span 14;}
-.Table13 > .List13c:nth-child(3) > div:nth-child(3) { grid-column: 3 / span 6;}
-.Table13 > .List13c:nth-child(3) > div:nth-child(4) { grid-column: 9 / span 12;}
-.Table13 > .List13c:nth-child(4) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13c:nth-child(4) > div:nth-child(4) { grid-column: 6 / span 15;}
-.Table13 > .List13c:nth-child(5) > div:nth-child(3) { grid-column: 3 / span 2;}
-.Table13 > .List13c:nth-child(5) > div:nth-child(4) { grid-column: 5 / span 16;}
-.Table13 > .List13c:nth-child(6) > div:nth-child(3) { grid-column: 3 / span 5;}
-.Table13 > .List13c:nth-child(6) > div:nth-child(4) { grid-column: 8 / span 13;}
+.Table14 > .List14c:nth-child(1) > div:nth-child(3) { grid-column: 3 / span 17;}
+.Table14 > .List14c:nth-child(2) > div:nth-child(4) { grid-column: 4 / span 3;}
+.Table14 > .List14c:nth-child(2) > div:nth-child(5) { grid-column: 7 / span 14;}
+.Table14 > .List14c:nth-child(3) > div:nth-child(3) { grid-column: 3 / span 6;}
+.Table14 > .List14c:nth-child(3) > div:nth-child(4) { grid-column: 9 / span 12;}
+.Table14 > .List14c:nth-child(4) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14c:nth-child(4) > div:nth-child(4) { grid-column: 6 / span 15;}
+.Table14 > .List14c:nth-child(5) > div:nth-child(3) { grid-column: 3 / span 2;}
+.Table14 > .List14c:nth-child(5) > div:nth-child(4) { grid-column: 5 / span 16;}
+.Table14 > .List14c:nth-child(6) > div:nth-child(3) { grid-column: 3 / span 5;}
+.Table14 > .List14c:nth-child(6) > div:nth-child(4) { grid-column: 8 / span 13;}
 /* 麻六甲 - 澳門 */
-.Table13 > .List13c:nth-child(8) > div:nth-child(3) { grid-column: 3 / span 7;}
-.Table13 > .List13c:nth-child(8) > div:nth-child(4) { grid-column: 10 / span 11;}
-.Table13 > .List13c:nth-child(9) > div:nth-child(3) { grid-column: 3 / span 9;}
-.Table13 > .List13c:nth-child(9) > div:nth-child(4) { grid-column: 12 / span 9;}
-.Table13 > .List13c:nth-child(10) > div:nth-child(3) { grid-column: 3 / span 9;}
-.Table13 > .List13c:nth-child(10) > div:nth-child(4) { grid-column: 12 / span 2;}
-.Table13 > .List13c:nth-child(10) > div:nth-child(5) { grid-column: 14 / span 7;}
-.Table13 > .List13c:nth-child(11) > div:nth-child(3) { grid-column: 3 / span 8;}
-.Table13 > .List13c:nth-child(11) > div:nth-child(4) { grid-column: 11 / span 10;}
-.Table13 > .List13c:nth-child(12) > div:nth-child(3) { grid-column: 3 / span 12;}
-.Table13 > .List13c:nth-child(12) > div:nth-child(4) { grid-column: 15 / span 6;}
-.Table13 > .List13c:nth-child(13) > div:nth-child(3) { grid-column: 3 / span 16;}
-.Table13 > .List13c:nth-child(13) > div:nth-child(4) { grid-column: 19 / span 2;}
+.Table14 > .List14c:nth-child(8) > div:nth-child(3) { grid-column: 3 / span 7;}
+.Table14 > .List14c:nth-child(8) > div:nth-child(4) { grid-column: 10 / span 11;}
+.Table14 > .List14c:nth-child(9) > div:nth-child(3) { grid-column: 3 / span 9;}
+.Table14 > .List14c:nth-child(9) > div:nth-child(4) { grid-column: 12 / span 9;}
+.Table14 > .List14c:nth-child(10) > div:nth-child(3) { grid-column: 3 / span 9;}
+.Table14 > .List14c:nth-child(10) > div:nth-child(4) { grid-column: 12 / span 2;}
+.Table14 > .List14c:nth-child(10) > div:nth-child(5) { grid-column: 14 / span 7;}
+.Table14 > .List14c:nth-child(11) > div:nth-child(3) { grid-column: 3 / span 8;}
+.Table14 > .List14c:nth-child(11) > div:nth-child(4) { grid-column: 11 / span 10;}
+.Table14 > .List14c:nth-child(12) > div:nth-child(3) { grid-column: 3 / span 12;}
+.Table14 > .List14c:nth-child(12) > div:nth-child(4) { grid-column: 15 / span 6;}
+.Table14 > .List14c:nth-child(13) > div:nth-child(3) { grid-column: 3 / span 16;}
+.Table14 > .List14c:nth-child(13) > div:nth-child(4) { grid-column: 19 / span 2;}
 /* 聖多明哥 - 哈瓦那 */
-.Table13 > .List13c:nth-child(15) > div:nth-child(3) { grid-column: 3 / span 18;}
-.Table13 > .List13c:nth-child(16) > div:nth-child(3) { grid-column: 3 / span 18;}
-.Table13 > .List13c:nth-child(17) > div:nth-child(3) { grid-column: 3 / span 18;}
-.Table13 > .List13c:nth-child(18) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13c:nth-child(18) > div:nth-child(4) { grid-column: 6 / span 15;}
-.Table13 > .List13c:nth-child(19) > div:nth-child(3) { grid-column: 3 / span 3;}
-.Table13 > .List13c:nth-child(19) > div:nth-child(4) { grid-column: 6 / span 15;}
+.Table14 > .List14c:nth-child(15) > div:nth-child(3) { grid-column: 3 / span 18;}
+.Table14 > .List14c:nth-child(16) > div:nth-child(3) { grid-column: 3 / span 18;}
+.Table14 > .List14c:nth-child(17) > div:nth-child(3) { grid-column: 3 / span 18;}
+.Table14 > .List14c:nth-child(18) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14c:nth-child(18) > div:nth-child(4) { grid-column: 6 / span 15;}
+.Table14 > .List14c:nth-child(19) > div:nth-child(3) { grid-column: 3 / span 3;}
+.Table14 > .List14c:nth-child(19) > div:nth-child(4) { grid-column: 6 / span 15;}
 /* 維拉克路茲 - 特拉斯卡拉 */
-.Table13 > .List13c:nth-child(21) > div:nth-child(3) { grid-column: 3 / span 8;}
-.Table13 > .List13c:nth-child(21) > div:nth-child(4) { grid-column: 11 / span 10;}
-.Table13 > .List13c:nth-child(22) > div:nth-child(3) { grid-column: 3 / span 10;}
-.Table13 > .List13c:nth-child(22) > div:nth-child(4) { grid-column: 13 / span 8;}
-.Table13 > .List13c:nth-child(23) > div:nth-child(3) { grid-column: 3 / span 10;}
-.Table13 > .List13c:nth-child(23) > div:nth-child(4) { grid-column: 13 / span 8;}
-.Table13 > .List13c:nth-child(24) > div:nth-child(3) { grid-column: 3 / span 10;}
-.Table13 > .List13c:nth-child(24) > div:nth-child(4) { grid-column: 13 / span 8;}
-.Table13 > .List13c:nth-child(25) > div:nth-child(3) { grid-column: 3 / span 10;}
-.Table13 > .List13c:nth-child(25) > div:nth-child(4) { grid-column: 13 / span 8;}
-.Table13 > .List13c:nth-child(26) > div:nth-child(3) { grid-column: 3 / span 10;}
-.Table13 > .List13c:nth-child(26) > div:nth-child(4) { grid-column: 13 / span 8;}
+.Table14 > .List14c:nth-child(21) > div:nth-child(3) { grid-column: 3 / span 8;}
+.Table14 > .List14c:nth-child(21) > div:nth-child(4) { grid-column: 11 / span 10;}
+.Table14 > .List14c:nth-child(22) > div:nth-child(3) { grid-column: 3 / span 10;}
+.Table14 > .List14c:nth-child(22) > div:nth-child(4) { grid-column: 13 / span 8;}
+.Table14 > .List14c:nth-child(23) > div:nth-child(3) { grid-column: 3 / span 10;}
+.Table14 > .List14c:nth-child(23) > div:nth-child(4) { grid-column: 13 / span 8;}
+.Table14 > .List14c:nth-child(24) > div:nth-child(3) { grid-column: 3 / span 10;}
+.Table14 > .List14c:nth-child(24) > div:nth-child(4) { grid-column: 13 / span 8;}
+.Table14 > .List14c:nth-child(25) > div:nth-child(3) { grid-column: 3 / span 10;}
+.Table14 > .List14c:nth-child(25) > div:nth-child(4) { grid-column: 13 / span 8;}
+.Table14 > .List14c:nth-child(26) > div:nth-child(3) { grid-column: 3 / span 10;}
+.Table14 > .List14c:nth-child(26) > div:nth-child(4) { grid-column: 13 / span 8;}
 /* 巴伊亞 - 布宜諾斯艾利斯 */
-.Table13 > .List13c:nth-child(28) > div:nth-child(3) { grid-column: 3 / span 5;}
-.Table13 > .List13c:nth-child(28) > div:nth-child(4) { grid-column: 8 / span 13;}
-.Table13 > .List13c:nth-child(29) > div:nth-child(3) { grid-column: 3 / span 8;}
-.Table13 > .List13c:nth-child(29) > div:nth-child(4) { grid-column: 11 / span 10;}
-.Table13 > .List13c:nth-child(30) > div:nth-child(3) { grid-column: 3 / span 8;}
-.Table13 > .List13c:nth-child(30) > div:nth-child(4) { grid-column: 11 / span 10;}
-.Table13 > .List13c:nth-child(31) > div:nth-child(3) { grid-column: 3 / span 8;}
-.Table13 > .List13c:nth-child(31) > div:nth-child(4) { grid-column: 11 / span 10;}
+.Table14 > .List14c:nth-child(28) > div:nth-child(3) { grid-column: 3 / span 5;}
+.Table14 > .List14c:nth-child(28) > div:nth-child(4) { grid-column: 8 / span 13;}
+.Table14 > .List14c:nth-child(29) > div:nth-child(3) { grid-column: 3 / span 8;}
+.Table14 > .List14c:nth-child(29) > div:nth-child(4) { grid-column: 11 / span 10;}
+.Table14 > .List14c:nth-child(30) > div:nth-child(3) { grid-column: 3 / span 8;}
+.Table14 > .List14c:nth-child(30) > div:nth-child(4) { grid-column: 11 / span 10;}
+.Table14 > .List14c:nth-child(31) > div:nth-child(3) { grid-column: 3 / span 8;}
+.Table14 > .List14c:nth-child(31) > div:nth-child(4) { grid-column: 11 / span 10;}
 /* 庫斯科 - 波托西 */
-.Table13 > .List13c:nth-child(33) > div:nth-child(3) { grid-column: 3 / span 13;}
-.Table13 > .List13c:nth-child(33) > div:nth-child(4) { grid-column: 16 / span 5;}
-.Table13 > .List13c:nth-child(34) > div:nth-child(3) { grid-column: 3 / span 14;}
-.Table13 > .List13c:nth-child(34) > div:nth-child(4) { grid-column: 17 / span 4;}
-.Table13 > .List13c:nth-child(35) > div:nth-child(3) { grid-column: 3 / span 15;}
-.Table13 > .List13c:nth-child(35) > div:nth-child(4) { grid-column: 18 / span 3;}
-.Table13 > .List13c:nth-child(36) > div:nth-child(3) { grid-column: 3 / span 15;}
-.Table13 > .List13c:nth-child(36) > div:nth-child(4) { grid-column: 18 / span 3;}
-.Table13 > .List13c:nth-child(37) > div:nth-child(3) { grid-column: 3 / span 15;}
-.Table13 > .List13c:nth-child(37) > div:nth-child(4) { grid-column: 18 / span 3;}
-.Table13 > .List13c:nth-child(38) > div:nth-child(3) { grid-column: 3 / span 15;}
-.Table13 > .List13c:nth-child(38) > div:nth-child(4) { grid-column: 18 / span 3;}
-.Table13 > .List13c:nth-child(39) > div:nth-child(3) { grid-column: 3 / span 15;}
-.Table13 > .List13c:nth-child(39) > div:nth-child(4) { grid-column: 18 / span 3;}
+.Table14 > .List14c:nth-child(33) > div:nth-child(3) { grid-column: 3 / span 13;}
+.Table14 > .List14c:nth-child(33) > div:nth-child(4) { grid-column: 16 / span 5;}
+.Table14 > .List14c:nth-child(34) > div:nth-child(3) { grid-column: 3 / span 14;}
+.Table14 > .List14c:nth-child(34) > div:nth-child(4) { grid-column: 17 / span 4;}
+.Table14 > .List14c:nth-child(35) > div:nth-child(3) { grid-column: 3 / span 15;}
+.Table14 > .List14c:nth-child(35) > div:nth-child(4) { grid-column: 18 / span 3;}
+.Table14 > .List14c:nth-child(36) > div:nth-child(3) { grid-column: 3 / span 15;}
+.Table14 > .List14c:nth-child(36) > div:nth-child(4) { grid-column: 18 / span 3;}
+.Table14 > .List14c:nth-child(37) > div:nth-child(3) { grid-column: 3 / span 15;}
+.Table14 > .List14c:nth-child(37) > div:nth-child(4) { grid-column: 18 / span 3;}
+.Table14 > .List14c:nth-child(38) > div:nth-child(3) { grid-column: 3 / span 15;}
+.Table14 > .List14c:nth-child(38) > div:nth-child(4) { grid-column: 18 / span 3;}
+.Table14 > .List14c:nth-child(39) > div:nth-child(3) { grid-column: 3 / span 15;}
+.Table14 > .List14c:nth-child(39) > div:nth-child(4) { grid-column: 18 / span 3;}
 /* 庫馬納 - 巴拿馬 */
-.Table13 > .List13c:nth-child(41) > div:nth-child(3) { grid-column: 3 / span 2;}
-.Table13 > .List13c:nth-child(41) > div:nth-child(4) { grid-column: 5 / span 16;}
-.Table13 > .List13c:nth-child(42) > div:nth-child(3) { grid-column: 3 / span 12;}
-.Table13 > .List13c:nth-child(42) > div:nth-child(4) { grid-column: 15 / span 6;}
-.Table13 > .List13c:nth-child(43) > div:nth-child(3) { grid-column: 3 / span 12;}
-.Table13 > .List13c:nth-child(43) > div:nth-child(4) { grid-column: 15 / span 6;}
-.Table13 > .List13c:nth-child(44) > div:nth-child(3) { grid-column: 3 / span 12;}
-.Table13 > .List13c:nth-child(44) > div:nth-child(4) { grid-column: 15 / span 6;}
-.Table13 > .List13c:nth-child(45) > div:nth-child(3) { grid-column: 3 / span 12;}
-.Table13 > .List13c:nth-child(45) > div:nth-child(4) { grid-column: 15 / span 6;}
-.Table13 > .List13c:nth-child(46) > div:nth-child(3) { grid-column: 3 / span 12;}
-.Table13 > .List13c:nth-child(46) > div:nth-child(4) { grid-column: 15 / span 6;}
-.Table13 > .List13c:nth-child(47) > div:nth-child(3) { grid-column: 3 / span 12;}
-.Table13 > .List13c:nth-child(47) > div:nth-child(4) { grid-column: 15 / span 6;}
+.Table14 > .List14c:nth-child(41) > div:nth-child(3) { grid-column: 3 / span 2;}
+.Table14 > .List14c:nth-child(41) > div:nth-child(4) { grid-column: 5 / span 16;}
+.Table14 > .List14c:nth-child(42) > div:nth-child(3) { grid-column: 3 / span 12;}
+.Table14 > .List14c:nth-child(42) > div:nth-child(4) { grid-column: 15 / span 6;}
+.Table14 > .List14c:nth-child(43) > div:nth-child(3) { grid-column: 3 / span 12;}
+.Table14 > .List14c:nth-child(43) > div:nth-child(4) { grid-column: 15 / span 6;}
+.Table14 > .List14c:nth-child(44) > div:nth-child(3) { grid-column: 3 / span 12;}
+.Table14 > .List14c:nth-child(44) > div:nth-child(4) { grid-column: 15 / span 6;}
+.Table14 > .List14c:nth-child(45) > div:nth-child(3) { grid-column: 3 / span 12;}
+.Table14 > .List14c:nth-child(45) > div:nth-child(4) { grid-column: 15 / span 6;}
+.Table14 > .List14c:nth-child(46) > div:nth-child(3) { grid-column: 3 / span 12;}
+.Table14 > .List14c:nth-child(46) > div:nth-child(4) { grid-column: 15 / span 6;}
+.Table14 > .List14c:nth-child(47) > div:nth-child(3) { grid-column: 3 / span 12;}
+.Table14 > .List14c:nth-child(47) > div:nth-child(4) { grid-column: 15 / span 6;}
 
 
-/* 14 (tab-06sub09). 城市->城市場景 */
-#tab-06sub09 + label + .subTab-content > .subTab-split > .split-menu { width: 4.5em;}
-#tab-06sub09 + label + .subTab-content > .subTab-split > .split-menu .split-content { left: 4.5em;}
+/* 15 (tab-06sub10). 城市->城市場景 */
+#tab-06sub10 + label + .subTab-content > .subTab-split > .split-menu { width: 4.5em;}
+#tab-06sub10 + label + .subTab-content > .subTab-split > .split-menu .split-content { left: 4.5em;}
 
-.Table14 {
+.Table15 {
   display: grid;
   grid-template-columns: 1.5em 362px 1.5em 362px 1.5em 362px;
   grid-column-gap: 1;
   font-size: 12pt;
   text-align: left;
 }
-.Table14 > div { padding: 3px;}
-.Table14 > div:nth-child(1) { font-weight: bold; color: #4aa; padding-left: 5px;}
-.Table14 > div:nth-child(3) { font-weight: bold; color: #4aa; padding-left: 5px;}
-.Table14 > div:nth-child(5) { font-weight: bold; color: #4aa; padding-left: 5px;}
-.Table14 > div:nth-child(7) { font-weight: bold; color: #4aa; padding-left: 5px;}
-.Table14 > div:nth-child(9) { font-weight: bold; color: #4aa; padding-left: 5px;}
-.Table14 > div:nth-child(11) { font-weight: bold; color: #4aa; padding-left: 5px;}
-.Table14 > div:nth-child(13) { font-weight: bold; color: #4aa; padding-left: 5px;}
-.Table14 > div:nth-child(15) { font-weight: bold; color: #4aa; padding-left: 5px;}
-.Table14 > div:nth-child(17) { font-weight: bold; color: #4aa; padding-left: 5px;}
-.Table14 img { width: 357px;}
+.Table15 > div { padding: 3px;}
+.Table15 > div:nth-child(1) { font-weight: bold; color: #4aa; padding-left: 5px;}
+.Table15 > div:nth-child(3) { font-weight: bold; color: #4aa; padding-left: 5px;}
+.Table15 > div:nth-child(5) { font-weight: bold; color: #4aa; padding-left: 5px;}
+.Table15 > div:nth-child(7) { font-weight: bold; color: #4aa; padding-left: 5px;}
+.Table15 > div:nth-child(9) { font-weight: bold; color: #4aa; padding-left: 5px;}
+.Table15 > div:nth-child(11) { font-weight: bold; color: #4aa; padding-left: 5px;}
+.Table15 > div:nth-child(13) { font-weight: bold; color: #4aa; padding-left: 5px;}
+.Table15 > div:nth-child(15) { font-weight: bold; color: #4aa; padding-left: 5px;}
+.Table15 > div:nth-child(17) { font-weight: bold; color: #4aa; padding-left: 5px;}
+.Table15 img { width: 357px;}
 
 
 /* ------------------------------ */
@@ -3809,8 +3834,23 @@ input[name="Filter47"]:checked ~ .Table47 > div { display: none;}
 
 
 /* ------------------------------ */
-/* 67 (tab-67sub01). 戰鬥->單挑 */
-.List67 {
+/* 67 (tab-67sub01). 探險->出港/出城 */
+/* 67 (tab-67sub02). 探險->進港/進城 */
+/* 67 (tab-67sub03). 探險->登陸 */
+/* 67 (tab-67sub04). 探險->極地 */
+#tab-67sub01 + label + .subTab-content > .subTab-split > .split-menu { width: 9.5em;}
+#tab-67sub01 + label + .subTab-content > .subTab-split > .split-menu .split-content { left: 9.5em;}
+#tab-67sub02 + label + .subTab-content > .subTab-split > .split-menu { width: 9.5em;}
+#tab-67sub02 + label + .subTab-content > .subTab-split > .split-menu .split-content { left: 9.5em;}
+#tab-67sub03 + label + .subTab-content > .subTab-split > .split-menu { width: 9.5em;}
+#tab-67sub03 + label + .subTab-content > .subTab-split > .split-menu .split-content { left: 9.5em;}
+#tab-67sub04 + label + .subTab-content > .subTab-split > .split-menu { width: 9.5em;}
+#tab-67sub04 + label + .subTab-content > .subTab-split > .split-menu .split-content { left: 9.5em;}
+
+
+/* ------------------------------ */
+/* 69 (tab-69sub01). 戰鬥->單挑 */
+.List69 {
   display: grid;
   grid-template-columns: 10em 7em 7em 7em;
   grid-column-gap: 0;
@@ -3822,14 +3862,14 @@ input[name="Filter47"]:checked ~ .Table47 > div { display: none;}
   height: 1.5em;
   width: 31em;
 }
-.Table67 > .List67:nth-child(1) { background-color: #e6f9ff; font-weight: bold;}
-.Table67 > .List67 > div:nth-child(1) { border-right: 1px solid #d6cdcd;}
-.Table67 > .List67 > div:nth-child(2) { border-right: 1px solid #d6cdcd;}
-.Table67 > .List67 > div:nth-child(3) { border-right: 1px solid #d6cdcd;}
+.Table69 > .List69:nth-child(1) { background-color: #e6f9ff; font-weight: bold;}
+.Table69 > .List69 > div:nth-child(1) { border-right: 1px solid #d6cdcd;}
+.Table69 > .List69 > div:nth-child(2) { border-right: 1px solid #d6cdcd;}
+.Table69 > .List69 > div:nth-child(3) { border-right: 1px solid #d6cdcd;}
 
 
-/* 68 (tab-67sub02). 戰鬥->陸戰 */
-.List68 {
+/* 70 (tab-69sub02). 戰鬥->陸戰 */
+.List70 {
   display: grid;
   grid-template-columns: 34em 4em 4em 4em 4em;
   grid-column-gap: 0;
@@ -3840,23 +3880,23 @@ input[name="Filter47"]:checked ~ .Table47 > div { display: none;}
   line-height: 1.5em;
   width: 50em;
 }
-.Header68 > .List68 { background-color: #e6f9ff; font-weight: bold;}
-.Header68 > .List68 > div { padding-left: 3px;}
-.Header68 > .List68 > div:nth-child(1) { border-right: 1px solid #d6cdcd;}
-.Header68 > .List68 > div:nth-child(2) { border-right: 1px solid #d6cdcd;}
-.Header68 > .List68 > div:nth-child(3) { border-right: 1px solid #d6cdcd;}
-.Header68 > .List68 > div:nth-child(4) { border-right: 1px solid #d6cdcd;}
+.Header70 > .List70 { background-color: #e6f9ff; font-weight: bold;}
+.Header70 > .List70 > div { padding-left: 3px;}
+.Header70 > .List70 > div:nth-child(1) { border-right: 1px solid #d6cdcd;}
+.Header70 > .List70 > div:nth-child(2) { border-right: 1px solid #d6cdcd;}
+.Header70 > .List70 > div:nth-child(3) { border-right: 1px solid #d6cdcd;}
+.Header70 > .List70 > div:nth-child(4) { border-right: 1px solid #d6cdcd;}
 
-.Table68 > .List68:nth-child(n) { background-color: #eeeeee;}
-.Table68 > .List68:nth-child(2n-1) { background-color: #ffffff;}
-.Table68 > .List68 > div:nth-child(1) { text-align: left; padding: 3px; border-right: 1px solid #d6cdcd;}
-.Table68 > .List68 > div:nth-child(2) { border-right: 1px solid #d6cdcd;}
-.Table68 > .List68 > div:nth-child(3) { border-right: 1px solid #d6cdcd;}
-.Table68 > .List68 > div:nth-child(4) { border-right: 1px solid #d6cdcd;}
+.Table70 > .List70:nth-child(n) { background-color: #eeeeee;}
+.Table70 > .List70:nth-child(2n-1) { background-color: #ffffff;}
+.Table70 > .List70 > div:nth-child(1) { text-align: left; padding: 3px; border-right: 1px solid #d6cdcd;}
+.Table70 > .List70 > div:nth-child(2) { border-right: 1px solid #d6cdcd;}
+.Table70 > .List70 > div:nth-child(3) { border-right: 1px solid #d6cdcd;}
+.Table70 > .List70 > div:nth-child(4) { border-right: 1px solid #d6cdcd;}
 
 
-/* 69 (tab-67sub03). 戰鬥->陸戰兵種 */
-.List69 {
+/* 71 (tab-69sub03). 戰鬥->陸戰兵種 */
+.List71 {
   display: grid;
   grid-template-columns: 2em 6em 6em 6em 5em 33em 15.5em;
   grid-column-gap: 0;
@@ -3867,29 +3907,29 @@ input[name="Filter47"]:checked ~ .Table47 > div { display: none;}
   line-height: 1.5em;
   width: 73.5em;
 }
-.Header69 > .List69 { background-color: #e6f9ff; font-weight: bold;}
-.Header69 > .List69 > div { padding-left: 3px;}
-.Header69 > .List69 > div:nth-child(1) { border-right: 1px solid #d6cdcd;}
-.Header69 > .List69 > div:nth-child(2) { border-right: 1px solid #d6cdcd; grid-column: 2 / span 3;}
-.Header69 > .List69 > div:nth-child(3) { border-right: 1px solid #d6cdcd;}
-.Header69 > .List69 > div:nth-child(4) { border-right: 1px solid #d6cdcd;}
+.Header71 > .List71 { background-color: #e6f9ff; font-weight: bold;}
+.Header71 > .List71 > div { padding-left: 3px;}
+.Header71 > .List71 > div:nth-child(1) { border-right: 1px solid #d6cdcd;}
+.Header71 > .List71 > div:nth-child(2) { border-right: 1px solid #d6cdcd; grid-column: 2 / span 3;}
+.Header71 > .List71 > div:nth-child(3) { border-right: 1px solid #d6cdcd;}
+.Header71 > .List71 > div:nth-child(4) { border-right: 1px solid #d6cdcd;}
 
-.Table69 { margin-bottom: 0.5em;}
-.Table69 > .List69:nth-child(n) { background-color: #eeeeee;}
-.Table69 > .List69:nth-child(2n-1) { background-color: #ffffff;}
-.Table69 > .List69 > div:nth-child(1) { text-align: right; padding-right: 5px; border-right: 1px solid #d6cdcd;}
-.Table69 > .List69 > div:nth-child(2) { padding: 3px;}
-.Table69 > .List69 > div:nth-child(3) { padding: 3px;}
-.Table69 > .List69 > div:nth-child(4) { padding: 3px; border-right: 1px solid #d6cdcd;}
-.Table69 > .List69 > div:nth-child(5) { padding-left: 3px; border-right: 1px solid #d6cdcd;}
-.Table69 > .List69 > div:nth-child(6) { padding-left: 3px; border-right: 1px solid #d6cdcd;}
-.Table69 > .List69 > div:nth-child(7) { padding-left: 3px;}
+.Table71 { margin-bottom: 0.5em;}
+.Table71 > .List71:nth-child(n) { background-color: #eeeeee;}
+.Table71 > .List71:nth-child(2n-1) { background-color: #ffffff;}
+.Table71 > .List71 > div:nth-child(1) { text-align: right; padding-right: 5px; border-right: 1px solid #d6cdcd;}
+.Table71 > .List71 > div:nth-child(2) { padding: 3px;}
+.Table71 > .List71 > div:nth-child(3) { padding: 3px;}
+.Table71 > .List71 > div:nth-child(4) { padding: 3px; border-right: 1px solid #d6cdcd;}
+.Table71 > .List71 > div:nth-child(5) { padding-left: 3px; border-right: 1px solid #d6cdcd;}
+.Table71 > .List71 > div:nth-child(6) { padding-left: 3px; border-right: 1px solid #d6cdcd;}
+.Table71 > .List71 > div:nth-child(7) { padding-left: 3px;}
 
-.Table69 > .List69 > div:nth-child(2) > img { width: 90px;}
-.Table69 > .List69 > div:nth-child(3) > img { width: 90px;}
-.Table69 > .List69 > div:nth-child(4) > img { width: 90px;}
+.Table71 > .List71 > div:nth-child(2) > img { width: 90px;}
+.Table71 > .List71 > div:nth-child(3) > img { width: 90px;}
+.Table71 > .List71 > div:nth-child(4) > img { width: 90px;}
 
-.List69a {
+.List71a {
   display: grid;
   grid-template-columns: 4em 20em;
   grid-column-gap: 0;
@@ -3900,25 +3940,10 @@ input[name="Filter47"]:checked ~ .Table47 > div { display: none;}
   line-height: 1.5em;
   width: 24em;
 }
-.Table69 > .List69a > div { padding-left: 3px;}
-.Table69 > .List69a:nth-child(n) { background-color: #eeeeee;}
-.Table69 > .List69a:nth-child(2n-1) { background-color: #ffffff;}
-.Table69 > .List69a > div:nth-child(1) { border-right: 1px solid #d6cdcd;}
-
-
-/* ------------------------------ */
-/* 71 (tab-71sub01). 探險->出港/出城 */
-/* 71 (tab-71sub02). 探險->進港/進城 */
-/* 71 (tab-71sub03). 探險->登陸 */
-/* 71 (tab-71sub04). 探險->極地 */
-#tab-71sub01 + label + .subTab-content > .subTab-split > .split-menu { width: 9.5em;}
-#tab-71sub01 + label + .subTab-content > .subTab-split > .split-menu .split-content { left: 9.5em;}
-#tab-71sub02 + label + .subTab-content > .subTab-split > .split-menu { width: 9.5em;}
-#tab-71sub02 + label + .subTab-content > .subTab-split > .split-menu .split-content { left: 9.5em;}
-#tab-71sub03 + label + .subTab-content > .subTab-split > .split-menu { width: 9.5em;}
-#tab-71sub03 + label + .subTab-content > .subTab-split > .split-menu .split-content { left: 9.5em;}
-#tab-71sub04 + label + .subTab-content > .subTab-split > .split-menu { width: 9.5em;}
-#tab-71sub04 + label + .subTab-content > .subTab-split > .split-menu .split-content { left: 9.5em;}
+.Table71 > .List71a > div { padding-left: 3px;}
+.Table71 > .List71a:nth-child(n) { background-color: #eeeeee;}
+.Table71 > .List71a:nth-child(2n-1) { background-color: #ffffff;}
+.Table71 > .List71a > div:nth-child(1) { border-right: 1px solid #d6cdcd;}
 
 
 /* ------------------------------ */
