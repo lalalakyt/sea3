@@ -36,7 +36,7 @@
   <tr><td>sea3tab97sub02.htm</td><td>　分頁「關於->參考資料來源」的內容</td></tr>
   <tr><td>sea3record1.htm</td><td>　分頁「遊戲紀錄->01」的內容</td></tr>
   <tr><td>sea3record2.htm</td><td>　分頁「遊戲紀錄->02」的內容</td></tr>
-  <tr><td>sea3record2a.htm</td><td>　遊戲紀錄02的思路說明</td></tr>
+  <tr><td>sea3record2a.htm</td><td>　分頁「遊戲紀錄->說明」的內容</td></tr>
   <tr><td>style.css</td><td>網頁排版用的樣式表</td></tr>
   <tr><td>svg.css</td><td>向量圖使用的樣式表</td></tr>
   <tr><td>pic/</td><td>所有的圖檔</td></tr>
