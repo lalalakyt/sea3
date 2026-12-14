@@ -38,7 +38,7 @@
   
   --Table63Height: 598px;   /* 事件->重要航海士(葡) & 重要航海士(西) */
   --Table74Height: 598.5px; /* 船艦->出場年代 */
-  --Table86Height: 626px;   /* 其他->孩子的能力值 & 玩家的能力值 */
+  --Table87Height: 626px;   /* 其他->孩子的能力值 & 玩家的能力值 */
   
   --Table93Height: 631px;   /* 遊戲紀錄(說明) */
   --Table94Height: 632px;   /* 遊戲紀錄(01、02) */
@@ -2646,7 +2646,7 @@ input[name="Filter31"]:checked ~ .Table31 > div { display: none;}
 /* 36 (tab-36sub01). 酒館旅館->酒館女郎 */
 .List36 {
   display: grid;
-  grid-template-columns: 2.25em 1.75em 1.5em 4.25em 6em 6em 3em 6em 1.4em 1.4em 1.4em 1.4em 1.4em 1.4em 1.4em 1.4em 1.4em 1.4em 1.4em 1.4em 1.4em 1.4em 4em 3em 5em 4em 11em;
+  grid-template-columns: 2em 1.75em 1.5em 4.25em 5.5em 5.5em 3em 6em 1.3em 1.3em 1.3em 1.3em 1.3em 1.3em 1.3em 1.3em 1.3em 1.3em 1.3em 1.3em 1.3em 1.3em 4em 3em 4.5em 4em 10.5em 4em;
   grid-column-gap: 0.5px;
   padding-left: 2px;
   font-size: 12pt;
@@ -2664,7 +2664,7 @@ input[name="Filter31"]:checked ~ .Table31 > div { display: none;}
 .Header36 > .List36 > div:nth-child(21) { border-right: 1px solid #d6cdcd;}
 .Header36 > .List36 > div:nth-child(22) { border-right: 1px solid #d6cdcd;}
 .Header36 > .List36 > div:nth-child(23) { border-right: 1px solid #d6cdcd;}
-.Header36 > .List36 > div:nth-child(24) { grid-column: 26 / span 2;}
+.Header36 > .List36 > div:nth-child(24) { border-right: 1px solid #d6cdcd; grid-column: 26 / span 2;}
 
 .Table36 { font-size: 12pt; overflow-y: scroll; height: var(--Table36Height);}
 .Table36 > .List36:nth-child(n) { background-color: #eeeeee;}
@@ -2678,10 +2678,11 @@ input[name="Filter31"]:checked ~ .Table31 > div { display: none;}
 .Table36 > .List36 > div:nth-child(7) { padding-left: 0; text-align: center;}
 .Table36 > .List36 > div:nth-child(8) { padding-left: 0; text-align: center;}
 .Table36 > .List36 > div:nth-child(26) { border-right: 0;}
-.Table36 > .List36 > div:nth-child(27) { border-right: 0;}
+.Table36 > .List36 > div:nth-child(28) { border-right: 0;}
 
 .Table36 > .List36 > div:nth-child(4)  > img { width: 60px;}
 .Table36 > .List36 > div:nth-child(26) > img { width: 57px;}
+.Table36 > .List36 > div:nth-child(28) > img { width: 57px;}
 
 
 /* 37 (tab-36sub04). 酒館旅館->酒的價格 */
@@ -4240,9 +4241,32 @@ input[name="Filter47"]:checked ~ .Table47 > div { display: none;}
 .Table84 > .List84 > div:nth-child(2) > img { width: 60px;}
 
 
-/* 85 (tab-84sub04a). 其他->男性頭像 */
-/*    (tab-84sub04b). 其他->女性頭像 */
-.Table85 {
+/* 85 (tab-84sub02). 其他->二代角色列表 */
+.List85 {
+  display: grid;
+  grid-template-columns: 8em 7em 4.5em 6em;
+  grid-column-gap: 0;
+  font-size: 12pt;
+  text-align: left;
+  line-height: 1.5em;
+  width: 25.5em;
+  border-left: 1px solid #d6cdcd;
+  border-right: 1px solid #d6cdcd;
+}
+.Header85 > .List85 > div { padding-left: 5px;}
+.Header85 > .List85 { background-color: #aaaaaa; height: 1.5em;}
+
+.Table85 > .List85 { border-bottom: 1px solid #d6cdcd;}
+.Table85 > .List85:nth-child(n) { background-color: #eeeeee;}
+.Table85 > .List85:nth-child(2n-1) { background-color: #ffffff;}
+.Table85 > .List85 > div { padding-left: 5px; }
+.Table85 > .List85 > div:nth-child(3) { text-align: right; padding-right: 1em;}
+//.Table84 > .List84 > div:nth-child(5) { border-right: 1px solid #d6cdcd;}
+
+
+/* 86 (tab-84sub05a). 其他->男性頭像 */
+/*    (tab-84sub05b). 其他->女性頭像 */
+.Table86 {
   display: grid;
   grid-template-columns: 20px 75px 75px 75px 75px 75px 75px 75px 75px 75px 75px 75px 75px 75px 75px 75px 75px;
   grid-column-gap: 0;
@@ -4250,10 +4274,10 @@ input[name="Filter47"]:checked ~ .Table47 > div { display: none;}
   font-size: 12pt;
   width: 1220px;
 }
-.Table85 > div { text-align: center}
-.Table85 > div:nth-child(19) { grid-column: 2 / span 16;}
+.Table86 > div { text-align: center}
+.Table86 > div:nth-child(19) { grid-column: 2 / span 16;}
 
-.List85 {
+.List86 {
   display: grid;
   grid-template-columns: 20px;
   grid-template-rows: 90px;
@@ -4262,12 +4286,12 @@ input[name="Filter47"]:checked ~ .Table47 > div { display: none;}
   font-size: 12pt;
   width: 20px;
 }
-.List85 > div { line-height: 90px;}
+.List86 > div { line-height: 90px;}
 
 
-/* 86 (tab-84sub05). 其他->玩家的能力值 */
-/* 86 (tab-84sub06). 其他->孩子的能力值 */
-#tab-84sub05 + label + div > .tab-content-split {
+/* 87 (tab-84sub06). 其他->孩子能力值 */
+/*    (tab-84sub07). 其他->主角能力值 */
+#tab-84sub06 + label + div > .tab-content-split {
   display: grid;
   grid-template-columns: 1fr 44em;
   font-size: 12pt;
@@ -4275,9 +4299,9 @@ input[name="Filter47"]:checked ~ .Table47 > div { display: none;}
   padding: 0;
   margin: 0;
 }
-#tab-84sub05 + label + div > .tab-content-split > div:nth-child(2) { padding: 0;}
+#tab-84sub06 + label + div > .tab-content-split > div:nth-child(2) { padding: 0;}
 
-#tab-84sub06 + label + div > .tab-content-split {
+#tab-84sub07 + label + div > .tab-content-split {
   display: grid;
   grid-template-columns: 1fr 21em;
   font-size: 12pt;
@@ -4285,9 +4309,9 @@ input[name="Filter47"]:checked ~ .Table47 > div { display: none;}
   padding: 0;
   margin: 0;
 }
-#tab-84sub06 + label + div > .tab-content-split > div:nth-child(2) { padding: 0;}
+#tab-84sub07 + label + div > .tab-content-split > div:nth-child(2) { padding: 0;}
 
-.List86 {
+.List87 {
   display: grid;
   grid-template-columns: 4.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 4.5em 2.5em 10.5em 5.5em 1fr;
   grid-column-gap: 0;
@@ -4297,27 +4321,27 @@ input[name="Filter47"]:checked ~ .Table47 > div { display: none;}
   text-align: right;
   line-height: 1.5em;
 }
-.List86 > div { padding-left: 5px; border-right: 1px solid #d6cdcd;}
+.List87 > div { padding-left: 5px; border-right: 1px solid #d6cdcd;}
 
-.Header86 > .List86 { height: 1.5em; padding-left: 2px; background-color: #aaaaaa;}
-.Header86 > .List86 > div { text-align: left; padding-left: 3px;}
+.Header87 > .List87 { height: 1.5em; padding-left: 2px; background-color: #aaaaaa;}
+.Header87 > .List87 > div { text-align: left; padding-left: 3px;}
 
-.Table86 { font-size: 12pt; overflow-y: scroll; height: var(--Table86Height); border-left: 1px solid #d6cdcd;}
-.Table86 > .List86:nth-child(n) { background-color: #eeeeee;}
-.Table86 > .List86:nth-child(2n-1) { background-color: #ffffff;}
-.Table86 > .List86 > div:nth-child(1) { padding-right: 3px;}
-.Table86 > .List86 > div:nth-child(2) { padding-right: 3px;}
-.Table86 > .List86 > div:nth-child(3) { padding-right: 3px;}
-.Table86 > .List86 > div:nth-child(4) { padding-right: 3px;}
-.Table86 > .List86 > div:nth-child(5) { padding-right: 3px;}
-.Table86 > .List86 > div:nth-child(6) { padding-right: 3px;}
-.Table86 > .List86 > div:nth-child(7) { padding-right: 3px;}
-.Table86 > .List86 > div:nth-child(8) { text-align: left; padding-left: 3px;}
-.Table86 > .List86 > div:nth-child(9) { padding-right: 3px;}
-.Table86 > .List86 > div:nth-child(10) { text-align: left; padding-left: 3px;}
-.Table86 > .List86 > div:nth-child(11) { text-align: left; padding-left: 3px;}
+.Table87 { font-size: 12pt; overflow-y: scroll; height: var(--Table87Height); border-left: 1px solid #d6cdcd;}
+.Table87 > .List87:nth-child(n) { background-color: #eeeeee;}
+.Table87 > .List87:nth-child(2n-1) { background-color: #ffffff;}
+.Table87 > .List87 > div:nth-child(1) { padding-right: 3px;}
+.Table87 > .List87 > div:nth-child(2) { padding-right: 3px;}
+.Table87 > .List87 > div:nth-child(3) { padding-right: 3px;}
+.Table87 > .List87 > div:nth-child(4) { padding-right: 3px;}
+.Table87 > .List87 > div:nth-child(5) { padding-right: 3px;}
+.Table87 > .List87 > div:nth-child(6) { padding-right: 3px;}
+.Table87 > .List87 > div:nth-child(7) { padding-right: 3px;}
+.Table87 > .List87 > div:nth-child(8) { text-align: left; padding-left: 3px;}
+.Table87 > .List87 > div:nth-child(9) { padding-right: 3px;}
+.Table87 > .List87 > div:nth-child(10) { text-align: left; padding-left: 3px;}
+.Table87 > .List87 > div:nth-child(11) { text-align: left; padding-left: 3px;}
 
-.List86a {
+.List87a {
   display: grid;
   grid-template-columns: 5.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em 2.5em;
   grid-column-gap: 0;
@@ -4329,13 +4353,13 @@ input[name="Filter47"]:checked ~ .Table47 > div { display: none;}
   line-height: 1.5em;
   width: 63em;
 }
-.List86a > div { border-right: 1px solid #d6cdcd; padding-right: 3px;}
-.Table86a > div:nth-child(1) { background-color: #aaaaaa;}
-.Table86a > div:nth-child(9) { background-color: #eeeeee;}
+.List87a > div { border-right: 1px solid #d6cdcd; padding-right: 3px;}
+.Table87a > div:nth-child(1) { background-color: #aaaaaa;}
+.Table87a > div:nth-child(9) { background-color: #eeeeee;}
 
 
-/* 87 (tab-84sub07). 其他->屬性增加 */
-#tab-84sub07 + label + div > .tab-content-split {
+/* 88 (tab-84sub08). 其他->屬性增加 */
+#tab-84sub08 + label + div > .tab-content-split {
   display: grid;
   grid-template-columns: 1fr 1fr;
   font-size: 12pt;
@@ -4345,9 +4369,9 @@ input[name="Filter47"]:checked ~ .Table47 > div { display: none;}
 }
 
 
-/* 88 (tab-84sub08). 其他->生命力過低 */
-#tab-84sub08 + label + .subTab-content > .subTab-split > .split-menu { width: 6.5em;}
-#tab-84sub08 + label + .subTab-content > .subTab-split > .split-menu .split-content { left: 6.5em;}
+/* 89 (tab-84sub09). 其他->生命力過低 */
+#tab-84sub09 + label + .subTab-content > .subTab-split > .split-menu { width: 6.5em;}
+#tab-84sub09 + label + .subTab-content > .subTab-split > .split-menu .split-content { left: 6.5em;}
 
 
 /* ------------------------------ */
